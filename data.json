@@ -1,164 +1,150 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-11-30",
-    "date": "2026-11-30",
+    "id": "2026-12-01",
+    "date": "2026-12-01",
     "type": "weekday",
-    "generated_at": "2026-11-30T09:30:00-05:00",
+    "generated_at": "2026-12-01T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
       "greeting": "Good morning",
       "body_paragraphs": [
-        "Good morning. Monday, November 30, the last day of hurricane season and the first day of Art Week.",
-        "Oil had a busier weekend than stocks. OPEC+ met Sunday and decided not to decide: no 2027 quotas, current targets through the first quarter, and the real fight over capacity pushed to June 6. Meanwhile the Red Sea came back to life. The Saudi-led coalition struck Yemen's Ras Isa port, and the Houthis claim hits on Jeddah and threaten Saudi ports, the route Riyadh uses to get around Hormuz. Iran now claims a third tanker struck a mine; CENTCOM says the main lanes are clear. Brent is up about 1.3%, near $97.",
-        "Stock futures are higher anyway, extending the best week since April 2025. This is the week that tests it: Huang before House committees Tuesday and Senate Banking Thursday, with four vice presidents giving his GTC keynote, then payrolls Friday. The December hike is settled; January is the open question, and October's office delinquency rate of 12.33% shows who pays for it.",
-        "At home, Giannis came off the bench for 36 in Cleveland. The Dolphins are 1-10.",
-        "Worth your attention: the two seas, and Thursday's hearing."
+        "Good morning. Tuesday, December 1.",
+        "November closed on a strange note. On Monday Anthropic's chief executive published an essay saying the company had delayed training its next model by at least six weeks and wants Congress to require slower AI self-improvement. Its stock rose about 16%, to its first close above $100, and helped lift the Nasdaq 1.45%. It still wasn't enough to save the month: the S&P 500 lost 3.11% in November, its third losing month in a row.",
+        "Oil fell harder. WTI lost nearly 21% in November, its worst month since March 2020, even with tankers under fire in Hormuz and the Houthis threatening Saudi ports. That decline is the best news the Fed has had before December 9, when a hike is all but certain. Friday's payrolls will decide whether another follows in January.",
+        "Today Jensen Huang answers three House committees behind closed doors while a vice president gives his keynote. In Miami, a judge hears the Seaquarium case tomorrow, Malachi Toney is back for Saturday, and Giannis is questionable tonight with a newly named leg injury.",
+        "Worth your attention today: the essay, and Thursday's public hearing."
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-hormuz-oil",
-          "label": "OPEC+ punts; a third mine claim"
+          "target_id": "theme-anthropic-pacing",
+          "label": "A company argues for waiting"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-red-sea-second-front",
-          "label": "The Red Sea reopens as a front"
+          "target_id": "theme-hormuz-oil",
+          "label": "Oil's worst month since 2020"
         },
         {
           "target_type": "theme",
           "target_id": "theme-nvidia-washington-week",
-          "label": "GTC without its founder"
+          "label": "Huang behind closed doors"
         }
       ]
     },
     "market_context": [
       {
         "label": "S&P 500",
-        "value": "7,297.49",
-        "change": "+1.60% Friday; futures about +0.4% early Monday",
-        "observed": "Close, Friday, November 27, 2026; futures early Monday, November 30",
-        "note": "Up about 5.6%-5.7% last week, best since April 2025; still about 7% below the October 6 record."
+        "value": "7,344.45",
+        "change": "+0.64% Monday; -3.11% for November",
+        "observed": "Close, Monday, November 30, 2026",
+        "note": "Third straight monthly decline despite a seven-session rebound."
       },
       {
         "label": "Nasdaq Composite",
-        "value": "24,129.50",
-        "change": "+2.31% Friday; Nasdaq-100 futures about +0.8% to +1.1% early Monday",
-        "observed": "Close, Friday, November 27, 2026",
-        "note": "Futures readings vary by timestamp; treat as approximate."
+        "value": "24,479.21",
+        "change": "+1.45% Monday; -3.77% for November",
+        "observed": "Close, Monday, November 30, 2026",
+        "note": "Led by chips, AI names and Anthropic (+15.9%)."
       },
       {
         "label": "10-year Treasury",
         "value": "about 4.93%",
-        "change": "up about 8 bp Friday",
-        "observed": "Close, Friday, November 27, 2026 (as reported)",
-        "note": "No verified Monday reading at publication."
+        "change": "roughly flat on the day and on the month",
+        "observed": "Close, Monday, November 30, 2026 (sources range 4.92%-4.95%)",
+        "note": "November range about 4.84% to 5.15%."
       },
       {
-        "label": "Brent crude",
-        "value": "about $96.72",
-        "change": "+1.3% early Monday",
-        "observed": "Futures, early Monday, November 30, 2026 (as reported)",
-        "note": "OPEC+ deferred 2027 quotas; new Red Sea strikes and a third Hormuz mine claim."
+        "label": "Crude oil",
+        "value": "WTI $82.40; Brent (Feb) $90.44",
+        "change": "WTI -0.8%, Brent Feb -0.4% Monday; WTI about -21% in November",
+        "observed": "Settlement, Monday, November 30, 2026",
+        "note": "Expiring January Brent settled at $95.66; February is now the reference contract."
       },
       {
         "label": "FOMC",
-        "value": "3.75%-4.00%; decision December 9 (9 days)",
-        "change": "Quarter-point hike priced at about 99%",
-        "observed": "CME FedWatch, November 27, 2026, as reported by secondary outlets (98.9%-99.2%)",
-        "note": "One report prices a January follow-up near 60%. Payrolls Friday, December 4."
+        "value": "3.75%-4.00%; decision December 9 (8 days)",
+        "change": "Quarter-point hike priced at about 98.9%",
+        "observed": "CME FedWatch as of November 30, 2026, as reported by a secondary outlet",
+        "note": "Payrolls Friday, December 4; consensus about 85,000-90,000."
       }
     ],
     "public_day_context": {
-      "date_label": "Monday, November 30, 2026",
-      "weather": "Local 10 (November 29 forecast): warm and humid, highs in the low to mid-80s, rain chances 40%-50% with isolated storms possible; inland fog early. Showers may linger Tuesday as the front stalls near Lake Okeechobee.",
-      "public_event": "Miami Art Week begins (fairs open Tuesday; Art Basel public days December 4-6). GTC Washington opens. Atlantic hurricane season ends today."
+      "date_label": "Tuesday, December 1, 2026",
+      "weather": "NWS Miami: a front stalls over South Florida with periodic showers possible Tuesday; warm and humid, with no cooldown expected this week.",
+      "public_event": "NADA opens at Ice Palace Studios; Untitled VIP preview. Huang's closed-door House interview. New CFP rankings tonight. Heat vs. Hawks, 7:30 p.m., Kaseya Center."
     },
     "what_changed": [
       {
-        "id": "delta-opec-defers-2027",
-        "thread_id": "thread-iran-hormuz-crisis",
+        "id": "delta-anthropic-above-100",
+        "thread_id": "thread-anthropic-ipo",
         "change_type": "advanced",
-        "title": "OPEC+ set no 2027 quotas and moved the decision to June",
-        "previous_state": "Delegates expected the group to roll Q1 2027 quotas forward at its November 29 meeting.",
-        "current_state": "Current targets hold through Q1; a capacity assessment becomes the baseline reference and the 2027 decision moves to June 6, 2027.",
-        "why_it_matters": "No new supply signal for six months, so prices will be set by events at sea.",
+        "title": "Anthropic closed above $100 for the first time",
+        "previous_state": "The stock closed November 27 at $91.88 after trading as low as $73.85 that week.",
+        "current_state": "It rose about 15.9% on November 30 to $106.45 after Amodei announced a pretraining delay of at least six weeks.",
+        "why_it_matters": "The biggest single-day move since listing, and it came on a promise to slow down.",
         "confidence": "high",
         "source": {
-          "publisher": "The Deep Dive",
-          "url": "https://thedeepdive.ca/opec-postpones-2027-production-decision-to-june-as-iraq-disputes-its-capacity-estimate/"
+          "publisher": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/"
         }
       },
       {
-        "id": "delta-red-sea-reopens",
-        "thread_id": "thread-houthi-red-sea-control",
-        "change_type": "worsened",
-        "title": "Saudi coalition and Houthis traded strikes in the Red Sea",
-        "previous_state": "The Red Sea thread had been quiet since October 21.",
-        "current_state": "The coalition struck Ras Isa and about 19 Houthi sites; the Houthis claim hits on Jeddah (unconfirmed) and threaten Saudi Red Sea ports.",
-        "why_it_matters": "The Red Sea is Saudi Arabia's route around Hormuz.",
-        "confidence": "medium",
+        "id": "delta-november-close",
+        "thread_id": "thread-ai-regulation-selloff",
+        "change_type": "advanced",
+        "title": "November ended down despite a seven-session rally",
+        "previous_state": "Futures pointed higher early Monday after the best week since April 2025.",
+        "current_state": "The S&P 500 rose 0.64% to 7,344.45 on Monday but lost 3.11% for November, its third straight monthly decline; the Nasdaq lost 3.77%.",
+        "why_it_matters": "The rebound is real, but it has not yet repaired the month.",
+        "confidence": "high",
         "source": {
-          "publisher": "Kuwait Times",
-          "url": "https://kuwaittimes.com/article/54632/world/coalition-strikes-24-houthi-targets-including-ras-isa-port/"
+          "publisher": "Quartz",
+          "url": "https://qz.com/stocks-rise-dow-weekly-gain-nasdaq-nvidia-113026"
         }
       },
       {
-        "id": "delta-third-tanker-claim",
+        "id": "delta-oil-worst-month",
         "thread_id": "thread-iran-hormuz-crisis",
-        "change_type": "worsened",
-        "title": "Iran claims a third tanker hit a mine; CENTCOM says routes are clear",
-        "previous_state": "The IRGC claimed two tankers had struck mines, with no independent confirmation.",
-        "current_state": "It now claims a third off Ghanam Island; CENTCOM says it struck an Iranian vessel laying mines and that primary routes are clear.",
-        "why_it_matters": "Even unconfirmed claims raise insurance costs and keep transits below prewar levels.",
-        "confidence": "low",
+        "change_type": "improved",
+        "title": "Crude had its worst month since March 2020",
+        "previous_state": "Brent traded near $96.72 early Monday after OPEC+ deferred 2027 quotas.",
+        "current_state": "WTI settled at $82.40 and fell nearly 21% in November; February Brent settled at $90.44 as the January contract expired at $95.66.",
+        "why_it_matters": "Cheaper oil is the main inflation relief heading into the Fed meeting.",
+        "confidence": "high",
         "source": {
           "publisher": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+          "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
         }
       },
       {
-        "id": "delta-dolphins-one-ten",
-        "thread_id": "thread-dolphins-hafley-rebuild",
-        "change_type": "worsened",
-        "title": "The Dolphins lost to the Jets and fell to 1-10",
-        "previous_state": "Miami was 1-9 and favored to lose by about 5 at home to New York.",
-        "current_state": "A 23-12 loss, five straight, and the Jets' first win in Miami since 2014.",
-        "why_it_matters": "The season now runs toward draft position and Hafley's future.",
-        "confidence": "high",
-        "source": {
-          "publisher": "FOX Sports (AP)",
-          "url": "https://www.foxsports.com/articles/nfl/jets-get-first-win-at-miami-since-2014-top-reeling-dolphins-2312"
-        }
-      },
-      {
-        "id": "delta-heat-twelve-seven",
-        "thread_id": "thread-heat-giannis-era",
-        "change_type": "improved",
-        "title": "The Heat won in Cleveland with Giannis off the bench",
-        "previous_state": "Miami was 11-7 with Antetokounmpo probable for Cleveland.",
-        "current_state": "124-119 win, 36 points from Antetokounmpo in a reserve role after an Achilles listing; 12-7.",
-        "why_it_matters": "The bench role signals minutes management worth watching.",
-        "confidence": "high",
-        "source": {
-          "publisher": "ABC News (AP)",
-          "url": "https://abcnews.com/Sports/wireStory/antetokounmpo-scores-36-rare-reserve-appearance-leads-heat-138520060"
-        }
-      },
-      {
-        "id": "delta-gtc-keynote-vps",
-        "thread_id": "thread-nvidia-huang-board",
+        "id": "delta-seaquarium-hearing",
+        "thread_id": "thread-seaquarium-marina-redevelopment",
         "change_type": "advanced",
-        "title": "Nvidia named four vice presidents to give Huang's keynote",
-        "previous_state": "Huang had been dropped from the GTC Washington keynote with no replacement named.",
-        "current_state": "Ian Buck, Justin Boitano, Kari Briski and Rev Lebaredian take the December 1 keynote.",
-        "why_it_matters": "Nvidia is keeping its founder off stage until he has testified.",
-        "confidence": "medium",
+        "title": "The Seaquarium injunction gets a hearing December 2",
+        "previous_state": "Plaintiffs had asked a circuit judge to bar the lease; no hearing or ruling had been reported.",
+        "current_state": "A hearing is set for December 2; the motion targets the county's closing on the lease, not the December 8 vote.",
+        "why_it_matters": "A ruling could land before the vote and shape whether an approved lease can be signed before Martin's December 30 deadline.",
+        "confidence": "high",
         "source": {
-          "publisher": "The Hill",
-          "url": "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/"
+          "publisher": "WLRN",
+          "url": "https://www.wlrn.org/environment/2026-11-30/residents-ask-judge-to-block-seaquarium-lease-the-until-court-decides-voter-referendum"
+        }
+      },
+      {
+        "id": "delta-toney-cleared",
+        "thread_id": "thread-hurricanes-fall-camp",
+        "change_type": "improved",
+        "title": "Malachi Toney returns for the ACC Championship Game",
+        "previous_state": "Miami's top receiver had missed four games after ankle surgery.",
+        "current_state": "Cristobal says Toney is 'a go' for Saturday against Wake Forest in Charlotte.",
+        "why_it_matters": "Miami's passing game, the nation's leader in touchdown passes, gets its best target back for the game that decides playoff seeding.",
+        "confidence": "high",
+        "source": {
+          "publisher": "CBS Sports",
+          "url": "https://cbssports.com/college-football/news/miami-wr-malachi-toney-acc-championship-game-injury-wake-forest"
         }
       }
     ],
@@ -168,94 +154,32 @@
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Futures lean in to the first full-volume week since the rebound",
-        "importance": 0.88,
-        "thesis": "The holiday rally gets its first real test this week, and the calendar, not the tape, will decide it.",
-        "synthesis": "The S&P 500 gained about 5.7% in the week to November 27, closing at 7,297.49, and the Dow had its best week since October 2022. Early Monday, Nasdaq-100 futures were up roughly 0.8% to 1.1% and S&P 500 futures about 0.4%, with Dow futures near flat. The rest of the week is crowded: Huang before House committees Tuesday and Senate Banking Thursday, and November payrolls Friday.",
-        "new_today": "Premarket futures extend last week's bounce, led by tech.",
-        "why_it_matters": "A rally on thin holiday volume is a price, not a verdict. If it holds through Friday's jobs number with the 10-year near 4.9%, REIT and lender marks you watch stop reflecting a correction; if it fails, last week was the bounce.",
+        "title": "A green Monday couldn't save November",
+        "importance": 0.86,
+        "thesis": "Tech carried the last session of the month, but the S&P 500 still logged its third straight monthly loss.",
+        "synthesis": "On November 30 the S&P 500 rose 0.64% to 7,344.45 and the Nasdaq 1.45% to 24,479.21, led by chips, AI names and a 15.9% jump in Anthropic. For the month the S&P lost 3.11%, its third consecutive monthly decline, the Nasdaq 3.77% and the Dow 1.83%. The 10-year Treasury ended November near 4.93%, roughly where it began it.",
+        "new_today": "Month-end closes: the bounce continued, the monthly loss stands.",
+        "why_it_matters": "The late-November rally has now run seven sessions on thin holiday volume. This is the first full week to test it, with Huang on the Hill today and Thursday and payrolls Friday, and a flat 10-year at 4.93% means no relief yet for refinancing math.",
         "thread_id": "thread-ai-regulation-selloff",
-        "confidence": "medium",
+        "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Yahoo Finance",
-            "headline": "Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains",
-            "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+            "publisher": "Quartz",
+            "headline": "Stocks rise Monday after Dow's biggest weekly gain since October 2022",
+            "url": "https://qz.com/stocks-rise-dow-weekly-gain-nasdaq-nvidia-113026"
           },
           {
             "role": "analysis",
-            "publisher": "TipRanks",
-            "headline": "Stock Market Today, Nov. 30: Markets Brace for Huang's Testimony and Jobs Report",
-            "url": "https://www.tipranks.com/news/stock-market-today-nov-30-markets-brace-for-huangs-testimony-and-jobs-report"
-          }
-        ]
-      },
-      {
-        "id": "theme-hormuz-oil",
-        "affinity": "morning",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "OPEC+ punts 2027 to June; at sea, a third mine claim",
-        "importance": 0.86,
-        "thesis": "The cartel chose to postpone a fight over capacity rather than settle it, which leaves supply policy hostage to an audit while the strait stays contested.",
-        "synthesis": "OPEC+ ended its November 29 ministerial with no 2027 quotas: current targets carry through the first quarter, the DeGolyer and MacNaughton capacity assessment becomes the reference for new baselines, and the decision moves to June 6, 2027. Iraq, whose quota is 4.431 million barrels a day, rejects its capacity rating, and Kazakhstan wants a higher one. Overnight the IRGC claimed a third tanker hit a mine off Ghanam Island; CENTCOM said it struck an Iranian unmanned vessel trying to lay mines and that the main transit routes are clear. Brent futures were up about 1.3%, near $96.72, early Monday.",
-        "new_today": "The 2027 decision is deferred to June 6, and the IRGC's mine claims rise to three, none independently confirmed.",
-        "why_it_matters": "Oil near $97 feeds straight into the inflation numbers that have the Fed hiking. A deferral means no new supply signal for six months, so the price will be set at sea, not in Vienna.",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "The Deep Dive",
-            "headline": "OPEC+ Postpones 2027 Production Decision to June as Iraq Disputes Its Capacity Estimate",
-            "url": "https://thedeepdive.ca/opec-postpones-2027-production-decision-to-june-as-iraq-disputes-its-capacity-estimate/"
-          },
-          {
-            "role": "primary_reporting",
             "publisher": "CNBC",
-            "headline": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-            "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+            "headline": "Stocks making the biggest moves Monday: Bloom Energy, Anthropic, CrowdStrike and more",
+            "url": "https://www.cnbc.com/2026/11/30/stocks-moving-the-most-today-live-updates.html"
           },
           {
             "role": "background",
-            "publisher": "ABC News",
-            "headline": "Iran live updates: IRGC Navy claims 2 tankers hit mines in Strait of Hormuz",
-            "url": "https://abcnews.com/International/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands/?id=138369648"
-          }
-        ]
-      },
-      {
-        "id": "theme-red-sea-second-front",
-        "affinity": "morning",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "The Red Sea reopens as a front: strikes on Ras Isa, threats to Saudi ports",
-        "importance": 0.74,
-        "thesis": "Saudi Arabia's route around Hormuz now has its own war, which is the scenario the oil market least wants.",
-        "synthesis": "On November 29 the Saudi-led coalition told civilians to leave Yemen's Ras Isa fuel port, then struck it along with about 19 Houthi missile and drone sites (counts differ by report). The Houthis say they hit Jeddah port and Saudi gas and military targets, which Saudi authorities have not confirmed, and told shipping to leave Saudi Red Sea ports. The coalition says it intercepted three ballistic missiles aimed at Riyadh and the Eastern Province.",
-        "new_today": "A Red Sea thread that had been quiet since October 21 is active again.",
-        "why_it_matters": "Yanbu and the East-West pipeline are how Saudi crude avoids Hormuz. Threats to Red Sea ports put a floor under oil even if the strait calms.",
-        "thread_id": "thread-houthi-red-sea-control",
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "Kuwait Times",
-            "headline": "Coalition strikes 24 Houthi targets, including Ras Isa port",
-            "url": "https://kuwaittimes.com/article/54632/world/coalition-strikes-24-houthi-targets-including-ras-isa-port/"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "The Jerusalem Post",
-            "headline": "Saudi coalition strikes Yemen's Ras Isa port, Houthis threaten retaliation",
-            "url": "https://www.jpost.com/middle-east/article-916452"
-          },
-          {
-            "role": "counterpoint",
-            "publisher": "The Media Line",
-            "headline": "Saudi-Led Coalition Strikes Houthi Targets in Yemen After Attempted Attack on Saudi Arabia",
-            "url": "https://themedialine.org/headlines/saudi-led-coalition-strikes-houthi-targets-in-yemen-after-attempted-attack-on-saudi-arabia/"
+            "publisher": "CME Group",
+            "headline": "10-Year T-Note futures steady as yield ends November at 4.93%",
+            "url": "https://www.cmegroup.com/videos/2026/11/30/10-year-t-note-futures-steady-as-yield-ends-november-at-4-93-1.html"
           }
         ]
       },
@@ -264,26 +188,72 @@
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "GTC opens in Washington without its founder on stage",
+        "title": "Huang goes behind closed doors while Buck takes his stage",
         "importance": 0.8,
-        "thesis": "Nvidia is holding its showcase two blocks from where its CEO will be questioned, and has handed the keynote to four vice presidents.",
-        "synthesis": "GTC Washington runs today through December 3 at the Reagan Building. Nvidia reassigned Tuesday's keynote from Jensen Huang to vice presidents Ian Buck, Justin Boitano, Kari Briski and Rev Lebaredian. Huang faces closed-door questioning by three House committees on Tuesday and appears as the sole witness before Senate Banking on Thursday; the hearings cover export controls and governance after his resignation and quick reinstatement.",
-        "new_today": "The keynote now has named replacements; the conference opens today.",
-        "why_it_matters": "Nvidia is still the index's center of gravity. Thursday's public hearing is the week's second-biggest event risk after payrolls, and the first time Huang answers questions on the record since the reinstatement.",
+        "thesis": "Today Nvidia's founder answers three House committees in private while a vice president delivers the keynote he has given at every GTC since 2009.",
+        "synthesis": "Jensen Huang sits for a transcribed, closed-door interview with the House Foreign Affairs, Intelligence and China select committees today; whether transcripts are released has not been decided. General counsel Tim Teter faces the same panels Wednesday, and Huang is the sole witness before Senate Banking on Thursday at 10:00 ET. At GTC Washington, Ian Buck leads the keynote slot. A House committee has disclosed that about 900,000 Nvidia and AMD chips were approved for Chinese buyers between December 2025 and May 2026; how many shipped is unclear.",
+        "new_today": "The House interview is today; Teter's date (Wednesday) is now reported.",
+        "why_it_matters": "Today's session is private, so expect leaks rather than a transcript. Thursday's public hearing is where the market gets something it can price.",
         "thread_id": "thread-nvidia-huang-board",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "CNBC",
+            "headline": "Jensen Huang to face DC grilling the same day Nvidia releases new products at GTC",
+            "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-congress-gtc.html"
+          },
+          {
+            "role": "analysis",
+            "publisher": "Axios",
+            "headline": "Jensen Huang agrees to face Congress over Nvidia scandal",
+            "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates"
+          },
+          {
+            "role": "background",
+            "publisher": "Tech Times",
+            "headline": "Nvidia GTC Washington keynote slot goes to Ian Buck as Jensen Huang faces House interview",
+            "url": "https://www.techtimes.com/articles/331871/20261201/nvidia-gtc-washington-keynote-slot-goes-ian-buck-jensen-huang-faces-house-interview.htm"
+          }
+        ]
+      },
+      {
+        "id": "theme-hormuz-oil",
+        "affinity": "morning",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "Oil's worst month since 2020, with the seas still on fire",
+        "importance": 0.8,
+        "thesis": "Barrels kept moving, and the price fell faster than the headlines would suggest.",
+        "synthesis": "WTI lost nearly 21% in November, its biggest monthly decline since March 2020, and Brent more than 18%. On Monday WTI settled at $82.40, down 0.8%; the expiring January Brent contract settled at $95.66 and the more active February contract at $90.44. Middle East exports have kept flowing, while tanker strikes in Hormuz and Houthi threats against Saudi Red Sea ports kept a floor under prices; UKMTO issued three warnings off Oman and the UAE on November 30.",
+        "new_today": "Month-end settlement shows the scale of November's drop; the January Brent contract expired.",
+        "why_it_matters": "A 20% fall in crude is the one piece of inflation news working in the Fed's favor before December 9, and it is happening despite, not because of, events at sea. Watch the February Brent contract now; the $95 figure quoted all week was the expiring one.",
+        "thread_id": "thread-iran-hormuz-crisis",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "The Hill",
-            "headline": "Jensen Huang set to face Congress over national security scandal amid Nvidia GTC conference",
-            "url": "https://thehill.com/policy/technology/6243816-jensen-huang-congress-hearings-nvidia-conference/"
+            "publisher": "CNBC",
+            "headline": "U.S. crude oil posts biggest monthly loss since March 2020",
+            "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
           },
           {
             "role": "analysis",
-            "publisher": "Yahoo News",
-            "headline": "Huang faces split-screen moment in Washington with hearings, Nvidia conference",
-            "url": "https://www.yahoo.com/news/politics/articles/huang-faces-split-screen-moment-220000070.html"
+            "publisher": "Rigzone",
+            "headline": "Oil posts first monthly drop since June",
+            "url": "https://rigzone.com/news/wire/oil_posts_first_monthly_drop_since_june-30-nov-2026-185202-article/?rss=true"
+          },
+          {
+            "role": "background",
+            "publisher": "Seatrade Maritime",
+            "headline": "Four vessels hit in Hormuz as Houthis threaten Saudi ports",
+            "url": "https://www.seatrade-maritime.com/security/four-vessels-hit-in-hormuz-as-houthis-threaten-saudi-ports"
+          },
+          {
+            "role": "local_perspective",
+            "publisher": "The National",
+            "headline": "Middle East latest: Houthis claim attacks on Saudi gas facilities and military sites",
+            "url": "https://thenationalnews.com/news/mena/2026/11/30/live-iran-war-saudi-riyadh-houthi-missile"
           }
         ]
       },
@@ -292,26 +262,26 @@
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Nine days out, the question has moved to January",
-        "importance": 0.72,
-        "thesis": "December's hike is settled; Friday's payrolls decide whether it is the last one.",
-        "synthesis": "A quarter-point hike to 4.00%-4.25% on December 9 was priced at roughly 99% in Friday's FedWatch readings as reported. One report puts a second hike in January near 60%. November payrolls arrive Friday, with consensus near 90,000 jobs and 4.1% unemployment, and oil back near $97 is no help on inflation.",
-        "new_today": "Nothing material since Friday; the market reprices on Friday's report.",
-        "why_it_matters": "A January hike would push the 10-year toward 5% and widen the refinancing gap on 2027 maturities.",
+        "title": "Eight days out, the hike is a formality and Friday is the test",
+        "importance": 0.7,
+        "thesis": "December is priced; January depends on Friday's payrolls.",
+        "synthesis": "A quarter-point hike to 4.00%-4.25% on December 9 was priced at about 98.9% in a CME FedWatch reading as of November 30, as reported. November payrolls arrive Friday with consensus between about 85,000 (FactSet) and 90,000. The month's sharp oil decline is the main thing that has eased the inflation picture since the October meeting.",
+        "new_today": "Little: odds steady near 99%; payroll consensus edged down toward 85,000.",
+        "why_it_matters": "With a hike settled, the January follow-up is what matters for floating-rate CRE debt and refinancing spreads. A soft jobs number plus a 20% oil drop is the combination that could take it off the table.",
         "thread_id": "thread-fed-rate-path",
         "confidence": "medium",
         "sources": [
           {
-            "role": "analysis",
-            "publisher": "The Motley Fool",
-            "headline": "The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors.",
-            "url": "https://fool.com/investing/2026/11/29/federal-reserve-guarantee-hike-rates-december-good-news-for-investors"
+            "role": "primary_reporting",
+            "publisher": "Gate News (citing CME data)",
+            "headline": "Fed December rate hike odds at 98.9%, CME data shows",
+            "url": "https://www.gate.com/news/detail/fed-december-rate-hike-odds-at-989-cme-data-shows-25952916"
           },
           {
-            "role": "background",
-            "publisher": "24/7 Wall St.",
-            "headline": "Traders Now See a 95% Chance the Fed Hikes Rates in December",
-            "url": "https://247wallst.com/investing/2026/11/18/traders-now-see-a-95-chance-the-fed-hikes-rates-in-december/"
+            "role": "analysis",
+            "publisher": "The Motley Fool",
+            "headline": "There's now a 100% chance of a Fed rate hike in December",
+            "url": "https://www.fool.com/investing/2026/11/16/theres-now-100-chance-fed-rate-hike-in-december-thats-not-worst-news-for-wall-street/"
           }
         ]
       },
@@ -320,32 +290,38 @@
         "affinity": "morning",
         "topic": "sports",
         "topic_label": "Miami Sports",
-        "title": "Giannis off the bench wins in Cleveland; the Dolphins reach 1-10",
-        "importance": 0.78,
-        "thesis": "One Miami team is managing a star's Achilles while winning; the other cannot score a touchdown.",
-        "synthesis": "The Heat won 124-119 in Cleveland as Giannis Antetokounmpo scored 36 with nine rebounds in his first game off the bench in 11 years, after being listed questionable with an Achilles issue; Davion Mitchell's corner three with 37.2 seconds left broke a 118 tie. Miami is 12-7. The Dolphins lost 23-12 to the Jets, New York's first win in Miami since 2014: a 93-yard kickoff return set up a score, Miami had seven first-half penalties, and McCord's late touchdown was the team's first in 26 possessions. They are 1-10. The Canes learn their CFP ranking Tuesday before Wake Forest on Saturday.",
-        "new_today": "Heat 124-119 at Cleveland; Dolphins lose 23-12 to the Jets.",
-        "why_it_matters": "The Heat result matters for what it implies: Spoelstra is rationing Antetokounmpo's minutes. The Dolphins' season is now about the 2027 draft position.",
-        "thread_id": "thread-heat-giannis-era",
-        "confidence": "high",
+        "title": "Toney is back for Charlotte; Giannis is questionable tonight",
+        "importance": 0.72,
+        "thesis": "The Canes get their best receiver back for the ACC title game; the Heat get a new name for Giannis's leg.",
+        "synthesis": "Mario Cristobal says Malachi Toney, who missed four games after ankle surgery, is 'a go' for Saturday's ACC Championship Game against Wake Forest (11-1) in Charlotte; Miami is seeking its first title-game win, and new CFP rankings come out tonight. The Heat (12-7) host Atlanta at 7:30 tonight with Giannis Antetokounmpo questionable, now listed with left posterior tibialis tightness rather than Achilles discomfort; he says there is 'no issue'. The 1-10 Dolphins will likely keep Kyle McCord at quarterback, with Malik Willis's return from injured reserve uncertain.",
+        "new_today": "Toney cleared; Giannis's injury listing changed; McCord likely stays the starter.",
+        "why_it_matters": "Saturday decides whether the Canes play for a first-round bye or a home game. For the Heat, a change in how a leg injury is described is worth more attention than one 36-point night.",
+        "thread_id": "thread-hurricanes-fall-camp",
+        "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "ABC News (AP)",
-            "headline": "Antetokounmpo scores 36 in rare reserve appearance, leads Heat to 124-119 win over Cavaliers",
-            "url": "https://abcnews.com/Sports/wireStory/antetokounmpo-scores-36-rare-reserve-appearance-leads-heat-138520060"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "FOX Sports (AP)",
-            "headline": "Jets get first win at Miami since 2014, top reeling Dolphins 23-12",
-            "url": "https://www.foxsports.com/articles/nfl/jets-get-first-win-at-miami-since-2014-top-reeling-dolphins-2312"
+            "publisher": "CBS Sports",
+            "headline": "Miami star WR Malachi Toney 'a go' for ACC Championship Game vs. Wake Forest",
+            "url": "https://cbssports.com/college-football/news/miami-wr-malachi-toney-acc-championship-game-injury-wake-forest"
           },
           {
             "role": "local_perspective",
-            "publisher": "The Phinsider",
-            "headline": "Jets vs. Dolphins final score, immediate reactions: Miami fails across the board in loss",
-            "url": "https://www.thephinsider.com/miami-dolphins-scores-results/125386/miami-dolphins-reactions-final-score-vs-new-york-jets-week-12-winners-losers-injury-updates"
+            "publisher": "Heat Nation",
+            "headline": "Miami Heat list Giannis and Pelle Larsson as questionable vs. Atlanta",
+            "url": "https://heatnation.com/team-news/heat-list-giannis-antetokounmpo-and-pelle-larsson-as-questionable-vs-hawks/"
+          },
+          {
+            "role": "analysis",
+            "publisher": "WSVN 7News",
+            "headline": "Miami, Wake Forest have many stat similarities entering ACC championship showdown",
+            "url": "https://wsvn.com/sports/college/miami-hurricanes/miami-wake-forest-acc-championship/"
+          },
+          {
+            "role": "background",
+            "publisher": "Heavy",
+            "headline": "Dolphins announce bleak update on QB Malik Willis after Jets loss",
+            "url": "https://heavy.com/sports/nfl/miami-dolphins/bleak-injury-update-malik-willis-news/"
           }
         ]
       },
@@ -354,54 +330,60 @@
         "affinity": "morning",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "Eight days to the Seaquarium vote; the injunction is still undecided",
-        "importance": 0.6,
-        "thesis": "The county wants a 99-year lease signed before a bankruptcy deadline, and a judge may get there first.",
-        "synthesis": "The December 8 special commission meeting will take the Resilient Aquarium lease, zoning and plan amendment together for the 38-acre Virginia Key site and a 295-slip marina. Plaintiffs Aaron Stauber and Gregory Frankel have asked a circuit judge to bar the county from executing the lease, arguing Charter Article 7 requires a countywide vote for slips that would extend into Biscayne Bay. Resilient says Article 7 exempts the Seaquarium and marinas. No ruling has been reported.",
-        "new_today": "No change in substance; the clock is the news.",
-        "why_it_matters": "It sets the terms for the next public-land deal on Virginia Key, a month after voters rejected the marina referendum.",
+        "title": "A judge hears the Seaquarium case tomorrow, six days before the vote",
+        "importance": 0.68,
+        "thesis": "The lawsuit now has a court date, and it is aimed at the signature, not the vote.",
+        "synthesis": "WLRN reports a hearing on December 2 on Aaron Stauber and Gregory Frankel's motion for a temporary injunction. They argue the county charter requires voter approval to build the marina in the aquatic preserve and expand a lease that historically ended at the seawall; they are not asking to stop the December 8 commission vote, only the county's closing on the lease. County attorneys and David Martin's team say the Seaquarium's existing charter exemption covers the overhaul. Martin must buy the leasing rights from the bankrupt Dolphin Company by December 30.",
+        "new_today": "A December 2 hearing date, and clarity that the vote itself is not being challenged.",
+        "why_it_matters": "Even an approved deal could stall at signing, and Martin's December 30 deadline leaves little room for appeals. Like November's marina referendum, it turns on who gets to decide what happens to public waterfront on Virginia Key.",
         "thread_id": "thread-seaquarium-marina-redevelopment",
-        "confidence": "medium",
+        "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "CBS News Miami",
-            "headline": "2 Miami-Dade residents sue to require countywide vote on Miami Seaquarium marina development plan",
-            "url": "https://www.cbsnews.com/miami/news/miami-seaquarium-marina-lawsuit-county-charter-article-7-virginia-key/"
+            "publisher": "WLRN",
+            "headline": "Residents ask judge to block Seaquarium lease until court decides voter referendum",
+            "url": "https://www.wlrn.org/environment/2026-11-30/residents-ask-judge-to-block-seaquarium-lease-the-until-court-decides-voter-referendum"
           },
           {
             "role": "background",
-            "publisher": "Florida Politics",
-            "headline": "Committee deferral leaves Miami Seaquarium redevelopment plan treading water as deal deadline nears",
-            "url": "https://floridapolitics.com/archives/832021-committee-deferral-leaves-miami-seaquarium-redevelopment-plan-treading-water-as-deal-deadline-nears/"
+            "publisher": "Local 10",
+            "headline": "Miami Seaquarium redevelopment vote pushed to December 8 as developer warns of possible collapse",
+            "url": "https://www.local10.com/news/local/2026/11/18/miami-seaquarium-redevelopment-vote-pushed-to-december-8-as-developer-warns-of-possible-collapse/"
           }
         ]
       },
       {
-        "id": "theme-miami-cre-refis",
+        "id": "theme-anthropic-pacing",
         "affinity": "evening",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "Office delinquency hits 12.33% as the rest of CMBS eases",
-        "importance": 0.7,
-        "thesis": "The headline delinquency rate is improving because everything except office is improving.",
-        "synthesis": "Trepp's October numbers, as reported by CRE Daily, put the overall CMBS delinquency rate at 7.87%, down on the month, while office rose 17 basis points to 12.33%, the worst of any property type; retail jumped 63 basis points. Set against Trepp's estimate that three in four maturing Class A office loans need fresh equity, and a Fed about to hike, the divergence is the story: capital is flowing back to everything but office.",
-        "new_today": "October delinquency data: office 12.33%, overall 7.87%.",
-        "why_it_matters": "For CRE underwriting, the spread between office and everything else is now the variable that matters, and a hike plus a possible January follow-up widens it.",
-        "thread_id": "thread-cre-capital-markets-2026",
+        "topic": "living",
+        "topic_label": "Art of Living",
+        "title": "A company argues for waiting, and the market pays it to",
+        "importance": 0.78,
+        "thesis": "Anthropic says it will slow down, and its shares had their best day since listing.",
+        "synthesis": "In an essay published November 30, 'We Must Pace the Frontier, Part 2', Dario Amodei writes that Anthropic delayed pretraining its next model by at least six weeks, from November to January, mainly to improve the security around its model weights and the quality of its alignment. Coverage says the company will also wait two weeks after training a frontier model before using it on research to improve future models, and that it is asking Congress for a mandated pause on AI self-improvement. Amodei calls the delay precautionary, not a response to an incident. The stock rose about 15.9% to $106.45, its first close above $100; critics quoted by TechCrunch say the company's lobbying tells a different story.",
+        "new_today": "The delay and the two-week wait are new; so is the stock's first close above $100.",
+        "why_it_matters": "It is rare to see restraint rewarded in real time, and worth asking why investors cheered: a credible promise to go slower can read as confidence about who will be allowed to keep going. Whether the essay is principle or positioning, it puts a cost on haste, which is an idea worth an evening.",
+        "thread_id": "thread-anthropic-ipo",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "CRE Daily",
-            "headline": "CMBS Delinquency Rate Dips to 7.87% as Retail Jumps 63 bps",
-            "url": "https://www.credaily.com/briefs/cmbs-delinquency-rate-dips-to-7-87-as-retail-jumps-63-bps/"
+            "publisher": "Dario Amodei",
+            "headline": "We Must Pace the Frontier, Part 2",
+            "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
           },
           {
-            "role": "background",
-            "publisher": "Commercial Property Executive",
-            "headline": "2026 CMBS Delinquency Rates",
-            "url": "https://www.commercialsearch.com/news/cmbs-delinquency-rates/"
+            "role": "analysis",
+            "publisher": "TechCrunch",
+            "headline": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+            "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+          },
+          {
+            "role": "counterpoint",
+            "publisher": "The Motley Fool",
+            "headline": "Why Anthropic stock is up today",
+            "url": "https://www.fool.com/investing/2026/11/30/why-anthropic-stock-is-up-today/"
           }
         ]
       },
@@ -410,79 +392,85 @@
         "affinity": "evening",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "Art Week begins; the fairs open tomorrow",
+        "title": "NADA opens downtown; Basel's robots arrive Wednesday",
         "importance": 0.62,
-        "thesis": "Today is programming and parties; the fairs proper start Tuesday, and the Convention Center opens to the public on Friday.",
-        "synthesis": "Miami Art Week runs November 30 to December 6. Untitled, on Ocean Drive at 12th Street, has its preview Tuesday and public days December 2-6. NADA's 24th edition, at Ice Palace Studios downtown, runs December 1-5 with more than 130 galleries, 45 of them new. Art Basel Miami Beach, with 272 exhibitors, has VIP days December 2-3 and public days December 4-6. Rain chances of 40%-50% today and showers into Tuesday, with highs in the low to mid-80s.",
-        "new_today": "The week starts; fair dates and exhibitor counts confirmed.",
-        "why_it_matters": "It is the week the city is most itself and least itself at once. NADA and Untitled reward a weekday visit before the Basel crowds.",
+        "thesis": "Today belongs to the smaller fairs, which is where the looking is easiest.",
+        "synthesis": "NADA's 24th edition opens today at Ice Palace Studios downtown with more than 130 galleries and artist-run spaces from 27 countries, and Untitled holds its VIP preview on Ocean Drive at 12th Street before public days December 2-6. Art Basel Miami Beach has VIP days December 2-3 and public days December 4-6; its announced highlights include the US debut of studio DRIFT's 'Murmuring Minds', 30 autonomous robots that respond to visitors, Rosana Paulino's bronze 'Crisálida' with Mendes Wood DM, and Claire Falkenstein's copper-tube sculpture 'Untitled (Surf)'. Off-site and free, Public Art Fund's 'Between Tides' puts six artist-designed ping-pong tables in Collins Park.",
+        "new_today": "NADA opens; Basel highlights announced.",
+        "why_it_matters": "The free things are the best deal of the week: Collins Park's tables need no ticket and no crowd strategy. If you go to one fair, NADA on a weekday is the calm choice.",
         "thread_id": null,
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
+            "publisher": "Art Basel",
+            "headline": "Art Basel announces further highlights of its 2026 Miami Beach edition",
+            "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1"
+          },
+          {
+            "role": "background",
             "publisher": "Whitewall",
             "headline": "Miami Art Fairs 2026: Your Guide to Art Week",
             "url": "https://whitewall.art/art/your-guide-to-the-miami-art-fairs-2026/"
           },
           {
             "role": "analysis",
-            "publisher": "Surface",
-            "headline": "An Overview of Miami Art Week 2026",
-            "url": "https://www.surfacemag.com/articles/miami-art-week-2026-highlights/"
+            "publisher": "My Modern Met",
+            "headline": "Art Basel announces new highlights to look forward to at 2026 Miami Beach",
+            "url": "https://mymodernmet.com/art-basel-miami-beach-2026-highlights/"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-11-30",
-      "title": "The Work of Art in the Age of Mechanical Reproduction",
-      "creator": "Walter Benjamin (1935; Marxists Internet Archive text)",
-      "format": "essay",
-      "minutes": 50,
-      "why": "Benjamin argues that reproduction strips an artwork of its 'aura', its presence in one time and place, and asks what art becomes once it is made to be copied and exhibited. Read it the week 272 galleries fill the Convention Center and every booth is photographed thousands of times a day: it is a better guide to Art Week than any fair map.",
-      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/benjamin.htm",
+      "id": "rh-2026-12-01",
+      "title": "The Machine Stops",
+      "creator": "E. M. Forster (1909; Standard Ebooks text)",
+      "format": "short story",
+      "minutes": 45,
+      "why": "Forster imagines a humanity living underground, each person in a cell, every need met and every conversation conducted through an all-providing Machine that people come to worship. Read it the day an AI company is paid to slow down: written in 1909, it is still the clearest account of what is lost when nobody can do anything without the machine, and nobody remembers how it works.",
+      "url": "https://standardebooks.org/ebooks/e-m-forster/short-fiction/text/the-machine-stops",
       "related_interest": "living"
     },
     "beautiful_thing": {
-      "id": "bt-2026-11-30",
-      "title": "\"Untitled\" (Portrait of Ross in L.A.)",
-      "creator": "Félix González-Torres",
-      "era": "1991",
-      "body": "González-Torres, born in Cuba in 1957, made this portrait of his partner Ross Laycock, who died of an AIDS-related illness in 1991, as a pile of individually wrapped candies in multicolored wrappers with an ideal weight of 175 pounds, Laycock's ideal body weight. Visitors are invited to take a piece, so the pile diminishes through the day and is replenished; the work is in the Art Institute of Chicago's collection. Notice what the piece asks of you: it is completed by being given away, the opposite of everything a fair week is built to do.",
-      "url": "https://en.wikipedia.org/wiki/%22Untitled%22_(Portrait_of_Ross_in_L.A.)",
+      "id": "bt-2026-12-01",
+      "title": "Blanco y Verde (series)",
+      "creator": "Carmen Herrera",
+      "era": "1959-1971",
+      "body": "Herrera, born in Havana in 1915, considered Blanco y Verde her most important series: white canvases cut by sharp fields of green, painted over more than a decade that drew almost no critical attention. She sold her first painting in 2004, at 89, and the Whitney gave her a retrospective, 'Lines of Sight', in 2016, when she was 101; she died in 2022. Notice how little is on the canvas and how much the edge between the two colors does, and hold it against a week when thousands of works are competing to be noticed in a few days.",
+      "url": "https://whitney.org/exhibitions/carmen-herrera",
       "image": null,
-      "alt": "A heap of candies in shiny multicolored wrappers spilling across a gallery floor into a corner."
+      "alt": "A white rectangular canvas interrupted by a narrow, sharp-edged wedge of green."
     },
-    "noticing_prompt": "This week a lot of people in Miami will photograph art instead of looking at it. Before you take a picture of anything today, look at it for the length of one slow breath first, and notice whether you still want the picture.",
+    "noticing_prompt": "Anthropic has decided to wait two weeks before using its own newest model on its hardest work. Today, pick one thing you would normally answer at once, a message or a decision, and let it wait until tomorrow; notice whether it looks different then.",
     "daily_puzzle": {
-      "id": "dp-2026-11-30",
-      "type": "wordplay",
-      "prompt": "Rearrange the letters of NEW DOOR to make one word.",
-      "hint": "Read the instruction again, very literally.",
-      "solution": "ONE WORD.",
-      "explanation": "The seven letters of NEW DOOR are exactly the letters of ONE WORD, which is precisely what the prompt asked you to make."
+      "id": "dp-2026-12-01",
+      "type": "riddle",
+      "prompt": "I have cities, but no houses. I have forests, but no trees. I have rivers, but no water. What am I?",
+      "hint": "You would unfold me before a trip.",
+      "solution": "A map.",
+      "explanation": "A map shows cities, forests and rivers as names and symbols, without any of the things themselves."
     },
     "evening_unwind": {
-      "id": "eu-2026-11-30",
+      "id": "eu-2026-12-01",
       "evening_quote": {
-        "text": "Be like the promontory against which the waves continually break, but it stands firm and tames the fury of the water around it.",
+        "text": "Men seek retreats for themselves, houses in the country, sea-shores, and mountains... But this is altogether a mark of the most common sort of men, for it is in thy power whenever thou shalt choose to retire into thyself.",
         "attribution": "Marcus Aurelius",
-        "source": "Meditations, 4.49 (George Long translation)"
+        "source": "Meditations, 4.3 (George Long translation)"
       },
-      "evening_prompt": "Of today's headlines, the oil quotas, the mine claims, the hearings still to come, which one did you check more than once, and did checking it again change anything you would do?"
+      "evening_prompt": "Of everything you answered quickly today, which one would have been better for a day's wait?"
     },
     "reading_queue": [
       {
         "title": "The Radical Reasons Why You Dream of Making Things by Hand",
         "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
         "verdict": "weekend",
-        "reason": "Still the only saved item, and still worth a Saturday; it pairs well with Benjamin on the handmade and the copied."
+        "reason": "Still the only saved item; after Forster's Machine tonight, it is the natural Saturday read."
       }
     ],
     "quote": {
-      "text": "Men are disturbed not by the things which happen, but by the opinions about the things.",
-      "attribution": "Epictetus, Enchiridion 5 (George Long translation)"
+      "text": "Do not disturb thyself by thinking of the whole of thy life.",
+      "attribution": "Marcus Aurelius, Meditations 8.36 (George Long translation)"
     }
   },
   "threads": [
@@ -491,9 +479,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-11-30",
-      "updates": 126,
-      "current_state": "OPEC+ ended its November 29 ministerial without 2027 quotas: current targets hold through Q1 2027, the DeGolyer and MacNaughton capacity assessment becomes the reference for baselines (consultations through March), and the decision moves to June 6, 2027. Iraq (quota 4.431 million b/d) disputes its capacity rating; Kazakhstan wants a higher estimate. At sea, the IRGC claims a third tanker struck a mine off Ghanam Island (unconfirmed); CENTCOM says it struck an Iranian unmanned surface vessel laying mines and that primary transit routes are clear. One report counts 109 Hormuz crossings in 72 hours vs. a 2025 average of 138 a day. Brent futures about $96.72 (+1.3%) early November 30.",
+      "last_updated": "2026-12-01",
+      "updates": 127,
+      "current_state": "Prices are falling despite the noise at sea: WTI $82.40 and February Brent $90.44 at the November 30 settle, after the steepest monthly drop since March 2020, with Middle East exports continuing. OPEC+ deferred 2027 quotas to June 6, 2027. At sea, IRGC mine claims (three) remain unconfirmed; maritime agencies describe several recent incidents as strikes by unidentified projectiles, and UKMTO issued three warnings off Oman and the UAE on November 30.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1124,6 +1112,11 @@
           "date": "2026-11-30",
           "summary": "OPEC+ defers 2027 quotas to a June 6, 2027 meeting, keeping current targets through Q1 and adopting the DeGolyer and MacNaughton capacity assessment as the baseline reference; Iraq and Kazakhstan dispute their numbers. IRGC claims a third tanker hit a mine off Ghanam Island; CENTCOM says it struck an Iranian unmanned vessel trying to lay mines and that primary transit routes are clear. Brent futures about $96.72 early Monday.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-01",
+          "summary": "November closed with WTI down nearly 21%, its biggest monthly loss since March 2020, and Brent down more than 18%. On November 30 WTI settled at $82.40 (-0.8%); expiring January Brent settled at $95.66 and the more active February contract at $90.44 (-0.4%). UKMTO issued three warnings on November 30 about attacks on vessels off Oman and the UAE.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -1132,9 +1125,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "updates": 122,
-      "current_state": "December 8-9 meeting: a quarter-point hike to 4.00%-4.25% priced at about 99% (CME FedWatch, November 27, as reported: 98.9%-99.2%); one report puts a second hike in January near 60%. November jobs report Friday, December 4 (consensus about 90,000, unemployment 4.1%). 10-year about 4.93% at the November 27 close.",
+      "current_state": "December 8-9 meeting: a quarter-point hike to 4.00%-4.25% priced at about 98.9% (CME FedWatch reading as of November 30, as reported). The 10-year closed November near 4.93%, essentially unchanged on the month. November jobs report Friday, December 4: consensus about 85,000 (FactSet) to 90,000.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2079,9 +2072,9 @@
       "title": "Heat: the Giannis era begins",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-11-30",
-      "updates": 39,
-      "current_state": "12-7 after a 124-119 win at Cleveland on November 29. Antetokounmpo scored 36 with nine rebounds coming off the bench (questionable beforehand with an Achilles issue); Adebayo 19; Davion Mitchell hit the go-ahead corner three with 37.2 seconds left. Watch how the Achilles is managed.",
+      "last_updated": "2026-12-01",
+      "updates": 40,
+      "current_state": "12-7, fourth in the East, two straight wins. Antetokounmpo (36 off the bench at Cleveland November 29) is questionable for December 1 vs. Atlanta with left posterior tibialis tightness and has publicly denied an Achilles problem.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2272,6 +2265,11 @@
           "date": "2026-11-30",
           "summary": "Won 124-119 at Cleveland: Antetokounmpo 36 points off the bench (his first reserve appearance in 11 years, listed questionable with an Achilles issue); Davion Mitchell's corner three with 37.2 seconds left broke a 118 tie. 12-7.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-01",
+          "summary": "Listed questionable for Tuesday's home game against Atlanta (7:30 p.m., Kaseya Center) with left posterior tibialis tightness, after Sunday's 'Achilles discomfort' listing in Cleveland; Antetokounmpo says there is 'no issue'.",
+          "change_type": "watch"
         }
       ]
     },
@@ -2280,9 +2278,9 @@
       "title": "Dolphins rebuild under Hafley",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-11-30",
-      "updates": 88,
-      "current_state": "1-10 after a 23-12 home loss to the Jets on November 29, five straight defeats and 0-5 at Hard Rock Stadium. Kyle McCord threw for 218 yards, a touchdown and two interceptions; seven first-half penalties; Hafley called the kickoff coverage \"not acceptable\". The late touchdown to Greg Dulcich was Miami's first in 26 possessions.",
+      "last_updated": "2026-12-01",
+      "updates": 89,
+      "current_state": "1-10 after the 23-12 home loss to the Jets, five straight defeats. Kyle McCord likely keeps starting; Malik Willis's return from IR is uncertain. Next: Denver. Miami and the Chargers share the worst record in the league, which puts the No. 1 pick in play.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2723,6 +2721,11 @@
           "date": "2026-11-30",
           "summary": "Lost 23-12 at home to the Jets: 1-10, five straight losses, 0-5 at home. Jets' first win in Miami since 2014; a 93-yard Isaiah Davis kickoff return set up a score; McCord 218 yards, 1 TD, 2 INT; Miami's late TD ended a 26-possession touchdown drought.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-01",
+          "summary": "Monday: Hafley unsure whether Malik Willis returns from injured reserve after the Denver game; McCord may remain starter beyond Week 13. Reports note Miami and the Chargers are tied for the league's worst record.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -2731,9 +2734,9 @@
       "title": "Miami Hurricanes fall camp and the Mensah era",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-11-30",
-      "updates": 47,
-      "current_state": "11-1 (9-0 ACC). ACC Championship Game vs. Wake Forest, Saturday, December 5, Charlotte; Miami beat Wake earlier this season. Ranked No. 7 (Wake No. 8) in the last CFP rankings; new rankings Tuesday, December 1. Analysts expect both teams to make the 12-team field whoever wins.",
+      "last_updated": "2026-12-01",
+      "updates": 48,
+      "current_state": "11-1 (9-0 ACC). ACC Championship Game vs. Wake Forest (11-1), Saturday, December 5, Charlotte; Malachi Toney returns from ankle surgery. Miami is seeking its first ACC title-game win. New CFP rankings Tuesday night; both teams are widely expected to make the field, with the winner chasing a bye or a home game.",
       "timeline": [
         {
           "date": "2026-08-14",
@@ -2969,6 +2972,11 @@
           "date": "2026-11-29",
           "summary": "Beat Boston College 45-11 at home on November 28: Darian Mensah 29-of-40, 431 yards, five touchdowns; defense held BC to 2.5 yards per play with five sacks. 11-1, 9-0 ACC, the program's first unbeaten conference slate in 23 years.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-01",
+          "summary": "Cristobal says WR Malachi Toney, out four games after ankle surgery, is 'a go' for the ACC Championship Game vs. Wake Forest on Saturday in Charlotte.",
+          "change_type": "improved"
         }
       ]
     },
@@ -3572,9 +3580,9 @@
       "title": "Miami Seaquarium's marina redevelopment",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-11-30",
-      "updates": 9,
-      "current_state": "Special County Commission meeting December 8 on the 99-year Resilient Aquarium (Terra Group/David Martin) lease, zoning and plan amendment for the 38-acre site and a 295-slip marina. Plaintiffs Aaron Stauber and Gregory Frankel have asked an Eleventh Judicial Circuit judge to bar the county from executing the lease, arguing Charter Article 7 requires a countywide vote; Resilient says Article 7 exempts the Seaquarium and marinas and calls the claim frivolous. No ruling reported. December 30 outside date in bankruptcy court.",
+      "last_updated": "2026-12-01",
+      "updates": 10,
+      "current_state": "Injunction hearing December 2 in the Eleventh Judicial Circuit (plaintiffs Aaron Stauber and Gregory Frankel; target is lease execution, not the vote). Special County Commission meeting December 8 on the 99-year Resilient Aquarium lease, zoning and plan amendment for the 38-acre site and 295-slip marina. Martin must close the purchase of the leasing rights by December 30. County and developer argue the Seaquarium's existing Charter exemption covers the overhaul.",
       "timeline": [
         {
           "date": "2026-08-02",
@@ -3620,6 +3628,11 @@
           "date": "2026-11-29",
           "summary": "Two plaintiffs ask a judge to bar the mayor from signing the lease until a court resolves whether the charter requires a referendum on commercial use of park land.",
           "change_type": "watch"
+        },
+        {
+          "date": "2026-12-01",
+          "summary": "WLRN reports a court hearing on December 2 on the plaintiffs' motion for a temporary injunction; they seek to stop the county from closing on the lease, not to stop the December 8 vote. Terra/David Martin faces a December 30 deadline to buy the leasing rights from the bankrupt Dolphin Company.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -4183,9 +4196,9 @@
       "title": "Houthi capture of Yemen's Red Sea coast and the Bab el-Mandeb strait",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "updates": 15,
-      "current_state": "Active again as of November 29: coalition strikes on Ras Isa (five targets) and about 19 Houthi missile and drone sites (counts vary by report); Houthis claim hits on Jeddah port and Saudi gas and military targets, which Saudi authorities have not confirmed, and urge workers and ships to leave Saudi Red Sea ports. Matters because the Red Sea route (Yanbu, the East-West pipeline) is Saudi Arabia's way around Hormuz.",
+      "current_state": "Active again as of November 29: coalition strikes on Ras Isa (five targets) and about 19 Houthi missile and drone sites (counts vary by report); Houthis claim hits on Jeddah port and Saudi gas and military targets, which Saudi authorities have not confirmed, and urge workers and ships to leave Saudi Red Sea ports. Matters because the Red Sea route (Yanbu, the East-West pipeline) is Saudi Arabia's way around Hormuz. As of November 30, The National reports the Houthis warning that Jeddah and all Saudi Red Sea ports will be targeted; Saudi Arabia says it intercepted missiles aimed at Riyadh and the Eastern Province.",
       "timeline": [
         {
           "date": "2026-09-14",
@@ -4394,9 +4407,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-11-30",
-      "updates": 20,
-      "current_state": "After the S&P 500's best week since April 2025 (+5.6%-5.7% to 7,297.49 on November 27; Nasdaq +6.7% to 24,129.50), futures pointed higher again early November 30, led by tech. The full-volume test is this week: Huang on the Hill December 1 and 3, payrolls December 4. The S&P is still about 7% below its October 6 record.",
+      "last_updated": "2026-12-01",
+      "updates": 21,
+      "current_state": "The rebound extended into month-end (S&P 500 7,344.45, Nasdaq 24,479.21 on November 30), but November closed with losses across all three indexes: S&P -3.11%, its third straight monthly decline; Nasdaq -3.77%. This week tests it: Huang's closed-door House interview December 1, Senate Banking December 3, payrolls December 4.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -4497,6 +4510,11 @@
           "date": "2026-11-30",
           "summary": "Futures extend the rebound into Monday: Nasdaq-100 futures up about 0.8%-1.1%, S&P 500 futures up about 0.4%, Dow futures near flat early November 30.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-01",
+          "summary": "Monday, November 30: S&P 500 +0.64% to 7,344.45, Nasdaq +1.45% to 24,479.21, Dow +0.10% to 50,823.73, led by chips, AI and Anthropic. November still closed down: S&P -3.11% (third straight monthly decline), Nasdaq -3.77%, Dow -1.83%.",
+          "change_type": "improved"
         }
       ]
     },
@@ -4505,9 +4523,9 @@
       "title": "Nvidia after Jensen Huang",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-11-30",
-      "updates": 15,
-      "current_state": "GTC Washington runs November 30-December 3 at the Reagan Building; Nvidia reassigned the December 1 keynote from Huang to four vice presidents (Buck, Boitano, Briski, Lebaredian). Huang faces closed-door House questioning (Foreign Affairs, Intelligence, China Select Committee) on December 1, general counsel Tim Teter on December 2, and testifies as sole witness before Senate Banking (chair Tim Scott) on December 3. Topics: export controls and governance after his resignation and reinstatement. Nasdaq-100 futures up 0.8%-1.1% early November 30.",
+      "last_updated": "2026-12-01",
+      "updates": 16,
+      "current_state": "GTC Washington runs through December 3 at the Reagan Building, with Ian Buck leading the keynote slot Huang vacated, the first GTC keynote Huang has missed since 2009. Huang sits for a closed-door House interview December 1; Teter follows December 2; Huang testifies publicly before Senate Banking December 3 at 10:00 ET. A House committee has disclosed that roughly 900,000 Nvidia and AMD chips were approved for Chinese companies between December 2025 and May 2026; how many shipped is unclear.",
       "timeline": [
         {
           "date": "2026-11-12",
@@ -4583,6 +4601,11 @@
           "date": "2026-11-30",
           "summary": "GTC Washington opens November 30; the December 1 keynote is reassigned from Huang to vice presidents Ian Buck, Justin Boitano, Kari Briski and Rev Lebaredian.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-01",
+          "summary": "Reports confirm Huang's closed-door, transcribed interview with House Foreign Affairs, Intelligence and China select committees is Tuesday, December 1 (release of transcripts undecided); general counsel Tim Teter faces the same panels Wednesday; Huang is sole witness at Senate Banking Thursday at 10:00 ET. Ian Buck leads the GTC keynote slot.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -4591,9 +4614,9 @@
       "title": "Anthropic's IPO",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-11-29",
-      "updates": 12,
-      "current_state": "Closed November 27 at $91.88, back above the $83 IPO price. Aggregator sites citing the prospectus point to a first staged lockup release on December 15 (up to roughly 300 million shares) and possible Nasdaq-100 inclusion in December; neither confirmed from a primary source here.",
+      "last_updated": "2026-12-01",
+      "updates": 13,
+      "current_state": "Closed November 30 at $106.45 (+15.9%), first close above $100 and about 28% above the $83 IPO price, a week after trading as low as $73.85. The move followed Amodei's November 30 essay announcing a pretraining delay of at least six weeks (November to January) and a two-week wait before using new frontier models for capabilities research. Reported December 15 lockup release and possible Nasdaq-100 inclusion remain unconfirmed from a primary source here.",
       "timeline": [
         {
           "date": "2026-11-14",
@@ -4654,6 +4677,11 @@
           "date": "2026-11-28",
           "summary": "Back above the $83 offer: +11% to $91.88 in the Black Friday rally.",
           "change_type": "reversed"
+        },
+        {
+          "date": "2026-12-01",
+          "summary": "Shares rose about 15.9% on November 30 to $106.45, the first close above $100 since the IPO (intraday high $108.66), after Dario Amodei's essay 'We Must Pace the Frontier, Part 2' said Anthropic had delayed pretraining its next model by at least six weeks, to January. The stock had traded as low as $73.85 the previous week.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -4714,7 +4742,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-11-30T09:30:00-05:00",
+    "content_freshness": "2026-12-01T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
