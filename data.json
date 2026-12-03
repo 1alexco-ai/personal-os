@@ -1,239 +1,185 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-12-02",
-    "date": "2026-12-02",
+    "id": "2026-12-03",
+    "date": "2026-12-03",
     "type": "weekday",
-    "generated_at": "2026-12-02T09:30:00-05:00",
+    "generated_at": "2026-12-03T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
       "greeting": "Good morning",
       "body_paragraphs": [
-        "Good morning. Wednesday, December 2.",
-        "Monday's calm lasted one session. On Tuesday oil had its best day in more than two months: Brent rose 4.8% to $94.79 after Iran claimed three tankers hit mines in Hormuz and the President said the US no longer needs a deal. The same day, firm factory and job-openings data pushed the 10-year back above 5%. A week before the Fed, the two forces that had been easing pressure on rates both turned the other way.",
-        "Stocks did not seem to mind. The S&P 500 rose 0.8% to 7,404 and Nasdaq 1.3%, led by Nvidia, even as Jensen Huang spent about twelve hours behind closed doors with House committees. Chairman Mast accused him of 'willful blindness'; a Democrat says he acknowledged some chips reached China. Without a transcript, both claims rest on lawmakers' accounts. His public hearing is Thursday.",
-        "Closer to home: a judge hears the Seaquarium injunction today, Basel's VIP doors open, Giannis played through the questionable tag, and the Canes are sixth going into Charlotte.",
-        "Worth your attention: the 10-year, and what Huang says in public on Thursday."
+        "Good morning. Thursday, December 3.",
+        "Two accounts of the same story now sit side by side. On Wednesday Nvidia's general counsel, Tim Teter, told House investigators things his CEO did not: committee leaders say his version of the Megaspeed episode needs 'reconciliation' with Jensen Huang's, and that he disclosed a job approach from a suspected Chinese agent. Nvidia fell about 3%. At 10 a.m. Huang testifies in public before the Senate Banking Committee, with an apology already in his prepared remarks.",
+        "The market absorbed it well. The S&P 500 finished flat at 7,401, the Dow rose for a seventh day, and two of every three stocks gained. Underneath, the pressure has not moved: Brent held near $95 as Iran threatened regional oil terminals, the 10-year stayed around 5.08%, and a middling ADP report of 76,000 jobs left a quarter-point hike priced at about 91%.",
+        "At home, a judge declined to block the Seaquarium deal before Tuesday's commission vote, and Basel's first day sold steadily but slowly.",
+        "Worth your attention: what Huang says on the record this morning, and Friday's payrolls."
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-hormuz-oil",
-          "label": "One day undid a week of oil’s decline"
+          "target_id": "theme-nvidia-washington-week",
+          "label": "The lawyer remembered more than the CEO"
         },
         {
           "target_type": "theme",
           "target_id": "theme-fed-december-hike",
-          "label": "The 10-year is back above 5%"
+          "label": "76,000 jobs, and the hike still priced"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-nvidia-washington-week",
-          "label": "Twelve hours, and 'I do not recall'"
+          "target_id": "theme-seaquarium-lease",
+          "label": "The judge leaves it to the commission, for now"
         }
       ]
     },
     "market_context": [
       {
         "label": "S&P 500",
-        "value": "7,404.20",
-        "change": "+59.47 (+0.8%)",
-        "observed": "Close, Tuesday, December 1, 2026",
-        "note": "Third straight gain, the first three-day winning streak since late October."
+        "value": "7,401.26",
+        "change": "-2.94 (-0.04%)",
+        "observed": "Close, Wednesday, December 2, 2026",
+        "note": "Essentially flat; ends a three-day winning run. Two of three S&P stocks rose (AP)."
       },
       {
         "label": "Nasdaq Composite",
-        "value": "24,800.05",
-        "change": "+320.84 (+1.31%)",
-        "observed": "Close, Tuesday, December 1, 2026",
-        "note": "Led by Nvidia and chips; Anthropic +4.05% to $110.76."
+        "value": "24,689.01",
+        "change": "-111.03 (-0.45%)",
+        "observed": "Close, Wednesday, December 2, 2026",
+        "note": "Nvidia down about 3% amid the House inquiry. Dow +0.63% to 51,257.32, seventh straight gain."
       },
       {
         "label": "10-year Treasury",
-        "value": "about 5.05%-5.07%",
-        "change": "up roughly 12-14 bp from about 4.93%",
-        "observed": "December 1, 2026, as reported (intraday and late readings vary by source)",
-        "note": "Back above 5% after firm ISM and JOLTS data and higher oil."
+        "value": "about 5.08%",
+        "change": "up roughly 2 bp",
+        "observed": "December 2, 2026, as reported (5.076%-5.082% by source)",
+        "note": "Holding above 5% for a second session."
       },
       {
         "label": "Crude oil",
-        "value": "Brent (Feb) $94.79; WTI (Jan) $86.41",
-        "change": "Brent +4.8%, WTI +4.9%",
-        "observed": "Settlement, Tuesday, December 1, 2026",
-        "note": "Strongest one-day gain in more than two months; Brent near $95 early December 2."
+        "value": "Brent about $95.4; WTI $86.99",
+        "change": "Brent about +0.5%, WTI +0.7%",
+        "observed": "Settlement, Wednesday, December 2, 2026 (Brent $95.33 CNBC, $95.43 Reuters-based)",
+        "note": "Held Tuesday's jump despite a 3.3 million-barrel US crude build."
       },
       {
         "label": "FOMC",
-        "value": "3.75%-4.00%; decision December 9 (7 days)",
-        "change": "Quarter-point hike about 94% in one tally; one report puts 50 bp odds at 11.1%",
-        "observed": "Market pricing as reported December 1, 2026; sources do not fully agree",
-        "note": "November payrolls Friday, December 4."
+        "value": "3.75%-4.00%; decision December 9 (6 days)",
+        "change": "CME FedWatch about 91.5% for +25 bp, 8.5% for +50 bp",
+        "observed": "Market pricing as reported December 2, 2026",
+        "note": "November payrolls Friday, December 4; consensus roughly 86,000-90,000."
       }
     ],
     "public_day_context": {
-      "date_label": "Wednesday, December 2, 2026",
-      "weather": "NBC6 (forecast issued November 29): partly sunny, high near 84°F, light east wind, rain chances low midweek. Showers may return by Saturday.",
-      "public_event": "Art Basel Miami Beach VIP preview begins (public days December 4-6). Seaquarium injunction hearing. Nvidia general counsel Tim Teter's House interview."
+      "date_label": "Thursday, December 3, 2026",
+      "weather": "Mostly sunny and warm: high about 83-84°F, low in the upper 70s, east wind 10-15 mph. Slight chance of a passing shower (forecasts range from 10% to 40%).",
+      "public_event": "Jensen Huang testifies before the Senate Banking Committee, 10 a.m. ET. Art Basel Miami Beach VIP day two; public days December 4-6."
     },
     "what_changed": [
       {
-        "id": "delta-oil-reversal",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "change_type": "reversed",
-        "title": "Oil jumped about 5% in one session",
-        "previous_state": "WTI settled at $82.40 and February Brent at $90.44 on November 30, after the worst month since March 2020.",
-        "current_state": "On December 1 Brent settled at $94.79 (+4.8%) and WTI at $86.41 (+4.9%) on Iranian mine claims and Trump’s remarks.",
-        "why_it_matters": "It takes back much of the disinflation help the Fed was getting from oil.",
-        "confidence": "high",
-        "source": {
-          "publisher": "Yahoo Finance (Reuters)",
-          "url": "https://uk.finance.yahoo.com/news/oil-steadies-5-rally-tanker-022610022.html"
-        }
-      },
-      {
-        "id": "delta-no-iran-deal",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "change_type": "worsened",
-        "title": "Trump says the US no longer needs a deal with Iran",
-        "previous_state": "Mediators, including the UN chief, were publicly optimistic about reviving talks.",
-        "current_state": "Trump said on December 1 'we don't think we need an agreement any longer'; Qatar says mediation continues.",
-        "why_it_matters": "Without the prospect of a deal, the risk premium in oil has no obvious ceiling.",
-        "confidence": "high",
-        "source": {
-          "publisher": "CBS News",
-          "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
-        }
-      },
-      {
-        "id": "delta-huang-diversion",
+        "id": "delta-teter-contradicts",
         "thread_id": "thread-nvidia-huang-board",
         "change_type": "advanced",
-        "title": "Lawmakers say Huang acknowledged chips reached China",
-        "previous_state": "Huang had denied that Nvidia chips were diverted to China; the House interview was scheduled for December 1.",
-        "current_state": "After about 12 hours behind closed doors, Rep. Meeks says Huang acknowledged some diversion and Chairman Mast cited 'willful blindness'; no transcript has been released.",
-        "why_it_matters": "It changes the footing for Thursday's public Senate hearing.",
+        "title": "Nvidia's lawyer gave a different account than Huang",
+        "previous_state": "Lawmakers said Huang acknowledged some chip diversion in a 12-hour closed interview; no transcript was public.",
+        "current_state": "On December 2 Chairman Moolenaar said Teter's account of Megaspeed differed from Huang's, and Rep. Meeks said Teter disclosed a job approach by a suspected Chinese agent that Huang had not mentioned.",
+        "why_it_matters": "It raises the stakes for Huang's public Senate testimony this morning.",
+        "confidence": "medium",
+        "source": {
+          "publisher": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/"
+        }
+      },
+      {
+        "id": "delta-seaquarium-no-injunction",
+        "thread_id": "thread-seaquarium-marina-redevelopment",
+        "change_type": "advanced",
+        "title": "Judge declines to block the Seaquarium deal before the vote",
+        "previous_state": "An injunction hearing was set for December 2; the outcome was unknown.",
+        "current_state": "Judge Peter Lopez said ruling before the December 8 commission vote would be premature, leaving open a later challenge to any approved lease.",
+        "why_it_matters": "The vote goes ahead; the court fight resumes against Martin's December 30 deadline.",
+        "confidence": "high",
+        "source": {
+          "publisher": "Miami Herald (via Yahoo News)",
+          "url": "https://www.yahoo.com/news/politics/articles/miami-dade-judge-declines-intervene-160652813.html"
+        }
+      },
+      {
+        "id": "delta-adp-november",
+        "thread_id": "thread-fed-rate-path",
+        "change_type": "new",
+        "title": "ADP: 76,000 private jobs in November",
+        "previous_state": "Firm ISM and JOLTS data had pushed the 10-year above 5% and hike odds near 94%.",
+        "current_state": "ADP reported +76,000 for November, with October revised down to 67,000; hike odds held near 91.5% for 25 bp, 8.5% for 50 bp.",
+        "why_it_matters": "It removes nothing from the hike case; Friday's payrolls decide whether 50 bp stays a tail.",
+        "confidence": "high",
+        "source": {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+        }
+      },
+      {
+        "id": "delta-nasdaq-rotation",
+        "thread_id": "thread-ai-regulation-selloff",
+        "change_type": "reversed",
+        "title": "Chips led down instead of up",
+        "previous_state": "Nvidia and chips led a third straight S&P gain to 7,404.20 on December 1.",
+        "current_state": "On December 2 Nvidia fell about 3%, the Nasdaq about 0.4%, and the S&P finished essentially flat at 7,401.26 while the Dow rose for a seventh day.",
+        "why_it_matters": "Leadership turned over without the index breaking, a sign of breadth rather than panic.",
+        "confidence": "medium",
+        "source": {
+          "publisher": "AP via WTOP",
+          "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-2-2026"
+        }
+      },
+      {
+        "id": "delta-iran-terminal-threat",
+        "thread_id": "thread-iran-hormuz-crisis",
+        "change_type": "worsened",
+        "title": "Iran threatens regional oil terminals; Brent holds near $95",
+        "previous_state": "Oil jumped about 5% on December 1 on mine claims and Trump's 'no deal' remarks.",
+        "current_state": "Brent added about 0.5% on December 2 to near $95.4 as Iran's military chief threatened energy infrastructure across the region if Iran's is attacked.",
+        "why_it_matters": "The risk has widened from tankers to terminals, which keeps a floor under oil into the Fed.",
         "confidence": "medium",
         "source": {
           "publisher": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
-        }
-      },
-      {
-        "id": "delta-ten-year-five",
-        "thread_id": "thread-fed-rate-path",
-        "change_type": "worsened",
-        "title": "The 10-year crossed back above 5%",
-        "previous_state": "The 10-year ended November near 4.93%, roughly unchanged on the month.",
-        "current_state": "It rose to about 5.05%-5.07% on December 1 after firm ISM and JOLTS data and the oil spike.",
-        "why_it_matters": "It resets the floor for every refinancing quote a week before a near-certain hike.",
-        "confidence": "medium",
-        "source": {
-          "publisher": "investingLive",
-          "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
-        }
-      },
-      {
-        "id": "delta-giannis-played",
-        "thread_id": "thread-heat-giannis-era",
-        "change_type": "improved",
-        "title": "Giannis played through the questionable tag and scored 27",
-        "previous_state": "Antetokounmpo was questionable for Atlanta with left posterior tibialis tightness.",
-        "current_state": "He scored 27 and hit the go-ahead basket in a 105-100 win that ended Atlanta's six-game streak; Miami is 13-7.",
-        "why_it_matters": "It is the first evidence that the leg issue is manageable; watch the next injury report.",
-        "confidence": "high",
-        "source": {
-          "publisher": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/heat-keep-rolling-giannis-klay-032000879.html"
-        }
-      },
-      {
-        "id": "delta-canes-sixth",
-        "thread_id": "thread-hurricanes-fall-camp",
-        "change_type": "new",
-        "title": "Miami is No. 6 in the penultimate CFP rankings",
-        "previous_state": "Miami entered the week 11-1 and unbeaten in the ACC, awaiting Tuesday’s rankings.",
-        "current_state": "The committee placed Miami sixth and Wake Forest seventh; Saturday’s winner could reach a first-round bye depending on other results.",
-        "why_it_matters": "A win Saturday likely means at least a home playoff game; final field Sunday.",
-        "confidence": "high",
-        "source": {
-          "publisher": "NCAA.com",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-01/alabama-falls-iowa-rises-penultimate-college-football-playoff-rankings-2026"
+          "url": "https://cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
         }
       }
     ],
     "themes": [
       {
-        "id": "theme-hormuz-oil",
-        "affinity": "morning",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "One day undid a week of oil’s decline",
-        "importance": 0.92,
-        "thesis": "Oil had its best day in over two months after Iran claimed mine strikes and Trump said Washington no longer needs a deal.",
-        "synthesis": "On December 1 February Brent rose 4.8% to $94.79 and January WTI 4.9% to $86.41. Iran's Revolutionary Guard said three tankers struck mines leaving the Strait of Hormuz; a US official called the Iranian ship-strike claims false. The bigger shift may be political: Trump told reporters 'we don't think we need an agreement any longer,' while Qatar says its mediation continues.",
-        "new_today": "The November decline partly reversed in a single session, and the US dropped the goal of a negotiated deal.",
-        "why_it_matters": "Monday's case for a calmer Fed rested partly on November's 21% oil drop. A one-day 5% rebound, plus a stated end to deal-seeking, takes away some of that cushion a week before the Fed decides, and it flows straight into fuel and insurance costs in Miami.",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "CBS News",
-            "headline": "Live Updates: Iran vows to break stalemate in 9-month war as Trump says U.S. no longer needs a deal",
-            "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/"
-          },
-          {
-            "role": "analysis",
-            "publisher": "Yahoo Finance (Reuters)",
-            "headline": "Oil steadies after 5% rally as tanker attacks threaten Gulf crude exports",
-            "url": "https://uk.finance.yahoo.com/news/oil-steadies-5-rally-tanker-022610022.html"
-          },
-          {
-            "role": "counterpoint",
-            "publisher": "ABC News",
-            "headline": "Iran live updates: Trump says US 'not looking' for agreement with Iran",
-            "url": "https://abcnews.com/International/live-updates/iran-live-updates-centcom-claims-strike-iranian-minelaying/?id=138525913"
-          }
-        ]
-      },
-      {
         "id": "theme-nvidia-washington-week",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Twelve hours, and 'I do not recall'",
-        "importance": 0.86,
-        "thesis": "Huang's closed-door House interview ended with lawmakers in both parties saying they want more, and accounts of what he conceded diverge.",
-        "synthesis": "Huang sat for roughly 11 to 12 hours on December 1 before House Foreign Affairs and China committee leaders. Chairman Brian Mast accused him of 'willful blindness' and said 'I do not recall' was a frequent answer, especially on Megaspeed and a former executive there; Rep. Gregory Meeks said Huang acknowledged under oath that some chips reached China. Huang's prepared remarks said Nvidia did not sell restricted chips to customers it believed would divert them. Nvidia closed up about 2.7% at $156.67, before the criticism surfaced.",
-        "new_today": "The interview happened; the transcript is not public, so the key fact rests on lawmakers’ characterizations.",
-        "why_it_matters": "Thursday's public Senate Banking hearing is now harder for Huang: it will begin from 'willful blindness' rather than a blank slate. Nvidia carries much of the index; today the general counsel takes his turn.",
+        "title": "The lawyer remembered more than the CEO",
+        "importance": 0.9,
+        "thesis": "Nvidia's general counsel gave House investigators a fuller account than Jensen Huang did, and Huang testifies in public this morning.",
+        "synthesis": "Tim Teter sat for his own closed-door interview on December 2. Chairman John Moolenaar said Teter's version of events around the Singapore firm Megaspeed needs 'reconciliation' with Huang's, and Rep. Gregory Meeks said Teter testified that Alice Huang, whom lawmakers describe as a suspected Chinese agent, sought a job at Nvidia, something Huang 'didn't mention' the day before. Nvidia fell about 3%. Huang appears before the Senate Banking Committee at 10 a.m. ET; his prepared statement says he underestimated the risk and apologizes.",
+        "new_today": "Two closed-door accounts now diverge on the record, and the public hearing is today.",
+        "why_it_matters": "Nvidia is the market's largest single weight and the chip trade carried Tuesday's rally. Contradictions between a CEO and his own lawyer are how a compliance story becomes an export-control bill, and Wednesday's 3% drop was the first price on that risk.",
         "thread_id": "thread-nvidia-huang-board",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "CNBC",
-            "headline": "Nvidia CEO Jensen Huang had 'willful blindness' on chips and national security, Mast says",
-            "url": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html"
-          },
-          {
-            "role": "background",
-            "publisher": "House Foreign Affairs Committee",
-            "headline": "Top Five Takeaways From Jensen Huang's Transcribed Interview",
-            "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee"
+            "publisher": "CBS News",
+            "headline": "Nvidia lawyer contradicted Jensen Huang in interview, GOP chairman says",
+            "url": "https://www.cbsnews.com/news/nvidia-lawyer-tim-teter-contradicted-jensen-huang-interview/"
           },
           {
             "role": "analysis",
-            "publisher": "Roll Call",
-            "headline": "Lawmakers want more from Huang after daylong interview",
-            "url": "http://www.rollcall.com/2026/12/01/lawmakers-want-more-from-huang-after-daylong-interview"
+            "publisher": "PBS NewsHour",
+            "headline": "Nvidia's top lawyer faces House questions after marathon interview with Jensen Huang",
+            "url": "https://www.pbs.org/newshour/politics/nvidias-top-lawyer-faces-house-questions-after-marathon-interview-with-jensen-huang"
           },
           {
-            "role": "counterpoint",
-            "publisher": "Euronews",
-            "headline": "Nvidia's Jensen Huang accused of 'willful blindness' after 12-hour US Congress hearing",
-            "url": "https://www.euronews.com/2026/12/02/nvidias-jensen-huang-accused-of-willful-blindness-after-12-hour-us-congress-hearing"
+            "role": "background",
+            "publisher": "U.S. Senate Committee on Banking",
+            "headline": "Protecting America's AI Advantage: Oversight of U.S. Export Controls (hearing page)",
+            "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
           }
         ]
       },
@@ -242,32 +188,54 @@
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "The 10-year is back above 5%",
-        "importance": 0.88,
-        "thesis": "Firm factory and job-openings data, plus the oil spike, sent long yields back over 5% a week before the Fed.",
-        "synthesis": "The 10-year rose to roughly 5.05%-5.07% on December 1, up from about 4.93% at November's close. October job openings came in at 7.7 million, above the roughly 7.4-7.5 million expected, and ISM manufacturing showed new orders at 56.9 and factory employment growing. The prices index eased to 70.2 from 75.2, which means costs are still rising, just more slowly. A quarter-point hike on December 9 remains the base case (about 94% in one tally), and one report puts the odds of a half-point at 11.1%.",
-        "new_today": "The late-November yield relief is gone, and some traders are now pricing a larger hike.",
-        "why_it_matters": "For CRE, a 10-year above 5% sets the floor for every refinancing quote, and Friday's payrolls will decide whether January is in play.",
+        "title": "76,000 jobs, and the hike still priced",
+        "importance": 0.86,
+        "thesis": "A middling ADP report changed nothing about next week's hike; the 10-year stayed above 5%.",
+        "synthesis": "ADP said private employers added 76,000 jobs in November, near forecasts of 75,000 to 80,000, and cut October to 67,000 from 86,000. Base pay rose 3.3% from a year earlier. The 10-year held at roughly 5.08%, and CME FedWatch showed about 91.5% odds of a quarter-point hike on December 9 and 8.5% for a half point. Friday's payrolls are expected near 86,000-90,000 with unemployment at 4.1%.",
+        "new_today": "The last private read before Friday came in soft enough to calm, firm enough not to change anything.",
+        "why_it_matters": "The 50 bp tail is what would reprice CRE debt again. A soft-but-not-weak labor market keeps the Fed on its quarter-point path; Friday's number is the last real chance to move it.",
         "thread_id": "thread-fed-rate-path",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Bureau of Labor Statistics",
-            "headline": "Job Openings and Labor Turnover Summary - October 2026",
-            "url": "https://www.bls.gov/news.release/jolts.nr0.htm"
+            "publisher": "CNBC",
+            "headline": "Private companies added 76,000 jobs in November, close to expectations",
+            "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
           },
           {
             "role": "analysis",
-            "publisher": "TD Economics",
-            "headline": "U.S. ISM Manufacturing Index (November 2026)",
-            "url": "https://economics.td.com/us-ism-manufacturing-index"
+            "publisher": "Investing.com (Reuters)",
+            "headline": "US private payrolls increase moderately in November, ADP says",
+            "url": "https://www.investing.com/news/economic-indicators/us-private-payrolls-increase-moderately-in-november-adp-says-5061634"
+          }
+        ]
+      },
+      {
+        "id": "theme-hormuz-oil",
+        "affinity": "morning",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "Oil kept Tuesday's gain, and Iran named targets",
+        "importance": 0.84,
+        "thesis": "Brent held near $95 as Tehran threatened regional oil terminals if its own energy sites are hit.",
+        "synthesis": "Brent added about 0.5% on December 2 to settle near $95.4 (CNBC has $95.33; Reuters-based figures $95.43) and WTI settled at $86.99, shrugging off a 3.3 million-barrel US crude build. Iran's armed forces chief of staff said Tehran would target energy infrastructure across the region, including oil terminals, if Iran's own were attacked. Qatar says it is still working to revive talks; Iran has floated reopening the strait within two days if seven conditions are met, which Washington has shown no interest in.",
+        "new_today": "Tuesday's spike was not a one-day overreaction; the price held, and the threat widened from shipping to terminals.",
+        "why_it_matters": "Oil near $95 is the input that kept the 10-year above 5%. A threat to Gulf terminals, not just tankers, is the scenario that would push it higher into the Fed meeting.",
+        "thread_id": "thread-iran-hormuz-crisis",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "CNBC",
+            "headline": "Oil extends rally as mounting attacks on Gulf shipping raise supply concerns",
+            "url": "https://cnbc.com/2026/12/02/oil-price-shipping-hormuz-wti-brent.html"
           },
           {
-            "role": "analysis",
-            "publisher": "investingLive",
-            "headline": "US 10-year yield tops 5% as odds of a 50 bp Fed hike rise to 11.1%",
-            "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+            "role": "background",
+            "publisher": "The New Arab",
+            "headline": "Mediator Qatar says efforts ongoing to revive US-Iran talks",
+            "url": "https://www.newarab.com/news/mediator-qatar-says-efforts-ongoing-revive-us-iran-talks"
           }
         ]
       },
@@ -276,72 +244,20 @@
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Stocks shrugged at oil and yields",
-        "importance": 0.78,
-        "thesis": "Chips carried a third straight gain on a day when both oil and long yields rose sharply.",
-        "synthesis": "On December 1 the S&P 500 rose about 0.8% to 7,404.20, the Nasdaq 1.31% to 24,800.05 and the Dow 0.22% to 50,935.33, with Nvidia among the leaders. Anthropic added 4.05% to $110.76, its second straight close above $100. It is unusual to see stocks rally while oil jumps 5% and the 10-year crosses 5%.",
-        "new_today": "December opened with a gain; the rally now runs three sessions in a row.",
-        "why_it_matters": "When stocks and yields rise together, the market is betting on growth. The bet looks thinner if Friday's payrolls run hot, or if Huang's Thursday testimony turns into a policy fight over chips.",
+        "title": "The Dow's seventh, Nasdaq's stumble",
+        "importance": 0.74,
+        "thesis": "Money rotated out of chips and into everything else; the index barely noticed.",
+        "synthesis": "The S&P 500 was essentially flat on December 2 (down 2.94 points to 7,401.26), ending a three-day winning run on a technicality, while the Nasdaq fell about 0.4% to 24,689.01 and the Dow rose about 0.6% for a seventh straight gain. AP notes two of every three S&P stocks rose; Nvidia's drop did most of the damage. Closing figures differ slightly by outlet.",
+        "new_today": "Breadth improved as leadership faltered: the opposite of the AI-led tape of late November.",
+        "why_it_matters": "A market that can lose Nvidia and still close flat is healthier than one that cannot. Today's hearing tests whether that holds.",
         "thread_id": "thread-ai-regulation-selloff",
-        "confidence": "high",
+        "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Yahoo Finance (Zacks)",
-            "headline": "Stock Market News for Dec 1, 2026",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-1-075900786.html"
-          },
-          {
-            "role": "analysis",
-            "publisher": "The Motley Fool",
-            "headline": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November",
-            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/01/stock-market-today-dec-1-stocks-roar-back-after-a-brutal-november-is-wall-street-setting-up-for-a-december-rally/"
-          },
-          {
-            "role": "background",
-            "publisher": "Yahoo Finance",
-            "headline": "Anthropic, PBC (ANT) quote and history",
-            "url": "https://finance.yahoo.com/quote/ANT/"
-          }
-        ]
-      },
-      {
-        "id": "theme-miami-sports-weekend",
-        "affinity": "morning",
-        "topic": "sports",
-        "topic_label": "Miami Sports",
-        "title": "Giannis played; the Canes are sixth",
-        "importance": 0.8,
-        "thesis": "A good Tuesday for Miami teams: the Heat and Panthers won, and the Canes go into Charlotte inside the top six.",
-        "synthesis": "Antetokounmpo, listed questionable with left posterior tibialis tightness, scored 27, matching Klay Thompson, in a 105-100 win over Atlanta. His inside basket broke a 100-100 tie with 53 seconds left and ended the Hawks' six-game streak. The Heat are 13-7, with 10 wins in 11. The Panthers won 6-3 on Long Island, with two goals from Brady Tkachuk and three assists from Sam Reinhart, to go to 16-9-3. The penultimate CFP rankings put Miami sixth and Wake Forest seventh ahead of Saturday's noon ACC title game.",
-        "new_today": "Giannis's 'no issue' held up for one night; the Canes have a path to a first-round bye.",
-        "why_it_matters": "The ACC winner could climb into the top four depending on other results; both teams are expected to make the field either way. The Dolphins (1-10) are 15.5-point underdogs at Denver on Sunday.",
-        "thread_id": "thread-hurricanes-fall-camp",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "Yahoo Sports",
-            "headline": "Heat keep on rolling, with Giannis, Klay powering 105-100 victory over Hawks",
-            "url": "https://sports.yahoo.com/nba/articles/heat-keep-rolling-giannis-klay-032000879.html"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "NCAA.com",
-            "headline": "Alabama falls, Iowa rises in penultimate College Football Playoff rankings of 2026",
-            "url": "https://www.ncaa.com/news/football/article/2026-12-01/alabama-falls-iowa-rises-penultimate-college-football-playoff-rankings-2026"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "NHL.com",
-            "headline": "B. Tkachuk scores twice, Panthers stay hot against Islanders",
-            "url": "https://www.nhl.com/news/florida-panthers-new-york-islanders-game-recap-december-1-2026"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "Sports Illustrated (All Hurricanes)",
-            "headline": "Where Miami Stands In the College Football Playoff Rankings Ahead of ACC Championship Game",
-            "url": "https://www.si.com/college/miami/football/where-miami-stands-in-the-college-football-playoff-rankings-ahead-of-acc-championship-game"
+            "publisher": "AP via WTOP",
+            "headline": "How major US stock indexes fared Wednesday 12/2/2026",
+            "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-2-2026"
           }
         ]
       },
@@ -350,54 +266,60 @@
         "affinity": "morning",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "The Seaquarium goes before a judge today",
-        "importance": 0.7,
-        "thesis": "A circuit judge hears the motion to stop the mayor from signing the 99-year Virginia Key lease until a referendum question is settled.",
-        "synthesis": "Plaintiffs Gregory Frankel and Aaron Stauber argue the county charter requires voter approval for a marina in the aquatic preserve and for expanding a historic lease. They are not trying to stop the December 8 commission vote, only the signing. Developer David Martin's lawyer calls the motion frivolous, and Resilient Aquarium says the charter exempts both the Seaquarium and marinas. No ruling had been reported as of this morning.",
-        "new_today": "Hearing day; the outcome is not yet known.",
-        "why_it_matters": "Martin has to close on the leasing rights by December 30, so even a short injunction could break the deal. Either way, it decides whether the largest waterfront redevelopment on Virginia Key goes ahead without a public vote.",
+        "title": "The judge leaves it to the commission, for now",
+        "importance": 0.8,
+        "thesis": "Judge Peter Lopez declined to step into the Seaquarium fight before the December 8 vote.",
+        "synthesis": "At Wednesday's hearing Lopez said it would be premature to rule before commissioners vote on the 99-year Resilient Aquarium lease, calling it a political decision for the county; he left open blocking an approved lease at a later hearing. Plaintiffs Gregory Frankel and Aaron Stauber argue the charter requires a referendum because the site is park land. The county and developer David Martin want the suit dismissed, and Martin faces a December 30 deadline to close.",
+        "new_today": "The court will not stop the vote; the legal fight moves to after December 8.",
+        "why_it_matters": "This is the clearest live test in Miami of whether public waterfront can be re-leased for a marina and entertainment complex without a public vote, with a hard closing date that gives the plaintiffs real leverage.",
         "thread_id": "thread-seaquarium-marina-redevelopment",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
+            "publisher": "Miami Herald (via Yahoo News)",
+            "headline": "Miami-Dade judge declines to intervene in Seaquarium fight — for now",
+            "url": "https://www.yahoo.com/news/politics/articles/miami-dade-judge-declines-intervene-160652813.html"
+          },
+          {
+            "role": "background",
             "publisher": "WLRN",
             "headline": "Residents ask judge to block Seaquarium lease until court decides voter referendum",
             "url": "https://www.wlrn.org/environment/2026-11-30/residents-ask-judge-to-block-seaquarium-lease-the-until-court-decides-voter-referendum"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "Key Biscayne Independent",
-            "headline": "Virginia Key Advisory Board waves red flags over Seaquarium and Rickenbacker Marina projects",
-            "url": "https://kbindependent.org/2026/10/31/virginia-key-advisory-board-waves-red-flags-over-seaquarium-and-rickenbacker-marina-projects/"
           }
         ]
       },
       {
-        "id": "theme-cre-five-percent",
-        "affinity": "evening",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "Back to the 5% world",
+        "id": "theme-miami-sports-weekend",
+        "affinity": "morning",
+        "topic": "sports",
+        "topic_label": "Miami Sports",
+        "title": "Charlotte on Saturday, Denver on Sunday",
         "importance": 0.72,
-        "thesis": "The 10-year has erased the brief relief refinancing borrowers got in November.",
-        "synthesis": "In mid-November the 10-year spent several sessions above 5%; it then fell to about 4.84% before ending the month near 4.93%. On December 1 it went back above 5%. One lender's published quotes put fixed CMBS money at roughly 6.8%-7.9% for 5- to 10-year terms. Treat those as indicative, not executable. Trepp's October data (as reported) still shows office delinquency at 12.33% and estimates that three in four maturing Class A office loans need new equity.",
-        "new_today": "The rate side of the maturity problem got worse again in one session.",
-        "why_it_matters": "If the 10-year stays above 5%, a borrower who waited for a better rate window may have missed it, which matters for anyone pricing debt in Miami right now. Read it slowly: the useful question is what assumption you would underwrite to, not today's number.",
-        "thread_id": "thread-cre-capital-markets-2026",
+        "thesis": "The Canes play for a first ACC title and maybe a bye; the Dolphins go to Denver as the week's heaviest underdog.",
+        "synthesis": "No. 6 Miami (11-1) meets No. 7 Wake Forest (11-1) Saturday at noon ET on ABC, seeking its first ACC championship since joining the league in 2004; Miami won the September meeting 33-20. Wake's Jake Dickert was named ACC Coach of the Year this week. Reports on Malachi Toney's availability conflict, though Mario Cristobal calls him 'a go.' The 1-10 Dolphins visit Denver on Sunday with Kyle McCord at quarterback.",
+        "new_today": "Wake Forest's coach got the league's top honor and some bulletin-board quotes; Toney's status is the open question.",
+        "why_it_matters": "A Canes win likely means a top-four seed and a first-round bye; a loss probably still means the playoff, but on the road.",
+        "thread_id": "thread-hurricanes-fall-camp",
         "confidence": "medium",
         "sources": [
           {
-            "role": "background",
-            "publisher": "Select Commercial",
-            "headline": "Today's CMBS Loan Rates",
-            "url": "https://selectcommercial.com/cmbs-loans.php"
+            "role": "primary_reporting",
+            "publisher": "Atlantic Coast Conference",
+            "headline": "No. 6 Miami, No. 7 Wake Forest Meet for ACC Title in Charlotte on Saturday",
+            "url": "https://theacc.com/news/2026/12/2/football-no-6-miami-no-7-wake-forest-meet-for-acc-title-in-charlotte-on-saturday.aspx"
           },
           {
-            "role": "analysis",
-            "publisher": "Trading Economics",
-            "headline": "US 10 Year Treasury Note Yield",
-            "url": "https://tradingeconomics.com/united-states/government-bond-yield"
+            "role": "local_perspective",
+            "publisher": "Sports Illustrated (All Hurricanes)",
+            "headline": "First ACC Availability Report for Miami vs. Wake Forest Championship Game",
+            "url": "https://www.si.com/college/miami/football/first-acc-availability-report-for-miami-vs-wake-forest-championship-game-01m8wvhscs7m"
+          },
+          {
+            "role": "background",
+            "publisher": "Yahoo Sports",
+            "headline": "Broncos Host Dolphins Sunday: Watch, Listen And Stream Details",
+            "url": "https://sports.yahoo.com/nfl/articles/broncos-host-dolphins-sunday-watch-101816655.html"
           }
         ]
       },
@@ -406,85 +328,107 @@
         "affinity": "evening",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "Basel's doors open, by invitation",
-        "importance": 0.66,
-        "thesis": "Art Basel Miami Beach begins two VIP preview days today on a smaller, rearranged floor; the public gets Friday through Sunday.",
-        "synthesis": "The fair runs December 4-6 at the Miami Beach Convention Center, with VIP preview days December 2-3. There are 272 exhibitors from more than 40 countries, fewer than last year's 283, on a substantially reconfigured showfloor. Galleries from Latin America and the Caribbean are prominent, and Havana's El Apartamento, the first Cuba-based gallery to take part in the Miami Beach fair, returns.",
-        "new_today": "The fair itself starts today for invitees; the satellite fairs are already open.",
-        "why_it_matters": "For most people Art Week happens in traffic and on Instagram. The better version is choosing one booth or one satellite show this weekend and staying with it.",
+        "title": "Basel opens slowly, and sells anyway",
+        "importance": 0.7,
+        "thesis": "The VIP day was quieter than the old Basel, but the top still traded.",
+        "synthesis": "ARTnews describes a slower pace and 'a different kind of buyer.' Dealers still reported seven-figure sales: a 1944 Miró for $6 million at Hauser & Wirth, a Julie Mehretu for $2 million at White Cube and, per one source, a 1981-82 Basquiat at Gagosian for more than $20 million. Smaller galleries sold out works priced from $24,000. Public days run December 4-6; all figures are gallery-reported.",
+        "new_today": "The first sales snapshot is in: thinner than past years, but not a buyers' strike.",
+        "why_it_matters": "The art market is a decent read on how the wealthy feel about liquidity with 5% yields, and Basel week is the one time a year Miami's cultural economy is priced in public.",
         "thread_id": null,
-        "confidence": "high",
+        "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Art Basel",
-            "headline": "Art Basel announces exhibitors and a reconfigured showfloor for Miami Beach 2026",
-            "url": "https://www.artbasel.com/stories/art-basel-announces-exhibitors-and-a-reconfigured-showfloor-for-miami-beach-2026"
-          },
-          {
-            "role": "background",
-            "publisher": "Art Basel",
-            "headline": "Art Basel announces further highlights of its 2026 Miami Beach edition",
-            "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1"
+            "publisher": "ARTnews",
+            "headline": "Art Basel Miami Beach Opens With Familiar Art, a Slow Pace, and a Different Kind of Buyer",
+            "url": "https://www.artnews.com/art-news/market/art-basel-miami-beach-sales-report-basquiat-1234808848/"
           },
           {
             "role": "analysis",
-            "publisher": "FAD Magazine",
-            "headline": "Art Basel Miami Beach 2026: Highlights, Galleries and Programme",
-            "url": "https://fadmagazine.com/2026/11/22/art-basel-miami-beach-2026-highlights/"
+            "publisher": "Yahoo News (Bloomberg)",
+            "headline": "Art Basel Miami Beach debuts its makeover. Will collectors open their wallets?",
+            "url": "https://www.yahoo.com/news/articles/art-basel-miami-beach-debuts-212615608.html"
+          }
+        ]
+      },
+      {
+        "id": "theme-cre-five-percent",
+        "affinity": "evening",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "Eighteen cents of every dollar",
+        "importance": 0.72,
+        "thesis": "Trepp's November maturity math shows what a 5% 10-year means in practice: equity, not debt, closes the gap.",
+        "synthesis": "Of about $4.42 billion in private-label CMBS loans maturing in November, Trepp's model finds 68 loans (about $3.05 billion) cannot refinance at current balances at 6.44%-7.11% all-in rates and 1.35x coverage. The shortfall is roughly $805 million, or 18.2% of the cohort, even though 96% of it is performing. Separately, Trepp estimates about 75% of Class A office loans maturing in 2027 would need fresh equity. With the 10-year back near 5.08%, these numbers are no longer stale.",
+        "new_today": "Not new data; a slower read on why this week's rate move matters for buildings, not just bonds.",
+        "why_it_matters": "Performing loans that still need equity is the quiet mechanism of this cycle: no default headline, just sponsors writing checks or handing back keys. Worth a slow read before the Fed meets.",
+        "thread_id": "thread-cre-capital-markets-2026",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "analysis",
+            "publisher": "WRE News (citing Trepp)",
+            "headline": "November CMBS Maturities Face $805M Refinancing Gap",
+            "url": "https://wrenews.com/trepp-november-2026-cmbs-maturities-805-million-refinancing-gap/"
+          },
+          {
+            "role": "background",
+            "publisher": "Yahoo Finance",
+            "headline": "Office Refinancing Gap: 75% of Class A Loans Need Equity",
+            "url": "https://finance.yahoo.com/real-estate/articles/office-refinancing-gap-75-class-164617346.html"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-12-02",
-      "title": "On the Shortness of Life",
-      "creator": "Seneca (c. 49 AD; Aubrey Stewart translation, Standard Ebooks)",
+      "id": "rh-2026-12-03",
+      "title": "Unto This Last (start with Essay IV, 'Ad Valorem')",
+      "creator": "John Ruskin (1860; Standard Ebooks edition)",
       "format": "essay",
-      "minutes": 40,
-      "why": "Seneca's argument is that life is not short; we make it short by handing our hours to other people's business and to anxious looking ahead. Read it in a week of 12-hour interviews, deadline-driven leases and markets that reverse in a session: it is the oldest and still the sharpest case for deciding where your attention goes before somebody else decides for you.",
-      "url": "https://standardebooks.org/ebooks/seneca/dialogues/aubrey-stewart/text/on-the-shortness-of-life",
+      "minutes": 45,
+      "why": "Ruskin's four essays attack the idea that economics can ignore what wealth is for, and the fourth arrives at his famous line: 'There is no wealth but life.' Read it in a week when a Basquiat clears $20 million, sixty-eight performing loans cannot refinance, and a CEO explains what he did not want to know; it is the sharpest Victorian case that price and value are different questions.",
+      "url": "https://standardebooks.org/ebooks/john-ruskin/unto-this-last",
       "related_interest": "living"
     },
     "beautiful_thing": {
-      "id": "bt-2026-12-02",
-      "title": "Miami Marine Stadium",
-      "creator": "Hilario Candela",
+      "id": "bt-2026-12-03",
+      "title": "The Bacardi Tower murals",
+      "creator": "Francisco Brennand (tiles); Enrique Gutiérrez (architect)",
       "era": "1963",
-      "body": "Candela, a young Cuban-born architect (sources give his age as 27 or 28), designed this grandstand on Virginia Key for powerboat racing. It opened in December 1963. The roof is a folded plate of poured concrete cantilevered from eight slanted columns, thin enough at points to read almost as paper, and its 326-foot length was described at the time as the longest span of cantilevered concrete in the world. It has seated 6,566 and has stood empty since Hurricane Andrew in 1992. Notice how the roof seems to hover over the water rather than sit on the columns, and that it stands on the same key as the land in today's court case.",
-      "url": "https://en.wikipedia.org/wiki/Miami_Marine_Stadium",
+      "body": "At 2100 Biscayne Boulevard, the former Bacardi headquarters, designed by the Cuban architect Enrique Gutiérrez and completed in 1963, carries blue-and-white azulejo murals by the Brazilian ceramist Francisco Brennand on its north and south end walls. Most sources count about 28,000 tiles, made in Brazil and assembled on site, depicting stylized tropical plants and forms. The complex, with its 1970s 'Jewel Box' annex by Ignacio Carrera-Justiz, was bought by the National YoungArts Foundation in 2012 and listed on the National Register of Historic Places in 2018. Notice that during the one week Miami prices art in public, some of its best is on a blank wall, free, facing traffic.",
+      "url": "https://en.wikipedia.org/wiki/Bacardi_Buildings_(Miami)",
       "image": null,
-      "alt": "A concrete grandstand with a sweeping, folded cantilevered roof facing the water of Biscayne Bay."
+      "alt": "A white mid-century office tower whose end wall is covered floor to roof in blue-and-white ceramic tiles."
     },
-    "noticing_prompt": "Lawmakers say the most common answer in a 12-hour interview was 'I do not recall.' Today, notice one thing you chose not to know about because knowing would have meant doing something.",
+    "noticing_prompt": "This morning a CEO tells in public a story his own lawyer has already told differently in private. Notice one place today where your private account of something and the version you would give on the record are not quite the same.",
     "daily_puzzle": {
-      "id": "dp-2026-12-02",
-      "type": "logic",
-      "prompt": "On an island, every inhabitant is either a knight, who always tells the truth, or a knave, who always lies. You meet three of them, A, B and C. A says: 'B is a knave.' B says: 'A and C are the same kind.' C says nothing. Is C a knight or a knave?",
-      "hint": "Try both cases for A, and in each case work out what B's statement must be.",
-      "solution": "C is a knave.",
-      "explanation": "If A is a knight, B is a knave, so B's claim is false: A and C differ, and C is a knave. If A is a knave, B is a knight, so A and C are the same kind: C is again a knave."
+      "id": "dp-2026-12-03",
+      "type": "math",
+      "prompt": "On an ordinary analog clock, how many times do the hour hand and minute hand point in exactly the same direction after noon and before midnight? (Noon and midnight themselves do not count.)",
+      "hint": "The minute hand laps the hour hand at a steady rate. How long between laps?",
+      "solution": "10 times.",
+      "explanation": "The minute hand gains a full lap on the hour hand every 12/11 hours (about 65 minutes 27 seconds), so the hands coincide 11 times in 12 hours, one of which is at 12:00. Excluding noon, and with midnight being the next coincidence, 10 fall strictly between."
     },
     "evening_unwind": {
-      "id": "eu-2026-12-02",
+      "id": "eu-2026-12-03",
       "evening_quote": {
-        "text": "The perfection of moral character consists in this, in passing every day as the last, and in being neither violently excited nor torpid nor playing the hypocrite.",
-        "attribution": "Marcus Aurelius",
-        "source": "Meditations, 7.69 (George Long translation)"
+        "text": "Of things some are in our power, and others are not. In our power are opinion, movement towards a thing, desire, aversion (turning from a thing); and in a word, whatever are our own acts: not in our power are the body, property, reputation, offices (magisterial power), and in a word, whatever are not our own acts.",
+        "attribution": "Epictetus",
+        "source": "Enchiridion, 1 (George Long translation)"
       },
-      "evening_prompt": "Oil, yields and a 12-hour interview all moved fast today; which of them, if any, actually changed something you will do tomorrow?"
+      "evening_prompt": "Of today's numbers, a $20 million Basquiat, a 5% yield, 76,000 jobs, Brent at $95, which one will you still remember a week from now, and is it one you can do anything about?"
     },
     "reading_queue": [
       {
         "title": "The Radical Reasons Why You Dream of Making Things by Hand",
         "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
         "verdict": "weekend",
-        "reason": "Still the only saved item; Saturday pairs well with Seneca tonight. Each asks who your hours actually belong to."
+        "reason": "Still the only saved item. Pairs with Ruskin this week: both ask what work is for, beyond its price."
       }
     ],
     "quote": {
-      "text": "Do not act as if thou wert going to live ten thousand years. Death hangs over thee. While thou livest, while it is in thy power, be good.",
-      "attribution": "Marcus Aurelius, Meditations 4.17 (George Long translation)"
+      "text": "Nothing, Lucilius, is ours, except time.",
+      "attribution": "Seneca, Letters to Lucilius 1.3 (Richard Gummere translation)"
     }
   },
   "threads": [
@@ -493,9 +437,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-02",
-      "updates": 128,
-      "current_state": "Oil reversed hard on December 1: February Brent +4.8% to $94.79 and January WTI +4.9% to $86.41, the strongest daily gain in more than two months, after the IRGC claimed three tankers hit mines leaving the Strait and Trump said 'we don't think we need an agreement any longer.' A US official called the IRGC's latest ship-strike claims false; Qatar says mediation continues. Early December 2, Brent near $95.",
+      "last_updated": "2026-12-03",
+      "updates": 129,
+      "current_state": "Oil held its December 1 spike: Brent near $95.4 and WTI $86.99 at the December 2 settlement despite a 3.3 million-barrel US crude build. Iran's armed forces chief of staff threatened regional energy infrastructure, including oil terminals, if Iran's is attacked. Trump says the US no longer needs a deal; Qatar says mediation continues; Iran offers to reopen Hormuz within two days if seven conditions (including lifting the blockade and sanctions) are met. Independent monitors have not confirmed Iran's mine-strike claims.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1136,6 +1080,11 @@
           "date": "2026-12-02",
           "summary": "Brent +4.8% to $94.79, WTI +4.9% to $86.41 (strongest day in over two months) after IRGC claimed three tankers hit mines and Trump said the US no longer needs an agreement with Iran; a US official disputed the IRGC claims; Qatar says talks efforts continue.",
           "change_type": "reversed"
+        },
+        {
+          "date": "2026-12-03",
+          "summary": "Brent held Tuesday's jump, settling near $95.4 (+0.5%) on December 2; WTI $86.99. Iran's armed forces chief threatened energy infrastructure across the region, including oil terminals, if Iran's is attacked. Qatar says mediation continues; Iran has floated reopening the strait within two days on seven conditions.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -1144,9 +1093,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-02",
-      "updates": 123,
-      "current_state": "December 8-9 meeting: a quarter-point hike to 4.00%-4.25% is the base case (about 94% in one December 1 tally; one report put 50 bp odds at 11.1%; figures vary by source). The 10-year rose back above 5% on December 1 (about 5.05%-5.07% as reported) after firm ISM manufacturing (prices index 70.2, down from 75.2; new orders 56.9) and October JOLTS openings of 7.7 million, above the ~7.4-7.5 million expected. November payrolls Friday, December 4.",
+      "last_updated": "2026-12-03",
+      "updates": 124,
+      "current_state": "December 8-9 meeting: a quarter-point hike to 4.00%-4.25% is the base case (CME FedWatch about 91.5%, with 8.5% for 50 bp, as reported December 2). The 10-year held about 5.08% on December 2. ADP: +76,000 private jobs in November, October revised to 67,000, base pay +3.3% y/y. November payrolls Friday, December 4 (consensus about 86,000-90,000; unemployment 4.1%).",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -1757,6 +1706,11 @@
           "date": "2026-12-02",
           "summary": "10-year back above 5% (about 5.05%-5.07%) on firmer ISM manufacturing (new orders 56.9, prices 70.2) and JOLTS openings of 7.7M vs ~7.4-7.5M expected; quarter-point December hike about 94%, some 50 bp pricing reported.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-03",
+          "summary": "ADP November private payrolls +76,000 (October revised to 67,000); 10-year about 5.08%; CME FedWatch about 91.5% for +25 bp and 8.5% for +50 bp on December 9.",
+          "change_type": "watch"
         }
       ]
     },
@@ -2307,9 +2261,9 @@
       "title": "Dolphins rebuild under Hafley",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-01",
-      "updates": 89,
-      "current_state": "1-10 after the 23-12 home loss to the Jets, five straight defeats. Kyle McCord likely keeps starting; Malik Willis's return from IR is uncertain. Next: Denver. Miami and the Chargers share the worst record in the league, which puts the No. 1 pick in play.",
+      "last_updated": "2026-12-03",
+      "updates": 90,
+      "current_state": "1-10, five straight losses. At Denver Sunday, December 6, as heavy underdogs. Kyle McCord starts (53.3% completions, 1 TD, 3 INTs over three starts); Malik Willis eligible from IR for the Chicago game, readiness uncertain, surgery not ruled out. Miami ranks last in scoring. The No. 1 pick is in play.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2755,6 +2709,11 @@
           "date": "2026-12-01",
           "summary": "Monday: Hafley unsure whether Malik Willis returns from injured reserve after the Denver game; McCord may remain starter beyond Week 13. Reports note Miami and the Chargers are tied for the league's worst record.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-03",
+          "summary": "Next: at Denver, Sunday, December 6, as the league's heaviest underdog of the week; McCord starts (56 of 105, one TD, three INTs in three starts). Willis eligible to return from IR for Week 14 vs. Chicago, status uncertain.",
+          "change_type": "watch"
         }
       ]
     },
@@ -2763,9 +2722,9 @@
       "title": "Miami Hurricanes fall camp and the Mensah era",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-02",
-      "updates": 49,
-      "current_state": "11-1 (9-0 ACC), No. 6 in the December 1 CFP rankings; Wake Forest (11-1) is No. 7. ACC Championship Game Saturday, December 5, noon ET, Charlotte; Malachi Toney returns. Analysts expect both teams to make the field regardless; the winner could reach the top four and a first-round bye depending on other results. Final rankings and bracket Sunday, December 6.",
+      "last_updated": "2026-12-03",
+      "updates": 50,
+      "current_state": "11-1 (9-0 ACC), No. 6 in the CFP rankings. ACC Championship vs. No. 7 Wake Forest (11-1) Saturday, December 5, noon ET, ABC, Charlotte; Miami seeks its first ACC title since joining in 2004 and won the September meeting 33-20. Wake's Jake Dickert is ACC Coach of the Year. Malachi Toney's status is reported inconsistently (Cristobal: 'a go'). A win could mean a first-round bye.",
       "timeline": [
         {
           "date": "2026-08-14",
@@ -3011,6 +2970,11 @@
           "date": "2026-12-02",
           "summary": "Penultimate CFP rankings: Miami No. 6, Wake Forest No. 7; ACC title game Saturday at noon ET; winner has a path to a bye.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-03",
+          "summary": "Wake Forest's Jake Dickert named ACC Coach of the Year; reports conflict on Malachi Toney's availability, though Cristobal calls him 'a go.'",
+          "change_type": "watch"
         }
       ]
     },
@@ -3619,9 +3583,9 @@
       "title": "Miami Seaquarium's marina redevelopment",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-01",
-      "updates": 10,
-      "current_state": "Injunction hearing December 2 in the Eleventh Judicial Circuit (plaintiffs Aaron Stauber and Gregory Frankel; target is lease execution, not the vote). Special County Commission meeting December 8 on the 99-year Resilient Aquarium lease, zoning and plan amendment for the 38-acre site and 295-slip marina. Martin must close the purchase of the leasing rights by December 30. County and developer argue the Seaquarium's existing Charter exemption covers the overhaul.",
+      "last_updated": "2026-12-03",
+      "updates": 11,
+      "current_state": "Judge Peter Lopez declined on December 2 to block the deal before the December 8 special commission vote on the 99-year Resilient Aquarium lease; he may consider blocking an approved lease at a later hearing. Plaintiffs Frankel and Stauber argue the charter requires a referendum for park land; the county and developer seek dismissal citing charter exceptions for the Seaquarium and marinas. Martin faces a December 30 closing deadline.",
       "timeline": [
         {
           "date": "2026-08-02",
@@ -3671,6 +3635,11 @@
         {
           "date": "2026-12-01",
           "summary": "WLRN reports a court hearing on December 2 on the plaintiffs' motion for a temporary injunction; they seek to stop the county from closing on the lease, not to stop the December 8 vote. Terra/David Martin faces a December 30 deadline to buy the leasing rights from the bankrupt Dolphin Company.",
+          "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-03",
+          "summary": "Judge Peter Lopez declined on December 2 to intervene before the December 8 commission vote, calling it premature and a political decision for the county; he left open blocking any approved lease at a later hearing.",
           "change_type": "advanced"
         }
       ]
@@ -4451,9 +4420,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-02",
-      "updates": 22,
-      "current_state": "Three straight gains to open December: on December 1 the S&P 500 rose about 0.8% to 7,404.20, the Nasdaq 1.31% to 24,800.05 and the Dow 0.22% to 50,935.33, led by Nvidia and chips, even as oil jumped about 5% and the 10-year crossed 5%. Tests ahead: Teter's House interview December 2, Huang at Senate Banking December 3, payrolls December 4.",
+      "last_updated": "2026-12-03",
+      "updates": 23,
+      "current_state": "Rotation day on December 2: the S&P 500 was flat at 7,401.26, ending a three-session run, the Nasdaq fell 0.45% to 24,689.01 as Nvidia slid about 3%, and the Dow rose 0.63% to 51,257.32 for a seventh straight gain, with breadth positive. Test ahead: Huang's public Senate testimony December 3; payrolls December 4; Fed December 9.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -4564,6 +4533,11 @@
           "date": "2026-12-02",
           "summary": "December 1: S&P 500 +0.8% to 7,404.20, Nasdaq +1.31% to 24,800.05, Dow +0.22% to 50,935.33; third straight gain despite oil +5% and the 10-year above 5%.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-03",
+          "summary": "December 2: S&P 500 flat at 7,401.26 (-0.04%), Nasdaq -0.45% to 24,689.01 on Nvidia's roughly 3% drop, Dow +0.63% to 51,257.32 for a seventh straight gain; two of three S&P stocks rose.",
+          "change_type": "reversed"
         }
       ]
     },
@@ -4572,9 +4546,9 @@
       "title": "Nvidia after Jensen Huang",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-02",
-      "updates": 17,
-      "current_state": "Huang sat for a roughly 11-12 hour closed-door transcribed interview on December 1. Chairman Brian Mast accused him of 'willful blindness' and said 'I do not recall' was a frequent answer; Rep. Gregory Meeks says Huang acknowledged under oath that some chips were diverted to China. In prepared remarks Huang said Nvidia did not sell restricted chips to customers it believed would divert them and that Megaspeed did not divert chips 'to the best of my knowledge.' House Intelligence Democrats say they were excluded. Nvidia rose about 2.7% to $156.67 before the criticism surfaced. Teter appears December 2; Huang testifies publicly at Senate Banking December 3.",
+      "last_updated": "2026-12-03",
+      "updates": 18,
+      "current_state": "Teter (general counsel) testified December 2; committee leaders say his account differs from Huang's on Megaspeed, and he disclosed a job approach from Alice Huang, whom lawmakers call a suspected Chinese agent. Nvidia -3% on December 2. Huang testifies publicly before Senate Banking at 10 a.m. ET December 3, the hearing's only witness; his prepared statement says he underestimated the risk and takes full responsibility. House interview transcripts not yet released.",
       "timeline": [
         {
           "date": "2026-11-12",
@@ -4659,6 +4633,11 @@
         {
           "date": "2026-12-02",
           "summary": "Closed-door House interview runs roughly 11-12 hours; Mast alleges 'willful blindness', Meeks says Huang acknowledged some diversion to China; Huang's prepared remarks deny knowingly selling to diverters. Nvidia +2.7% to $156.67 before the remarks emerged.",
+          "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-03",
+          "summary": "General counsel Tim Teter's December 2 closed-door interview: Chairman Moolenaar says his account of Megaspeed needs 'reconciliation' with Huang's; Rep. Meeks says Teter disclosed that Alice Huang, described by lawmakers as a suspected Chinese agent, sought a job at Nvidia, which Huang had not mentioned. Nvidia fell about 3%. Huang's public Senate Banking testimony is December 3; his prepared statement apologizes.",
           "change_type": "advanced"
         }
       ]
@@ -4801,7 +4780,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-12-02T09:30:00-05:00",
+    "content_freshness": "2026-12-03T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
