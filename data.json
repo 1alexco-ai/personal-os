@@ -1,185 +1,172 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-12-04",
-    "date": "2026-12-04",
+    "id": "2026-12-05",
+    "date": "2026-12-05",
     "type": "weekday",
-    "generated_at": "2026-12-04T09:30:00-05:00",
+    "generated_at": "2026-12-05T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
       "greeting": "Good morning",
       "body_paragraphs": [
-        "Good morning. Friday, December 4.",
-        "Jensen Huang said in public what the committee had heard in private: computers with Nvidia chips are being smuggled into China. He still denied that Megaspeed was the route, senators from both parties said they did not believe him, and the stock barely moved. The market has filed it under governance. The next test is Commerce, on December 17.",
-        "The bigger market story was quieter and stranger. An AI lab's result on the mathematics behind post-quantum encryption became a federal warning and then a joint statement from eight tech companies. Cybersecurity stocks jumped double digits, bitcoin fell more than 10%, and the S&P finished flat at 7,406. Oil gave back 2.5% on record US supply, then Iran claimed three more tankers hit mines overnight.",
-        "Jobless claims fell to 181,000, the lowest since 1969, holiday noise and all. Payrolls land at 8:30; a hike on Tuesday is close to settled, and the size of it is what this report decides. Trepp's November numbers were kinder to office loans, mostly because loans got resolved.",
-        "Worth your attention: the 8:30 number, and Saturday at noon in Charlotte."
+        "Good morning. Saturday, December 5.",
+        "For two weeks the AI trade has been fighting about rules: export controls, smuggling, encryption warnings. On Friday it got a question about demand instead. The Wall Street Journal reported that OpenAI's revenue sat near a $50 billion annual run rate for two months, about a fifth below its own target. Chipmakers and AI cloud companies fell hard, and the Nasdaq lost 2.4%.",
+        "The same morning Nvidia said its quarterly filing will be late, the first time since 2006, because the board's investigation of Jensen Huang has found weaknesses in how executives disclose conflicts. On Thursday the market called that a governance story. Governance stories that reach the 10-Q tend to stop being only that.",
+        "Then the jobs report: payrolls fell 6,000, the prior two months were revised down 78,000, and unemployment fell to 4.0% only because people left the labor force. The Fed is still priced at better than 9 in 10 to hike on Tuesday. The question is no longer the size of this hike but whether it is the last one, which matters for every refinancing in your world.",
+        "Locally, the Seaquarium lease goes to the commission Monday with a December 30 bankruptcy deadline behind it, and Basel is in its last weekend: quieter money, more Miami galleries.",
+        "The rabbit hole is long and apt: the British railway mania of the 1840s, a bubble that had loud, smart critics and ran anyway. Worth your attention today: noon in Charlotte."
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-encryption-warning",
-          "label": "The lock under everything"
+          "target_id": "theme-openai-revenue-ai-selloff",
+          "label": "The top of the AI stack blinks"
         },
         {
           "target_type": "theme",
           "target_id": "theme-fed-december-hike",
-          "label": "181,000 claims, then the real number"
+          "label": "Minus 6,000, and the Fed hikes anyway"
         },
         {
-          "target_type": "theme",
-          "target_id": "theme-nvidia-washington-week",
-          "label": "Huang says it out loud"
+          "target_type": "rabbit_hole",
+          "target_id": "rh-2026-12-05",
+          "label": "A mania with loud critics"
         }
       ]
     },
     "market_context": [
       {
         "label": "S&P 500",
-        "value": "7,405.98",
-        "change": "+4.72 (+0.06%)",
-        "observed": "Close, Thursday, December 3, 2026",
-        "note": "Fell as much as 0.8% early before recovering; one outlet reports 7,411.87, AP-based reports agree on 7,405.98."
+        "value": "7,297.07",
+        "change": "-108.91 (-1.47%)",
+        "observed": "Close, Friday, December 4, 2026",
+        "note": "AI-led selloff after the OpenAI revenue report and a negative payrolls print. Dow -0.77% to 50,760.79; VIX about 21.5."
       },
       {
         "label": "Nasdaq Composite",
-        "value": "24,773.02",
-        "change": "about +0.34%",
-        "observed": "Close, Thursday, December 3, 2026",
-        "note": "Chips and cybersecurity led; Dow -0.20% to 51,156.87, ending a seven-session streak."
+        "value": "24,186.78",
+        "change": "-2.37%",
+        "observed": "Close, Friday, December 4, 2026",
+        "note": "Chipmakers and AI cloud names led the decline."
       },
       {
         "label": "10-year Treasury",
-        "value": "about 5.08%",
-        "change": "direction disputed by source",
-        "observed": "December 3, 2026, as reported (one report)",
-        "note": "Reports conflict on whether yields rose or fell Thursday; treat as approximately unchanged above 5% ahead of payrolls."
+        "value": "about 5.02%-5.04%",
+        "change": "down about 3-6 bp",
+        "observed": "December 4, 2026, as reported",
+        "note": "Reports differ by a few basis points on the close; briefly touched about 5.01% right after the jobs report."
       },
       {
-        "label": "Crude oil",
-        "value": "Brent $92.94; WTI $84.36",
-        "change": "Brent -$2.39 (-2.5%), WTI -$2.63 (-3.0%)",
-        "observed": "Settlement, Thursday, December 3, 2026",
-        "note": "Record US output and inventory builds outweighed tanker attacks; Iran's overnight mine claims came after settlement."
+        "label": "Crude oil (Brent)",
+        "value": "about $91-$92",
+        "change": "down roughly 1.4%-2.4%",
+        "observed": "Settlement, Friday, December 4, 2026, as reported",
+        "note": "Sources disagree on the exact settle; prices fell despite unverified IRGC claims of new mine strikes."
       },
       {
         "label": "FOMC",
-        "value": "3.75%-4.00%; decision December 9 (5 days)",
-        "change": "CME FedWatch about 91.5% for +25 bp, 8.5% for +50 bp",
-        "observed": "Market pricing as reported December 3, 2026",
-        "note": "November payrolls at 8:30 a.m. today; consensus about 90,000, unemployment 4.1%."
+        "value": "3.75%-4.00%; decision December 9 (4 days)",
+        "change": "CME FedWatch about 93%-94% for +25 bp, remainder +50 bp",
+        "observed": "Market pricing as reported December 4, 2026",
+        "note": "Odds barely moved after payrolls fell 6,000."
       }
     ],
     "public_day_context": {
-      "date_label": "Friday, December 4, 2026",
-      "weather": "Warm and mainly dry: high near 85°F with about a 20% chance of a shower; heat index in the low 90s in spots. Weekend highs in the mid-80s, with possible record warmth late Sunday into early next week.",
-      "public_event": "November jobs report, 8:30 a.m. ET. Art Basel Miami Beach public days begin at the Miami Beach Convention Center (through December 6)."
+      "date_label": "Saturday, December 5, 2026",
+      "weather": "Warm and well above normal for December: highs in the mid-80s this weekend against a typical high near 79°F, with near-record warmth possible Sunday (forecast details not fully verified for today).",
+      "public_event": "ACC Championship, Miami vs. Wake Forest, noon ET on ABC. Art Basel Miami Beach public days continue at the Miami Beach Convention Center through Sunday, December 6."
     },
     "what_changed": [
       {
-        "id": "delta-huang-admits-smuggling",
-        "thread_id": "thread-nvidia-huang-board",
-        "change_type": "advanced",
-        "title": "Huang publicly concedes chips are being smuggled to China",
-        "previous_state": "Huang's prepared statement apologized, and his general counsel's closed-door account differed from his on Megaspeed.",
-        "current_state": "On December 3 Huang told the Senate he believes computers with Nvidia chips are being smuggled into China, while denying Megaspeed's role; senators voted to subpoena Lutnick if he skips a December 17 hearing.",
-        "why_it_matters": "The story shifts from what Huang knew to what export enforcement will do.",
-        "confidence": "high",
-        "source": {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
-        }
-      },
-      {
-        "id": "delta-claims-181k",
+        "id": "wc-payrolls-negative",
         "thread_id": "thread-fed-rate-path",
-        "change_type": "new",
-        "title": "Jobless claims fall to 181,000, lowest since 1969",
-        "previous_state": "ADP showed 76,000 private jobs; hike odds near 91.5% for 25 bp.",
-        "current_state": "Initial claims fell to 181,000 for the week ended November 28 (holiday-distorted); payrolls are due at 8:30 a.m. today with consensus near 90,000.",
-        "why_it_matters": "It argues against any softening before the December 9 decision.",
+        "change_type": "worsened",
+        "title": "November payrolls fall 6,000",
+        "previous_state": "Payrolls were due Friday with a consensus near 90,000 after claims hit 181,000.",
+        "current_state": "Payrolls fell 6,000, prior months were revised down 78,000, and unemployment fell to 4.0% on a shrinking labor force; hike odds stayed near 93%-94%.",
+        "why_it_matters": "Tuesday's hike looks set, but the case for it being the last one just got stronger.",
         "confidence": "high",
-        "source": {
-          "publisher": "Reuters via West Hawaii Today",
-          "url": "https://westhawaiitoday.com/2026/12/04/nation-world-news/us-labor-market-resilient-as-weekly-jobless-claims-drop-to-57-1-2-year-low"
-        }
-      },
-      {
-        "id": "delta-encryption-warning",
-        "thread_id": "thread-ai-cryptography-warning",
-        "change_type": "new",
-        "title": "Encryption warning moves markets",
-        "previous_state": "Not tracked.",
-        "current_state": "After Anthropic's December 1 lattice result and a December 2 NSA-led warning, eight tech firms urged post-quantum migration on December 3; cyber stocks jumped double digits and bitcoin fell more than 10%.",
-        "why_it_matters": "A cryptography research result now moves prices, which is new.",
-        "confidence": "medium",
-        "source": {
-          "publisher": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
-        }
-      },
-      {
-        "id": "delta-oil-reverses",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "change_type": "reversed",
-        "title": "Oil drops 2.5%, then Iran claims new mine strikes",
-        "previous_state": "Brent held near $95.4 on December 2 after Iran threatened regional terminals.",
-        "current_state": "Brent settled at $92.94 on December 3 on supply; overnight Iran's IRGC claimed three tankers hit mines, unconfirmed by the AP.",
-        "why_it_matters": "Supply and fear are now pulling in opposite directions daily; confirmed incidents matter more than claims.",
-        "confidence": "medium",
-        "source": {
-          "publisher": "New Straits Times (Reuters)",
-          "url": "https://www.nst.com.my/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and"
-        }
-      },
-      {
-        "id": "delta-cmbs-november",
-        "thread_id": "thread-cre-capital-markets-2026",
-        "change_type": "improved",
-        "title": "CMBS delinquency eases to 7.73%; office to 11.87%",
-        "previous_state": "October: 7.87% overall, office up to a record 12.33%.",
-        "current_state": "November: 7.73% overall and office down 46 bp to 11.87%, driven by resolutions.",
-        "why_it_matters": "Relief in the rate, not in the 2027 maturity wall.",
-        "confidence": "medium",
         "source": {
           "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/real-estate/articles/cmbs-delinquency-rate-falls-14-172245123.html"
+          "url": "https://finance.yahoo.com/economy/article/the-us-lost-jobs-last-month-unemployment-ticked-down-133629425html-140949325.html"
+        }
+      },
+      {
+        "id": "wc-openai-revenue-selloff",
+        "thread_id": "thread-ai-regulation-selloff",
+        "change_type": "reversed",
+        "title": "OpenAI revenue report knocks the Nasdaq down 2.4%",
+        "previous_state": "On December 3 the S&P 500 finished flat at 7,405.98 in a mixed, rotational tape.",
+        "current_state": "On December 4 the S&P 500 fell 1.47% to 7,297.07 and the Nasdaq 2.37% to 24,186.78 after a WSJ report that OpenAI's revenue stalled near a $50 billion run rate.",
+        "why_it_matters": "It is the first selloff in this cycle driven by AI demand rather than AI regulation.",
+        "confidence": "high",
+        "source": {
+          "publisher": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+        }
+      },
+      {
+        "id": "wc-nvidia-late-10q",
+        "thread_id": "thread-nvidia-huang-board",
+        "change_type": "worsened",
+        "title": "Nvidia will file its 10-Q late",
+        "previous_state": "Huang publicly conceded smuggling of Nvidia-equipped computers but denied Megaspeed's role; the stock barely moved.",
+        "current_state": "Nvidia filed a late-filing notice citing the Huang probe and control weaknesses, its first missed quarterly deadline since 2006.",
+        "why_it_matters": "The scandal now touches the company's financial reporting, not just its CEO's testimony.",
+        "confidence": "high",
+        "source": {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+        }
+      },
+      {
+        "id": "wc-anthropic-nasdaq100",
+        "thread_id": "thread-anthropic-ipo",
+        "change_type": "new",
+        "title": "Anthropic heads into the Nasdaq-100",
+        "previous_state": "Anthropic had closed at a record $110.76 on December 1, with a lockup release reported for December 15.",
+        "current_state": "Nasdaq said December 3 that Anthropic joins the Nasdaq-100 before the December 21 open; shares traded lower premarket December 4 on the OpenAI report.",
+        "why_it_matters": "Index inclusion brings forced buying in the same month the lockup expires.",
+        "confidence": "medium",
+        "source": {
+          "publisher": "Disruption Banking",
+          "url": "https://www.disruptionbanking.com/2026/12/04/why-did-anthropics-shares-drop-after-nasdaq-100-inclusion-announcement/"
         }
       }
     ],
     "themes": [
       {
-        "id": "theme-nvidia-washington-week",
+        "id": "theme-openai-revenue-ai-selloff",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Huang says it out loud",
-        "importance": 0.88,
-        "thesis": "In his first public testimony, Jensen Huang conceded that computers carrying Nvidia chips are being smuggled into China, while still denying that Megaspeed was the route.",
-        "synthesis": "Before the Senate Banking Committee on December 3, Huang said, 'Regretfully, I do believe that computers are being smuggled with our chips in it,' and that he has 'to take it more seriously.' He maintained that Nvidia's internal review and staff visits to Megaspeed's Malaysian data center found no diversion. Senators from both parties were unconvinced: Elizabeth Warren told him 'You lied to the public, and you lied to your investors,' and Chairman Tim Scott said he did not believe Huang had told the whole story. The committee voted by voice to subpoena Commerce Secretary Howard Lutnick if he skips a December 17 hearing.",
-        "new_today": "The public admission on smuggling, the bipartisan tone, and the Lutnick subpoena authorization. Nvidia's stock barely moved (reports had it between down about 1% and slightly positive during the session).",
-        "why_it_matters": "The market has decided this is a governance story, not an earnings story, for now. The next pressure point moves to Commerce and export rules on December 17, which is where any real cost to Nvidia's China exposure would come from.",
-        "thread_id": "thread-nvidia-huang-board",
-        "confidence": "high",
+        "title": "The top of the AI stack blinks",
+        "importance": 0.92,
+        "thesis": "A report that OpenAI's revenue stalled near a $50 billion run rate did what a week of regulatory noise could not: it questioned demand, and the AI trade fell hard.",
+        "synthesis": "The Wall Street Journal reported that OpenAI ended November with annualized revenue of about $50 billion, roughly flat from two months earlier and about 20% below an internal target, with a lackluster reception for its latest model cited as a cause. Chipmakers and AI cloud providers sold off, with reported intraday declines of roughly 6% to 12% across Nvidia, AMD, Broadcom, CoreWeave and Nebius; combined with a payrolls miss, the S&P 500 fell 1.47% and the Nasdaq 2.37% on December 4. Analysts split on whether this is an OpenAI market-share problem or a crack in AI demand.",
+        "new_today": "The OpenAI revenue figures and the market's verdict on them. Anthropic, which Nasdaq said December 3 will join the Nasdaq-100 before December 21, also traded lower before the open.",
+        "why_it_matters": "Every capex number in the AI trade, from chips to data-center leases, assumes the companies at the top keep growing revenue. One flat quarter is not a trend, but it is the first datapoint of its kind, and it lands on a market already paying record credit spreads for AI borrowers. Worth watching for data-center real estate as much as for your portfolio.",
+        "thread_id": "thread-ai-regulation-selloff",
+        "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Al Jazeera",
-            "headline": "Nvidia CEO Jensen Huang testifies before US Senate: Key takeaways",
-            "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "Euronews",
-            "headline": "Nvidia CEO admits chip smuggling overseas during US Senate hearing",
-            "url": "https://www.euronews.com/2026/12/03/nvidia-ceo-admits-chip-smuggling-overseas-during-us-senate-hearing"
+            "publisher": "SiliconANGLE",
+            "headline": "Nvidia, OpenAI earnings revelations send tech stocks lower",
+            "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
           },
           {
             "role": "analysis",
-            "publisher": "NBC News",
-            "headline": "Senators grill Nvidia CEO Jensen Huang over alleged AI chip diversion to China",
-            "url": "https://www.nbcnews.com/politics/trump-administration/live-blog/trump-nvidia-jensen-huang-congress-ai-china-live-updates-rcna612436"
+            "publisher": "Anadolu Agency",
+            "headline": "US stocks close sharply lower on surprise job losses, AI sell-off",
+            "url": "https://aa.com.tr/en/economy/us-stocks-close-sharply-lower-on-surprise-job-losses-ai-sell-off/4148472"
+          },
+          {
+            "role": "background",
+            "publisher": "Yahoo Finance",
+            "headline": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-crwv-orcl-amd-avgo-061013471.html"
           }
         ]
       },
@@ -188,100 +175,60 @@
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "181,000 claims, then the real number",
-        "importance": 0.87,
-        "thesis": "Jobless claims hit their lowest since May 1969 the day before the payrolls report that decides whether the Fed hikes 25 or 50 next week.",
-        "synthesis": "Initial claims fell 10,000 to 181,000 in the week ended November 28, against a Reuters consensus of 195,000; economists warn that Thanksgiving week carries heavy seasonal noise. November payrolls are due at 8:30 a.m. today, with economists expecting about 90,000 jobs (after 165,000 in October) and unemployment at 4.1%. CME FedWatch, as reported, still shows about 91.5% for a quarter-point hike on December 9 and 8.5% for a half point. Reports on Thursday's Treasury move conflict; one has the 10-year ending near 5.08%.",
-        "new_today": "The claims print, and the payrolls release this morning.",
-        "why_it_matters": "A strong number keeps a 50 bp tail alive and the 10-year above 5%, which is the rate every refinancing in Alex's world prices off. A soft one is the only thing that loosens it before the meeting.",
+        "title": "Minus 6,000, and the Fed hikes anyway",
+        "importance": 0.88,
+        "thesis": "November payrolls fell for the first time in this cycle's reporting, yet markets still price a quarter-point hike on Tuesday at better than 9 in 10.",
+        "synthesis": "Nonfarm payrolls fell 6,000 in November against expectations near 86,000 to 90,000, and September and October were revised down a combined 78,000. Unemployment fell to 4.0%, but mostly because the labor force shrank by about 178,000. Wages rose 0.2% on the month and 3.0% on the year. The 10-year yield dipped a few basis points to about 5.02% to 5.04% (sources differ), and CME FedWatch still showed roughly 93% to 94% odds of a 25 basis point hike on December 9.",
+        "new_today": "The negative print and the downward revisions; the hike odds barely moved.",
+        "why_it_matters": "A central bank hiking into a shrinking payroll count is the setup that usually precedes the last hike. For CRE, that is the difference between refinancing at a 5% ten-year for another quarter and for another year. Watch the statement and dot plot on Wednesday for any hint that this is the end.",
         "thread_id": "thread-fed-rate-path",
-        "confidence": "medium",
+        "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Reuters via West Hawaii Today",
-            "headline": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low",
-            "url": "https://westhawaiitoday.com/2026/12/04/nation-world-news/us-labor-market-resilient-as-weekly-jobless-claims-drop-to-57-1-2-year-low"
+            "publisher": "Yahoo Finance",
+            "headline": "November jobs report: The US lost 6,000 jobs, and previous months were revised lower",
+            "url": "https://finance.yahoo.com/economy/article/the-us-lost-jobs-last-month-unemployment-ticked-down-133629425html-140949325.html"
           },
           {
             "role": "analysis",
-            "publisher": "CNBC",
-            "headline": "Treasury yields move lower as investors await jobs data",
-            "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
+            "publisher": "Fox Business",
+            "headline": "November jobs report: US economy shed 6,000 jobs last month",
+            "url": "https://www.foxbusiness.com/economy/us-jobs-report-november-2026"
+          },
+          {
+            "role": "background",
+            "publisher": "Zawya (Reuters)",
+            "headline": "US Treasury yields fall after payrolls show unexpected decline",
+            "url": "https://www.zawya.com/en/capital-markets/global/us-treasury-yields-fall-after-payrolls-show-unexpected-decline-2806265"
           }
         ]
       },
       {
-        "id": "theme-encryption-warning",
+        "id": "theme-nvidia-late-filing",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "The lock under everything",
+        "title": "Nvidia misses a deadline it has not missed since 2006",
         "importance": 0.84,
-        "thesis": "An AI result on the mathematics behind post-quantum encryption became a federal warning, a joint statement from eight tech companies, and a one-day rerating of cybersecurity stocks.",
-        "synthesis": "Anthropic said December 1 that an internal Claude model found a new line of attack on a decades-old lattice problem underlying post-quantum cryptography, adding that it poses no immediate risk to systems in use; cryptographer Chris Peikert noted it does not improve attacks on the NIST-adopted standards. On December 2 the NSA, CISA and the Office of the National Cyber Director urged faster migration to post-quantum cryptography, and on December 3 Anthropic, Amazon, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly told organizations to move 'as soon as possible.' Palo Alto Networks rose about 14% to a record $461.91, with CrowdStrike and Cloudflare reported up double digits; bitcoin fell more than 10% to its lowest in over a year. On the day, the S&P 500 edged up 0.06% to 7,405.98, the Nasdaq rose 0.34%, and the Dow's seven-day streak ended.",
-        "new_today": "The joint industry statement and the market reaction, two days after the research.",
-        "why_it_matters": "Encryption is invisible infrastructure, like title insurance: nobody prices it until its assumptions move. Note the gap between the officials' 'not immediate' and a one-day gain of more than $100 billion in cyber stocks.",
-        "thread_id": "thread-ai-cryptography-warning",
-        "confidence": "medium",
+        "thesis": "The Huang investigation has moved from testimony to the books: Nvidia says its quarterly 10-Q will be late.",
+        "synthesis": "In a Form 12b-25 notice on December 4, Nvidia said it cannot file its 10-Q on time because of the board's independent investigation, begun November 8, into Jensen Huang's relationship with a former Megaspeed executive, including whether export-control rules were violated. Reports say the company identified weaknesses in controls over senior management's disclosure of potential conflicts and the tone at the top. CNBC reports Nvidia is also looking into a former sales chief's relationship with a customer, and that the filing is expected within days.",
+        "new_today": "The late-filing notice, the control-weakness language, and the first missed quarterly deadline since September 2006.",
+        "why_it_matters": "On Thursday the market called this a governance story. A late 10-Q with control weaknesses is the point where governance stories start to touch auditors, index weightings and covenant language. It also arrived on the same morning as the OpenAI report, which made it hard to tell which headline sold which share.",
+        "thread_id": "thread-nvidia-huang-board",
+        "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
             "publisher": "CNBC",
-            "headline": "'Do not ignore this': Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-            "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
-          },
-          {
-            "role": "background",
-            "publisher": "The Record",
-            "headline": "Feds: AI firms disclosed 'recent discoveries' on cryptography; NSA wants quicker move to quantum resistance",
-            "url": "https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance"
-          },
-          {
-            "role": "counterpoint",
-            "publisher": "The Register",
-            "headline": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
-            "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095"
+            "headline": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+            "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
           },
           {
             "role": "analysis",
             "publisher": "Yahoo Finance",
-            "headline": "Cybersecurity stocks surge after warning over AI threats to encryption",
-            "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-surge-warning-over-174900540.html"
-          }
-        ]
-      },
-      {
-        "id": "theme-hormuz-oil",
-        "affinity": "morning",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "Oil gave it back, then Iran claimed three more",
-        "importance": 0.8,
-        "thesis": "Supply won Thursday's session; by Friday morning the strait was back in the headlines.",
-        "synthesis": "Brent settled at $92.94 on December 3, down $2.39 (2.5%), and WTI at $84.36, down 3%, as record US output and rising inventories outweighed tanker attacks; the IEA still expects a fourth-quarter surplus as Middle East exports recover. Overnight, Iran's Revolutionary Guard navy said three tankers had struck mines in the Strait of Hormuz since Thursday night, with two others in the convoy turning back. The AP could not confirm the claim, and no vessels were named.",
-        "new_today": "Thursday's drop, and an unverified new mine claim that will set this morning's open.",
-        "why_it_matters": "Oil between $90 and $95 is what keeps headline inflation firm into a Fed meeting already leaning toward a hike. Watch whether the mine claim is confirmed by shipping data or UKMTO before trusting any price move.",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "New Straits Times (Reuters)",
-            "headline": "Oil settles US$2 per barrel lower as market weighs mounting supply and Gulf tanker attacks",
-            "url": "https://www.nst.com.my/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "Al Jazeera",
-            "headline": "Iran war live: Tehran claims more tankers hitting sea mines in Hormuz",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "Gulf News",
-            "headline": "Iran reports more tanker blasts in Hormuz, Saudi Arabia intercepts Houthi missile",
-            "url": "https://gulfnews.com/world/mena/middle-east-tensions-iran-reports-more-tanker-blasts-in-hormuz-saudi-arabia-intercepts-houthi-missile-1.500770828"
+            "headline": "Nvidia delays SEC filing after Jensen Huang probe uncovered reporting failures",
+            "url": "https://sg.finance.yahoo.com/news/nvidia-delays-sec-filing-jensen-225026243.html"
           }
         ]
       },
@@ -290,26 +237,26 @@
         "affinity": "morning",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "Four days to the vote",
-        "importance": 0.72,
-        "thesis": "Tuesday's commission vote on the 99-year Seaquarium lease now comes before the court weighs the referendum suit, not after.",
-        "synthesis": "Miami-Dade commissioners meet in special session December 8 on Terra Group's Resilient Aquarium lease and land-use changes for the former Seaquarium on Virginia Key. Environmental groups are pressing manatee concerns over the proposed marina; state wildlife officials have recommended capping it at 250 boats. Reports say Judge Peter Lopez reset the hearing on the suit seeking a countywide referendum to December 11, three days after the vote, with the operator's December 30 bankruptcy deadline behind both.",
-        "new_today": "The reported December 11 hearing date (single-source; treat as provisional) and renewed focus on the marina's manatee impact.",
-        "why_it_matters": "Whether waterfront public land can be leased for a century without a vote is the same question Miami answered 'no' on the marinas in November. Tuesday tells you whether the county reads that result the same way.",
+        "title": "Monday's Seaquarium vote, and the clock behind it",
+        "importance": 0.7,
+        "thesis": "The county commission votes Monday on Terra's 99-year lease for the former Seaquarium; the real deadline is December 30.",
+        "synthesis": "Miami-Dade commissioners take up the Resilient Aquarium lease and land-use changes on December 8, after a committee deferred the 249-page lease in November. The lawsuit seeking a countywide vote on the lease is set for a hearing on December 11, after the commission acts. Under the bankruptcy proceedings, David Martin's group has until December 30 to acquire the existing lease, and one report says approval requires a two-thirds vote of the full commission.",
+        "new_today": "No new development since Thursday; the stakes of the timing are clearer. Treat the two-thirds threshold as reported, not confirmed.",
+        "why_it_matters": "A 99-year waterfront lease on Virginia Key will shape the causeway for longer than anyone voting on it will be in office, and the bankruptcy clock compresses the debate into three weeks. Monday is the first real signal of whether the votes are there.",
         "thread_id": "thread-seaquarium-marina-redevelopment",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Local 10 (WPLG)",
-            "headline": "Miami-Dade vote could decide future of former Seaquarium as environmental concerns mount",
-            "url": "https://www.local10.com/news/local/2026/12/02/miami-dade-vote-could-decide-future-of-former-seaquarium-as-environmental-concerns-mount/"
+            "publisher": "Axios Miami",
+            "headline": "Seaquarium setback: Miami-Dade postpones key vote on redevelopment deal",
+            "url": "https://www.axios.com/local/miami/2026/11/10/miami-seaquarium-development-marina-development"
           },
           {
             "role": "local_perspective",
-            "publisher": "Islander News",
-            "headline": "Court hearing, protest and a county vote lie ahead for Seaquarium",
-            "url": "https://www.islandernews.com/news/keybiscayne/court-hearing-protest-and-a-county-vote-lie-ahead-for-seaquarium/article_5cc13d06-e2de-4ff2-8dc3-a99065d05c19.html"
+            "publisher": "The American Developer",
+            "headline": "Terra Unveils Seaquarium Plan as County Defers 99-Year Lease",
+            "url": "https://theamericandeveloper.com/news/terra-seaquarium-living-bayfront-plan-lease-deferred/"
           }
         ]
       },
@@ -318,32 +265,26 @@
         "affinity": "morning",
         "topic": "sports",
         "topic_label": "Miami Sports",
-        "title": "Two road-tested wins, and Toney is a go",
-        "importance": 0.74,
-        "thesis": "The Heat and Panthers won Thursday; the Hurricanes get their best receiver back for Saturday's ACC title game.",
-        "synthesis": "The Heat erased a 16-point deficit to beat Washington 125-121 at Kaseya Center: Giannis Antetokounmpo had 29 points and 13 rebounds (his 17th straight 20-point game) despite another listing for left posterior tibialis tightness, and Bam Adebayo went 23-13-9. Miami is 14-7. In Toronto, Jacob Markstrom made 28 saves in a 2-1 Panthers win that lifts Florida to 17-9-3. Mario Cristobal says Malachi Toney (73 catches, 1,027 yards, 13 touchdowns in eight games before his ankle injury) is a go for Saturday's ACC Championship against Wake Forest, noon ET in Charlotte. The Dolphins (1-10) are at Denver Sunday with Kyle McCord starting.",
-        "new_today": "Heat and Panthers results; Toney's availability firmed up.",
-        "why_it_matters": "Saturday at noon is the one game this weekend with a season on it: a Miami win means its first ACC title and likely a playoff bye.",
+        "title": "Noon in Charlotte, with a bye on the table",
+        "importance": 0.8,
+        "thesis": "No. 6 Miami plays No. 7 Wake Forest for the ACC title at noon, and a win could be worth a top-four seed.",
+        "synthesis": "Both teams are 11-1; Miami is about a 3-point favorite with a total in the mid-to-high 50s, between two of the ACC's three highest-scoring offenses. Miami won the September meeting 33-20 after leading 31-7. Seeds one through four get a quarterfinal bye; most analysts expect Miami in the field either way, with a win giving it a slight chance at a bye. The Panthers are listed at Montreal this afternoon, and the 1-10 Dolphins are at Denver on Sunday.",
+        "new_today": "Game day. Lines moved toward Miami during the week (about -2.5 to -3.5 at one book).",
+        "why_it_matters": "A bye would mean one fewer playoff game and a straighter road; a first-round home game would mean a December playoff game in Miami. Either is a good problem.",
         "thread_id": "thread-hurricanes-fall-camp",
-        "confidence": "medium",
+        "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "TSN",
-            "headline": "Miami star WR Toney to return for ACC title game vs. Wake Forest",
-            "url": "https://www.tsn.ca/ncaa/football/article/miami-star-wr-toney-to-return-for-acc-title-game-vs-wake-forest-n1-50638173/"
+            "publisher": "CBS Sports",
+            "headline": "Miami vs. Wake Forest prediction, pick, odds, spread: Final ACC Championship Game has big-time CFP stakes",
+            "url": "https://www.cbssports.com/college-football/news/miami-wake-forest-prediction-pick-odds-spread-where-to-watch-live-acc-championship-game-2026/"
           },
           {
-            "role": "primary_reporting",
-            "publisher": "Eurohoops",
-            "headline": "NBA Roundup: Giannis, Avdija spark rallies, Thompson makes history",
-            "url": "https://www.eurohoops.net/en/nba-news/2044503/giannis-antetokounmpo-scores-29-points-nba-european-recap/"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "VAVEL USA",
-            "headline": "Florida Panthers 2-1 Toronto Maple Leafs, Jacob Markstrom's 28 saves seal win",
-            "url": "https://www.vavel.com/en-us/nhl/2026/12/03/1281978-panthers-vs-maple-leafs-live-score-updates-stats-and-nhl-play-by-play.html"
+            "role": "analysis",
+            "publisher": "Yahoo Sports",
+            "headline": "Miami playoff scenarios, explained: How win, loss in ACC title game would impact CFP rankings",
+            "url": "https://sports.yahoo.com/college-football/articles/miami-playoff-scenarios-explained-win-080001618.html"
           }
         ]
       },
@@ -352,12 +293,12 @@
         "affinity": "evening",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "Basel opens its doors to everyone else",
-        "importance": 0.68,
-        "thesis": "After two VIP days of slow, selective buying, the fair opens to the public today through Sunday, smaller than last year.",
-        "synthesis": "ARTnews describes an opening with fewer sales and less urgency than in past years, though the top of the market showed up: Gagosian reportedly sold a Basquiat for more than $20 million, Hauser & Wirth a Miró for $6 million and a George Condo for about $3.5 million. The fair has 272 exhibitors, about 10% fewer than last year, on a reconfigured floor. Local galleries held their own: Spinello Projects, in its first year in the main Galleries sector, reported 16 works sold at $7,500 to $35,000, and Nina Johnson is showing a group presentation built as a surrealist garden.",
-        "new_today": "Public days begin; a fuller picture of first-days sales, including South Florida dealers.",
-        "why_it_matters": "A thinner, choosier fair is a decent read on discretionary wealth at the top while rates sit above 5%. And the local booths are the part of Basel that stays in Miami after Sunday.",
+        "title": "A gentler Basel, and more of it local",
+        "importance": 0.62,
+        "thesis": "Art Basel Miami Beach's 2026 edition is smaller and slower, but South Florida galleries had their best showing yet.",
+        "synthesis": "The fair trimmed its main Galleries section to 204 exhibitors from 226 last year. VIP days were described by dealers as subdued, with fewer seven-figure sales than in past years, though a Basquiat sold for more than $20 million at Gagosian (per one source), a Miro for $6 million at Hauser & Wirth and a Cecily Brown for $5.8 million at David Zwirner. A record 12 galleries from Miami and Palm Beach are showing, and several reported significant sales. Public days run through Sunday.",
+        "new_today": "The first read on the market: big names sold, but the opening-hours frenzy is gone.",
+        "why_it_matters": "The art market is a fair proxy for how the very wealthy feel about their liquidity, and this week it felt careful. The local galleries are the more durable Miami story: a fair that started as an import is slowly growing a home scene.",
         "thread_id": null,
         "confidence": "medium",
         "sources": [
@@ -369,96 +310,90 @@
           },
           {
             "role": "analysis",
-            "publisher": "Artnet News",
-            "headline": "Mark Zuckerberg, Ivanka Trump Do Art Basel Miami Beach, as Basquiat, Brown Go Big",
-            "url": "https://news.artnet.com/market/art-basel-miami-beach-report-2026-2844638"
+            "publisher": "Artsy",
+            "headline": "$6 million Joan Miro painting leads Art Basel Miami Beach 2026 opening day sales",
+            "url": "https://www.artsy.net/article/artsy-editorial-6-million-joan-miro-painting-leads-art-basel-miami-beach-2026-opening-day-sales"
           },
           {
             "role": "local_perspective",
-            "publisher": "Art Basel",
-            "headline": "Further highlights of the 2026 Miami Beach edition",
-            "url": "https://www.artbasel.com/stories/art-basel-announces-further-highlights-of-its-2026-miami-beach-edition-1"
+            "publisher": "Ocula",
+            "headline": "Art Basel Miami Beach's Opening Day Proves Unexpectedly 'Gentle'",
+            "url": "https://ocula.com/magazine/art-news/art-basel-miami-beach-opening-day-sales-report/"
           }
         ]
       },
       {
-        "id": "theme-cre-delinquency-november",
+        "id": "theme-weekend-reading-handmade",
         "affinity": "evening",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "Office delinquency eases, for the wrong-feeling reason",
-        "importance": 0.7,
-        "thesis": "Trepp's November numbers improved because loans were resolved, not because the refinancing problem went away.",
-        "synthesis": "Trepp's overall CMBS delinquency rate fell 14 basis points to 7.73% in November, a second monthly decline, as resolutions outpaced new delinquencies. Office, the worst sector, dropped 46 basis points to 11.87% from October's 12.33%, with cures outweighing new defaults. The forward pressure is unchanged: Trepp counts a little more than 20% of outstanding CMBS maturing in 2027, and CRED iQ found about 93% of newly troubled CMBS debt in October was past maturity or within six months of it.",
-        "new_today": "November delinquency data, the first improvement in office in months.",
-        "why_it_matters": "Resolutions (modifications, payoffs, liquidations) clear the rate but not the maturity wall. With the 10-year near 5% and a hike coming, 2027 maturities are the number to watch, not this month's dip.",
-        "thread_id": "thread-cre-capital-markets-2026",
-        "confidence": "medium",
+        "topic": "living",
+        "topic_label": "Art of Living",
+        "title": "The essay you saved for a weekend, three months ago",
+        "importance": 0.55,
+        "thesis": "The one item on your reading list, saved on September 3 and tagged for a weekend, fits this one better than most.",
+        "synthesis": "Aeon's essay on why people dream of making things by hand has waited since early September. This was a week about things that cannot be checked by hand: lattice mathematics, an AI company's revenue run rate, a chipmaker's internal controls. The essay is free to read and a reasonable length for an evening.",
+        "new_today": "Nothing new about the essay; what is new is the week around it.",
+        "why_it_matters": "Your reading list is short by design, and an item that survives three months of mornings has earned an evening.",
+        "thread_id": null,
+        "confidence": "high",
         "sources": [
           {
-            "role": "primary_reporting",
-            "publisher": "Yahoo Finance",
-            "headline": "CMBS Delinquency Rate Falls 14 bps to 7.73% in November",
-            "url": "https://finance.yahoo.com/real-estate/articles/cmbs-delinquency-rate-falls-14-172245123.html"
-          },
-          {
-            "role": "analysis",
-            "publisher": "Connect CRE",
-            "headline": "CMBS Delinquencies Ease Downward in November as Resolutions Predominate",
-            "url": "https://www.connectcre.com/stories/cmbs-delinquencies-ease-downward-in-november-as-resolutions-predominate/"
+            "role": "background",
+            "publisher": "Aeon",
+            "headline": "The Radical Reasons Why You Dream of Making Things by Hand",
+            "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-12-04",
-      "title": "New Directions in Cryptography",
-      "creator": "Whitfield Diffie and Martin E. Hellman (IEEE Transactions on Information Theory, November 1976)",
+      "id": "rh-2026-12-05",
+      "title": "Collective Hallucinations and Inefficient Markets: The British Railway Mania of the 1840s",
+      "creator": "Andrew Odlyzko (University of Minnesota), preliminary version dated January 15, 2010",
       "format": "paper",
-      "minutes": 40,
-      "why": "This is the paper that introduced public-key cryptography and digital signatures, the idea that two strangers can agree on a secret in public. Read it the week a government warning and eight tech companies told the world to replace the locks: the opening line, 'We stand today on the brink of a revolution in cryptography,' reads differently fifty years on, and the prose is clearer than you expect.",
-      "url": "https://ee.stanford.edu/~hellman/publications/24.pdf",
-      "related_interest": "living"
+      "minutes": 60,
+      "why": "Odlyzko argues that the 1840s railway mania, by many measures the greatest technology mania in history, ran despite powerful, vocal and well-informed critics, because investors stopped checking the numbers they were given. Read the introduction and the first chapters this weekend, the day a single revenue figure from an AI company took roughly a trillion dollars off US stocks by one estimate, and note that economists such as Gareth Campbell have argued the opposite with econometric evidence.",
+      "url": "https://www-users.cse.umn.edu/~odlyzko/doc/hallucinations.pdf",
+      "related_interest": "markets"
     },
     "beautiful_thing": {
-      "id": "bt-2026-12-04",
-      "title": "Venetian Pool",
-      "creator": "Denman Fink (designer) and Phineas Paist (architect); built largely by Bahamian stonemasons and laborers",
-      "era": "1924",
-      "body": "Venetian Pool in Coral Gables opened in 1924 as the 'Venetian Casino,' made from a roughly four-acre quarry that had supplied the oolitic limestone, locally called coral rock, for many of the young city's buildings. Rather than fill the hole, Denman Fink and Phineas Paist shaped it into a lagoon with loggias, bridges and towers, and much of the stone was cut by expert Bahamian masons recruited through ads in Bahamian newspapers, working in segregation-era conditions WLRN has documented. It was added to the National Register of Historic Places in 1981. Notice that the pool is the negative of the city: every house of that pale porous stone in the Gables came out of the space you swim in.",
-      "url": "https://www.wlrn.org/light/century/2025-05-15/coral-gables-venetian-pool-golden-gate-macfarlane-bahamian",
+      "id": "bt-2026-12-05",
+      "title": "The Miami Circle",
+      "creator": "The Tequesta people and their ancestors",
+      "era": "Roughly 500 BCE to 750 CE (dates vary by source)",
+      "body": "At Brickell Point, where the Miami River meets Biscayne Bay, salvage archaeologists in 1998 found a ring about 38 feet across of holes and basins cut into the limestone bedrock, on a lot that had held 1950s apartment buildings and was cleared for a tower. It is associated with the Tequesta, who lived at the river's mouth for centuries, and it became a National Historic Landmark on January 16, 2009; Miami Circle Park opened in 2011. Notice how little there is to look at: the significance is a pattern of absences in stone, and the most important thing about it is that it was not built over.",
+      "url": "https://dos.fl.gov/historical/archaeology/projects/miami-circle/",
       "image": null,
-      "alt": "A lagoon-like pool set in a quarry of pale porous limestone, with stone bridges, a loggia, palms, and a small waterfall."
+      "alt": "A grassy circular park at the mouth of the Miami River, with downtown and Brickell towers rising around it."
     },
-    "noticing_prompt": "The Venetian Pool is the hole the city's stone came out of. Notice one finished thing today, a building, a report, a meal, and ask what had to be taken out, and by whom, to make it.",
+    "noticing_prompt": "The Miami Circle sat under apartment buildings for decades before anyone looked. Notice one thing today that is older than whatever has been built on top of it.",
     "daily_puzzle": {
-      "id": "dp-2026-12-04",
-      "type": "lateral",
-      "prompt": "Ana in Miami wants to mail a ring to Ben in Lisbon. Any box sent unlocked will be opened and emptied in transit. Ana has a sturdy box whose hasp can hold several padlocks at once, and each of them has padlocks with keys only they hold; they have never shared a key and cannot. Keys can't be mailed safely either. How does the ring arrive safely?",
-      "hint": "The box can travel more than once.",
-      "solution": "Ana locks the box with her padlock and mails it. Ben adds his own padlock and mails it back. Ana removes her padlock and mails it again. Ben, now facing only his own lock, opens it.",
-      "explanation": "At every stage the box carries at least one lock, and no key ever travels. It is the physical version of Shamir's three-pass protocol, a cousin of the public-key idea in today's rabbit hole."
+      "id": "dp-2026-12-05",
+      "type": "wordplay",
+      "prompt": "What three letters can be placed in front of each of these to make five new English words: GO, PET, TON, ROT, BON?",
+      "hint": "Start with GO: what three letters turn it into something a ship carries?",
+      "solution": "CAR: cargo, carpet, carton, carrot, carbon.",
+      "explanation": "Other prefixes work for one or two (BUT+TON, PAR+ROT, RIB+BON), but only CAR fits all five."
     },
     "evening_unwind": {
-      "id": "eu-2026-12-04",
+      "id": "eu-2026-12-05",
       "evening_quote": {
-        "text": "Do you suppose that you alone have had this experience? Are you surprised, as if it were a novelty, that after such long travel and so many changes of scene you have not been able to shake off the gloom and heaviness of your mind? You need a change of soul rather than a change of climate.",
-        "attribution": "Seneca",
-        "source": "Letters to Lucilius, 28.1 (Richard Gummere translation)"
+        "text": "I have often wondered how it is that every man loves himself more than all the rest of men, but yet sets less value on his own opinion of himself than on the opinion of others.",
+        "attribution": "Marcus Aurelius",
+        "source": "Meditations, 12.4 (George Long translation)"
       },
-      "evening_prompt": "This week the world was told the oldest locks may not hold forever; what is one assumption you leaned on today without checking whether it still holds?"
+      "evening_prompt": "Whatever happened in Charlotte today, how much of what you feel about it is the score itself, and how much is what other people will say about it on Monday?"
     },
     "reading_queue": [
       {
         "title": "The Radical Reasons Why You Dream of Making Things by Hand",
         "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
         "verdict": "weekend",
-        "reason": "Still the only saved item, and the weekend is here. Pairs with the Venetian Pool: what hands made, and who got credit."
+        "reason": "Saved September 3 for a weekend; this is one. It is also tonight's evening theme."
       }
     ],
     "quote": {
-      "text": "Do not expect Plato's Republic; but be content if the smallest thing goes on well, and consider such an event to be no small matter.",
-      "attribution": "Marcus Aurelius, Meditations 9.29 (George Long translation)"
+      "text": "Look round at the courses of the stars, as if thou wert going along with them; and constantly consider the changes of the elements into one another; for such thoughts purge away the filth of the terrene life.",
+      "attribution": "Marcus Aurelius, Meditations 7.47 (George Long translation)"
     }
   },
   "threads": [
@@ -467,9 +402,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-04",
-      "updates": 130,
-      "current_state": "Brent settled at $92.94 and WTI at $84.36 on December 3, giving back part of the early-December spike on supply. IRGC claims three more tankers struck mines in Hormuz since the night of December 3, with two others turning back; unconfirmed. Kpler counted 19 tanker attacks in November; CENTCOM says 163 vessels turned back under the blockade. Iran has threatened regional oil terminals.",
+      "last_updated": "2026-12-05",
+      "updates": 131,
+      "current_state": "Brent slipped again on December 4 to roughly $91-$92 (sources differ on the settle), down from about $96 midweek, as unverified IRGC mine claims met recovered Hormuz flows and IEA/Goldman surplus forecasts. Kpler counted 19 tanker attacks in November; CENTCOM says 163 vessels turned back under the blockade. Iran has threatened regional oil terminals.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1120,6 +1055,11 @@
           "date": "2026-12-04",
           "summary": "Brent fell 2.5% to $92.94 and WTI 3% to $84.36 on December 3 on record US output and inventory builds; early December 4 the IRGC navy claimed three tankers hit mines in the strait since Thursday night (unconfirmed by AP).",
           "change_type": "reversed"
+        },
+        {
+          "date": "2026-12-05",
+          "summary": "Oil fell for a second day on December 4 (Brent reported between about $90.73 and just under $92, roughly -1.4% to -2.4% depending on source) as Reuters could not verify the IRGC's claim of three new mine strikes and analysts pointed to recovered flows and a forecast surplus.",
+          "change_type": "improved"
         }
       ]
     },
@@ -1128,9 +1068,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-04",
-      "updates": 125,
-      "current_state": "December 8-9 meeting: a quarter-point hike to 4.00%-4.25% is the base case (CME FedWatch about 91.5%, 8.5% for 50 bp, as reported December 3). Claims at 181,000, lowest since 1969; ADP 76,000. November payrolls December 4 at 8:30 a.m. (consensus about 90,000). 10-year near 5.08% per one report.",
+      "last_updated": "2026-12-05",
+      "updates": 126,
+      "current_state": "December 8-9 meeting: a quarter-point hike to 4.00%-4.25% remains the base case (CME FedWatch about 93%-94% after the jobs report, as reported December 4). November payrolls -6,000 with -78,000 in revisions; unemployment 4.0% on a shrinking labor force; average hourly earnings +0.2% m/m, +3.0% y/y. The open question has shifted from the size of this hike to whether it is the last.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -1751,6 +1691,11 @@
           "date": "2026-12-04",
           "summary": "Initial jobless claims fell to 181,000 (week ended November 28), lowest since May 1969 though Thanksgiving-distorted; FedWatch about 91.5% for 25 bp; payrolls due December 4 (consensus about 90,000, unemployment 4.1%).",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-05",
+          "summary": "November payrolls fell 6,000 against a consensus near 86,000-90,000; September and October revised down a combined 78,000; unemployment fell to 4.0% as the labor force shrank. The 10-year slipped a few basis points to about 5.02%-5.04%; FedWatch still about 93%-94% for +25 bp on December 9.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -2767,9 +2712,9 @@
       "title": "Miami Hurricanes fall camp and the Mensah era",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-05",
       "updates": 51,
-      "current_state": "11-1 (9-0 ACC), No. 6 in the CFP rankings. ACC Championship vs. Wake Forest (11-1, nine straight wins) Saturday, December 5, noon ET, ABC, Charlotte; Miami won the September meeting 33-20 and seeks its first ACC title. Malachi Toney expected to return. A win could mean a first-round bye.",
+      "current_state": "11-1 (9-0 ACC), No. 6 in the CFP rankings. ACC Championship vs. No. 7 Wake Forest (11-1) today, December 5, noon ET, ABC, Charlotte; Miami about a 3-point favorite. A win could lift Miami toward a top-four seed and a bye; a loss likely still leaves it in the playoff field. Miami won the September meeting 33-20.",
       "timeline": [
         {
           "date": "2026-08-14",
@@ -4485,9 +4430,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-04",
-      "updates": 24,
-      "current_state": "Mixed, rotational tape: on December 3 the S&P 500 rose 0.06% to 7,405.98 after an early 0.8% dip, the Nasdaq gained 0.34% on chips and cybersecurity, and the Dow's seven-session streak ended. Leadership is rotating rather than breaking.",
+      "last_updated": "2026-12-05",
+      "updates": 25,
+      "current_state": "Back to risk-off: on December 4 the S&P 500 fell 1.47% to 7,297.07, the Nasdaq 2.37% to 24,186.78 and the Dow 0.77% to 50,760.79, after the WSJ reported OpenAI revenue flat near a $50 billion run rate and November payrolls fell. Chipmakers and AI cloud providers led the decline (reported intraday drops of 6%-12% across Nvidia, AMD, Broadcom, CoreWeave, Nebius). The question is now demand at the top of the AI stack, not just regulation.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -4608,6 +4553,11 @@
           "date": "2026-12-04",
           "summary": "December 3: S&P 500 +0.06% to 7,405.98, Nasdaq +0.34% to 24,773.02, Dow -0.20% to 51,156.87 ending a seven-day streak; cybersecurity stocks surged on an encryption warning while Apple, Meta and Microsoft fell.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-05",
+          "summary": "A Wall Street Journal report that OpenAI ended November at about $50 billion in annualized revenue, flat for two months and roughly 20% under its internal target, hit AI hardware and cloud names; with the payrolls miss, the S&P 500 fell 1.47% to 7,297.07 and the Nasdaq 2.37% to 24,186.78 on December 4. VIX about 21.5.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -4616,9 +4566,9 @@
       "title": "Nvidia after Jensen Huang",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-04",
-      "updates": 19,
-      "current_state": "Huang testified publicly December 3: smuggling of Nvidia-equipped computers into China is happening, he said, but not via Megaspeed (Nvidia's internal review and site visits found no diversion). Bipartisan skepticism from Warren and Chairman Scott. Senate Banking authorized a subpoena of Commerce Secretary Lutnick if he skips a December 17 hearing. NVDA roughly flat on the day. House interview transcripts still not public.",
+      "last_updated": "2026-12-05",
+      "updates": 20,
+      "current_state": "Nvidia will file its 10-Q late, its first missed quarterly deadline since 2006, citing the board probe that began November 8 into Huang's relationship with a former Megaspeed executive and possible export-control violations; reports describe control weaknesses around conflict disclosure and tone at the top, and CNBC reports a separate review of a former sales chief's relationship with a customer. Commerce hearing December 17. Shares fell sharply on December 4 amid the wider AI selloff.",
       "timeline": [
         {
           "date": "2026-11-12",
@@ -4714,6 +4664,11 @@
           "date": "2026-12-04",
           "summary": "Huang's public Senate Banking testimony (December 3): conceded that computers containing Nvidia chips are being smuggled into China but denied Megaspeed's role, citing an internal review. Warren: 'You lied to the public'; Chairman Scott doubted he told the whole story. Committee voted by voice to subpoena Lutnick if he skips a December 17 hearing. Stock little changed.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-05",
+          "summary": "Nvidia filed a Form 12b-25 notice December 4 saying its quarterly 10-Q will be late because of the board investigation into Huang's relationship with a former Megaspeed executive, including whether export-control rules were violated; it is the first missed quarterly deadline since 2006, and reports cite weaknesses in controls on executive conflict disclosure and tone at the top.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -4722,9 +4677,9 @@
       "title": "Anthropic's IPO",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-02",
-      "updates": 14,
-      "current_state": "Closed December 1 at $110.76 (+4.05%), a second straight record close and about 33% above the $83 IPO price; the 52-week range is $73.85-$115.10 as listed. Reported December 15 lockup release and possible Nasdaq-100 inclusion remain unconfirmed from a primary source here.",
+      "last_updated": "2026-12-05",
+      "updates": 15,
+      "current_state": "Joins the Nasdaq-100 before the December 21 open (announced December 3), which brings index-fund buying. Closed December 1 at $110.76, about 33% above the $83 IPO price; traded lower premarket December 4 on the OpenAI report (close unverified). Reported December 15 lockup release still ahead.",
       "timeline": [
         {
           "date": "2026-11-14",
@@ -4794,6 +4749,11 @@
         {
           "date": "2026-12-02",
           "summary": "Up 4.05% to $110.76, a second straight close above $100.",
+          "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-05",
+          "summary": "Nasdaq announced December 3 that Anthropic will join the Nasdaq-100 before the December 21 open; the stock traded lower premarket December 4 (about -2.8% in one report) as the OpenAI revenue report hit AI names. Close not verified.",
           "change_type": "advanced"
         }
       ]
@@ -4881,7 +4841,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-12-04T09:30:00-05:00",
+    "content_freshness": "2026-12-05T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
