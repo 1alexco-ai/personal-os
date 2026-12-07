@@ -1,37 +1,37 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-12-06",
-    "date": "2026-12-06",
-    "type": "weekly",
-    "generated_at": "2026-12-06T09:30:00-05:00",
+    "id": "2026-12-07",
+    "date": "2026-12-07",
+    "type": "weekday",
+    "generated_at": "2026-12-07T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
       "greeting": "Good morning",
       "body_paragraphs": [
-        "Good morning. Sunday, December 6, and the weekly edition.",
-        "Start with the scoreboard, because it was close. The Canes lost the ACC Championship to Wake Forest 34-31 in Charlotte, undone in part by a fake field goal that went backwards and a fourth-down stop at the end. Miami is 11-2 and waits on the committee today. An at-large spot is possible, not promised.",
-        "The market's week was a round trip. The S&P 500 closed Friday at 7,297.07, within half a point of where it began. That flat number hides the turn. For two weeks the AI trade argued about rules; on Friday it got a question about demand, when the Journal reported OpenAI's revenue stuck near a $50 billion run rate, and Nvidia said its 10-Q will be late. The jobs report fell 6,000 and the Fed is still priced to hike on Wednesday.",
-        "Put those together and you have the week's real subject: the cost of money is rising into a softer economy, and the 2027 maturity wall does not care which. The evening theme on office refinancing is the slow version of that story.",
-        "At home, the Seaquarium vote is Tuesday, not Monday as yesterday's edition said. It needs two-thirds of the commission, and the December 30 closing date sits behind it.",
-        "For the slow hours, David Foster Wallace on Federer, which is about watching a body do something beautiful. After yesterday, that may be a mercy. Worth your attention this week: Wednesday at 2 p.m."
+        "Good morning. Monday, December 7.",
+        "Start with the good news, because it was not guaranteed. The committee did not hold Charlotte against Miami. The Canes are the No. 7 seed and host Texas Tech at Hard Rock on Saturday, December 19, with Utah waiting in the Fiesta Bowl. A bye is gone; the season is not.",
+        "Then the week's real subject. The Fed meets Tuesday and Wednesday with a hike priced at about 95%, and the weekend added a reason to worry it will not be the last: a US aircraft disabled a tanker running the Iran blockade, and Brent climbed back toward $93. Oil up, jobs down, the 10-year near 5%. That is an uncomfortable mix to be raising rates into.",
+        "Two quieter stories share a theme. Dario Amodei wrote that the world should pause AI development if China joins, and that it almost certainly will not. And last night, for the first time, five US exchanges kept trading through the night. One is about a pause no one can take alone; the other removed a pause everyone used to share. Both are evening reading.",
+        "At home: the Seaquarium vote is tomorrow at 9:30, and it needs two-thirds. The Dolphins lost 41-10; let that be the whole sentence.",
+        "Worth your attention: Wednesday's statement, for one word, \"further.\""
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-canes-acc-title-loss",
-          "label": "Three points short in Charlotte"
+          "target_id": "theme-fed-december-hike",
+          "label": "Fed week begins with a hike priced at 95%"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-fed-december-hike",
-          "label": "Wednesday's hike, and the one after it"
+          "target_id": "theme-canes-cfp-seed",
+          "label": "Canes are the No. 7 seed"
         },
         {
-          "target_type": "rabbit_hole",
-          "target_id": "rh-2026-12-06",
-          "label": "Federer, and the beauty of bodies"
+          "target_type": "theme",
+          "target_id": "theme-amodei-global-pause",
+          "label": "A pause nobody can take alone"
         }
       ]
     },
@@ -39,181 +39,204 @@
       {
         "label": "S&P 500",
         "value": "7,297.07",
-        "change": "-1.47% Friday; flat on the week (-0.42 points vs. 7,297.49 on November 27)",
-        "observed": "Close, Friday, December 4, 2026",
-        "note": "Friday's AI-led drop erased the week's gains. About +6.6% year to date, as reported."
+        "change": "-1.47% Friday; futures lower Monday (one early read -0.43% at 7,273.25)",
+        "observed": "Close, Friday, December 4, 2026; futures December 7, 2026 premarket",
+        "note": "Flat on last week. Futures readings move through the morning; treat as indicative."
       },
       {
         "label": "Nasdaq Composite",
         "value": "24,186.78",
-        "change": "-2.37% Friday",
+        "change": "-2.37% Friday; Nasdaq-100 futures about -0.2% to -0.85% Monday premarket",
         "observed": "Close, Friday, December 4, 2026",
-        "note": "Chipmakers and AI cloud names led; Yahoo Finance reported Nvidia down about 8% on the day."
+        "note": "Reports of Monday futures vary by time; AI names remain the swing factor."
       },
       {
         "label": "10-year Treasury",
-        "value": "about 5.02%-5.04%",
-        "change": "down about 3-6 bp Friday",
-        "observed": "December 4, 2026, as reported",
-        "note": "Reports differ by a few basis points on the close. No trading since."
+        "value": "about 5.03%",
+        "change": "up about 1 bp",
+        "observed": "December 7, 2026, early trading as reported by Trading Economics",
+        "note": "Not a close. Friday's close was reported at about 5.02%."
       },
       {
         "label": "FOMC",
-        "value": "3.75%-4.00%; decision Wednesday, December 9 (3 days)",
-        "change": "CME FedWatch about 93%-94% for +25 bp, small chance of +50 bp",
-        "observed": "Market pricing as reported December 4, 2026",
-        "note": "Meeting runs December 8-9. The question is the statement and the dots, not the hike."
+        "value": "3.75%-4.00%; decision Wednesday, December 9 (2 days)",
+        "change": "CME FedWatch about 94.6% for +25 bp, 5.4% for +50 bp",
+        "observed": "Market pricing as reported December 7, 2026",
+        "note": "Meeting runs December 8-9. Watch the statement and dots for a \"last hike\" signal."
+      },
+      {
+        "label": "Brent crude",
+        "value": "about $93",
+        "change": "up about 1.7% from about $91.6 Friday",
+        "observed": "December 7, 2026, early trading as reported by CNBC",
+        "note": "Rose after the US disabled a blockade-running tanker."
       }
     ],
     "public_day_context": {
-      "date_label": "Sunday, December 6, 2026",
-      "weather": "Warm and mostly sunny: National Weather Service forecasts earlier in the week pointed to highs in the low-to-mid 80s and lows near 75, against a typical December 6 high near 80. Today's exact forecast was not verified.",
-      "public_event": "College Football Playoff Selection Day: final rankings and the 12-team bracket are announced today. Dolphins at Broncos, 4:05 p.m. ET on FOX. Art Basel Miami Beach closes today at the Miami Beach Convention Center."
+      "date_label": "Monday, December 7, 2026",
+      "weather": "Warm and sunny: the National Weather Service forecast issued December 3 called for a high near 84 with a light southeast wind. Today's updated forecast was not verified.",
+      "public_event": "FOMC meets December 8-9. Miami-Dade County Commission special meeting on the Seaquarium, Tuesday 9:30 a.m. Heat scheduled at Indiana tonight."
     },
     "what_changed": [
       {
-        "id": "wc-canes-acc-loss",
+        "id": "wc-canes-no7-seed",
         "thread_id": "thread-hurricanes-fall-camp",
-        "change_type": "worsened",
-        "title": "Wake Forest beats Miami 34-31 for the ACC title",
-        "previous_state": "Miami was 11-1 and about a 3-point favorite, with a win likely worth an automatic bid and a shot at a bye.",
-        "current_state": "Miami lost 34-31 after a failed fake field goal and a fourth-down stop of Darian Mensah, and now needs an at-large bid on Selection Day.",
-        "why_it_matters": "The bye is gone; today's bracket decides whether the season continues at all.",
+        "change_type": "improved",
+        "title": "Miami in as the No. 7 seed, hosting Texas Tech",
+        "previous_state": "After the ACC title loss, Miami was waiting on an uncertain at-large bid.",
+        "current_state": "Miami is the No. 7 seed and hosts No. 10 Texas Tech at Hard Rock Stadium on December 19, 7:30 p.m. ET; the winner plays No. 2 Utah in the Fiesta Bowl.",
+        "why_it_matters": "The season continues, at home.",
         "confidence": "high",
         "source": {
-          "publisher": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/recap-miami-falls-wake-forest-204033356.html"
+          "publisher": "Miami Hurricanes",
+          "url": "https://miamihurricanes.com/news/2026/12/06/miami-to-host-texas-tech-in-cfp-first-round"
         }
       },
       {
-        "id": "wc-seaquarium-tuesday",
-        "thread_id": "thread-seaquarium-marina-redevelopment",
-        "change_type": "advanced",
-        "title": "Seaquarium vote is Tuesday at 9:30, with four items",
-        "previous_state": "Yesterday's edition put the commission vote on Monday.",
-        "current_state": "The special meeting is Tuesday, December 8, at 9:30 a.m., covering the lease, zoning, a land-use amendment and two acres of right-of-way; the lease needs a two-thirds vote.",
-        "why_it_matters": "A correction, and a reminder that the bar is a supermajority, not a simple majority.",
+        "id": "wc-dolphins-denver",
+        "thread_id": "thread-dolphins-hafley-rebuild",
+        "change_type": "worsened",
+        "title": "Broncos 41, Dolphins 10",
+        "previous_state": "Miami was 1-10 and a 9.5-point underdog at Denver.",
+        "current_state": "Miami lost by 31 and is 1-11 on six straight losses; McCord was sacked four times.",
+        "why_it_matters": "Draft position is now the honest scoreboard.",
         "confidence": "high",
         "source": {
           "publisher": "Local 10 News",
-          "url": "https://www.local10.com/news/local/2026/11/18/miami-seaquarium-redevelopment-vote-pushed-to-december-8-as-developer-warns-of-possible-collapse/"
+          "url": "https://www.local10.com/sports/local/2026/12/06/broncos-dismantle-dolphins-41-10-hand-miami-6th-straight-loss/"
         }
       },
       {
-        "id": "wc-panthers-montreal",
-        "thread_id": "thread-panthers-2026-27-season",
+        "id": "wc-tanker-fogas",
+        "thread_id": "thread-iran-hormuz-crisis",
         "change_type": "worsened",
-        "title": "Panthers lose 4-2 in Montreal",
-        "previous_state": "Florida was 17-9-3 after a 2-1 win at Toronto, five wins in six.",
-        "current_state": "Montreal won 4-2 on two goals by Oliver Kapanen, ending a six-game Canadiens skid; Florida is 17-10-3.",
-        "why_it_matters": "A small dent in a good run; the road trip still finished with more wins than losses.",
+        "title": "US disables a tanker; Brent back near $93",
+        "previous_state": "Oil had fallen two days running, with Brent around $91.6 Friday on recovered flows and unverified mine claims.",
+        "current_state": "A US aircraft disabled the tanker M/T Fogas in the Gulf of Oman on December 6 as talks stall, and Brent rose about 1.7% early Monday.",
+        "why_it_matters": "Higher oil strengthens the case for Wednesday's hike not being the last.",
+        "confidence": "medium",
+        "source": {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
+        }
+      },
+      {
+        "id": "wc-amodei-pause",
+        "thread_id": "thread-anthropic-ipo",
+        "change_type": "new",
+        "title": "Amodei backs a global AI pause, only with China",
+        "previous_state": "Anthropic's public line was safety research plus support for export controls, with no stated position on a pause.",
+        "current_state": "Amodei says the world should pause if a verifiable pause including China were possible, rules out a unilateral one, and calls the odds very low.",
+        "why_it_matters": "A frontier CEO putting a pause on the table, even conditionally, is a new kind of risk for the AI trade.",
         "confidence": "high",
         "source": {
-          "publisher": "NHL.com",
-          "url": "https://www.nhl.com/news/florida-panthers-montreal-canadiens-game-recap-december-5-2026"
+          "publisher": "TechXplore (AFP)",
+          "url": "https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html"
+        }
+      },
+      {
+        "id": "wc-23-hour-trading",
+        "thread_id": null,
+        "change_type": "new",
+        "title": "US stocks now trade 23 hours a weekday",
+        "previous_state": "Exchange trading ran from 4 a.m. pre-market to 8 p.m. after-hours.",
+        "current_state": "Five exchanges opened overnight sessions Sunday at 9 p.m.; volume is under 1% of the day so far.",
+        "why_it_matters": "News that breaks overnight, such as a tanker in the Gulf, can now hit stock prices before the morning.",
+        "confidence": "high",
+        "source": {
+          "publisher": "Morgan Lewis",
+          "url": "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions"
         }
       }
     ],
     "themes": [
       {
-        "id": "theme-canes-acc-title-loss",
-        "affinity": "morning",
-        "topic": "sports",
-        "topic_label": "Miami Sports",
-        "title": "Three points short in Charlotte, and a long Sunday wait",
-        "importance": 0.9,
-        "thesis": "Wake Forest beat Miami 34-31 for the ACC title, and the Canes' season now rests on an at-large bid announced today.",
-        "synthesis": "Miami came in 11-1, unbeaten in the ACC and a slight favorite, and left still without a first ACC championship. A fake field goal, an over-the-shoulder pitch from holder Dylan Joyce to the kicker, was sniffed out for a loss, and Wake sealed the game by stopping Darian Mensah short on fourth down. Wake takes the automatic bid. The committee releases its final rankings and the 12-team bracket today; first-round games are December 18-19.",
-        "new_today": "The result, and Selection Day itself. Coverage describes Miami's playoff hopes as hanging in the balance.",
-        "why_it_matters": "The difference between a December home playoff game in Miami and an early end to an 11-win season is a committee vote today.",
-        "thread_id": "thread-hurricanes-fall-camp",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "Yahoo Sports",
-            "headline": "Recap: Miami falls to Wake Forest 34-31 in ACC Championship Game",
-            "url": "https://sports.yahoo.com/college-football/articles/recap-miami-falls-wake-forest-204033356.html"
-          },
-          {
-            "role": "analysis",
-            "publisher": "OutKick (Fox News)",
-            "headline": "Wake Forest wins wacky ACC Championship Game as Miami's CFP aspirations hang in the balance",
-            "url": "https://www.foxnews.com/outkick-sports/wake-forest-wins-wacky-acc-championship-game-miami-cfp-aspirations-hang-balance"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "Local 10 News",
-            "headline": "Miami's fake field goal backfires in ACC title game loss to Wake Forest",
-            "url": "https://www.local10.com/sports/2026/12/05/miamis-fake-field-goal-backfires-in-acc-title-game-loss-to-wake-forest/"
-          },
-          {
-            "role": "background",
-            "publisher": "College Football Playoff",
-            "headline": "2026-27 CFP Bracket",
-            "url": "https://collegefootballplayoff.com/bracket"
-          }
-        ]
-      },
-      {
         "id": "theme-fed-december-hike",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Wednesday's hike, and the one after it",
-        "importance": 0.88,
-        "thesis": "A quarter-point hike on Wednesday is priced as near-certain; the week's real question is whether the Fed signals it is done.",
-        "synthesis": "The FOMC meets December 8-9 with the target at 3.75%-4.00%. Fed funds futures put a 25 bp hike at roughly 93%-94% after Friday's report showed payrolls down 6,000, prior months revised down 78,000, and unemployment at 4.0% only because people left the labor force. Reuters frames the meeting as one of the last big market events of the year, with the AI trade still setting the mood.",
-        "new_today": "Nothing new since Friday; a correction to yesterday's edition: the decision is Wednesday, December 9, not Tuesday.",
-        "why_it_matters": "With the 10-year near 5%, a hawkish statement keeps refinancing math tight into 2027; a 'last hike' signal would be the first relief in months.",
+        "title": "Fed week begins with a hike priced at 95%",
+        "importance": 0.9,
+        "thesis": "The hike is settled in the market's mind; Wednesday is about whether the Fed says it is the last one.",
+        "synthesis": "The FOMC meets December 8-9 with the target at 3.75%-4.00%. CME FedWatch puts a quarter-point hike at about 94.6% and a half-point move at 5.4%, as reported Monday. The backdrop is awkward: payrolls fell 6,000 in November, the 10-year sits near 5.03%, and oil is rising again on the Gulf of Oman.",
+        "new_today": "Hike odds edged up to about 94.6% from 93%-94% Friday; the 10-year opened the week near 5.03%.",
+        "why_it_matters": "A hawkish statement keeps 2027 refinancing math tight for every floating-rate and maturing CRE loan; a clear \"last hike\" signal would be the first relief for cap rates in months.",
         "thread_id": "thread-fed-rate-path",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Kitco (Reuters)",
-            "headline": "Wall St Week Ahead: Fed interest rate outlook set to test US stock market's rebound",
-            "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets"
+            "publisher": "FXStreet",
+            "headline": "The week ahead: All eyes on the Fed",
+            "url": "https://www.fxstreet.com/analysis/the-week-ahead-all-eyes-on-the-fed-202612070948"
           },
           {
             "role": "background",
-            "publisher": "Yahoo Finance",
-            "headline": "The US lost jobs last month; unemployment ticked down",
-            "url": "https://finance.yahoo.com/economy/article/the-us-lost-jobs-last-month-unemployment-ticked-down-133629425html-140949325.html"
+            "publisher": "Trading Economics",
+            "headline": "US 10 Year Treasury Note Yield",
+            "url": "https://tradingeconomics.com/united-states/government-bond-yield"
           }
         ]
       },
       {
-        "id": "theme-openai-revenue-ai-selloff",
+        "id": "theme-canes-cfp-seed",
         "affinity": "morning",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "A flat week that was not calm",
-        "importance": 0.86,
-        "thesis": "The S&P 500 ended the week within half a point of where it started, but the reason for Friday's drop, a question about AI demand, is new.",
-        "synthesis": "The index closed at 7,297.07 on December 4 against 7,297.49 a week earlier. Friday did the damage: the Journal reported OpenAI's revenue flat near a $50 billion annualized rate, nearly 20% below its internal target, and Nvidia filed notice that its 10-Q will be late, citing control weaknesses found by the board's probe of Jensen Huang. Yahoo Finance reported Nvidia down about 8%; Oracle, AMD and Broadcom fell with it.",
-        "new_today": "Weekly tally only; no new reporting over the weekend.",
-        "why_it_matters": "When AI capex is questioned on demand rather than regulation, the knock-on runs through data-center credit and the lenders behind it.",
-        "thread_id": "thread-ai-regulation-selloff",
+        "topic": "sports",
+        "topic_label": "Miami Sports",
+        "title": "The committee forgave Charlotte: Canes are the No. 7 seed",
+        "importance": 0.88,
+        "thesis": "Saturday cost Miami a bye, not a season.",
+        "synthesis": "A day after the 34-31 loss to Wake Forest, the committee put Miami (11-2) in the field as the No. 7 seed. The Canes host No. 10 Texas Tech (also 11-2) at Hard Rock Stadium on Saturday, December 19, at 7:30 p.m. on TNT, with the winner drawing No. 2 Utah (13-0) in the Fiesta Bowl. Cristobal says kicker Jake Weinberg will be available.",
+        "new_today": "Yesterday was a wait; today there is a seed, an opponent, a date and a home game.",
+        "why_it_matters": "A second straight playoff run, and a home playoff game in Miami Gardens twelve days from now, which is worth planning a Saturday night around.",
+        "thread_id": "thread-hurricanes-fall-camp",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Yahoo Finance",
-            "headline": "Nvidia sinks 8% on report OpenAI revenue stalled nearly 20% below target",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-sinks-8-report-openai-162438770.html"
+            "publisher": "Miami Hurricanes",
+            "headline": "Miami To Host Texas Tech in CFP First Round",
+            "url": "https://miamihurricanes.com/news/2026/12/06/miami-to-host-texas-tech-in-cfp-first-round"
           },
           {
-            "role": "background",
-            "publisher": "CNBC",
-            "headline": "Nvidia says quarterly earnings filing will be delayed",
-            "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
+            "role": "local_perspective",
+            "publisher": "Local 10 News",
+            "headline": "Miami earns second straight College Football Playoff berth",
+            "url": "https://www.local10.com/sports/local/2026/12/06/miami-earns-second-straight-college-football-playoff-berth/"
           },
           {
             "role": "analysis",
-            "publisher": "SiliconANGLE",
-            "headline": "Nvidia, OpenAI revelations send tech stocks lower",
-            "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/"
+            "publisher": "ESPN",
+            "headline": "College Football Playoff 2026: byes, bracket, final ranking",
+            "url": "https://www.espn.com/college-football/story/_/id/50702058/cfp-2026-final-committee-ranking-bracket"
+          }
+        ]
+      },
+      {
+        "id": "theme-iran-blockade-tanker",
+        "affinity": "morning",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "A disabled tanker, and oil turns back up",
+        "importance": 0.78,
+        "thesis": "Two days of falling oil ended with the blockade doing what blockades do.",
+        "synthesis": "On Sunday a US aircraft disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman after, according to CENTCOM, it repeatedly tried to evade US forces on leaving an Iranian port; no injuries were reported. It is the seventh ship disabled since July, with 166 redirected. Brent rose about 1.7% to roughly $93 early Monday, while record US output and an inventory build keep a lid on it.",
+        "new_today": "The enforcement escalation and the first oil rise after two days of declines.",
+        "why_it_matters": "Oil is the wildcard in Wednesday's Fed math: higher energy prices argue for one more hike, a softer labor market argues for stopping.",
+        "thread_id": "thread-iran-hormuz-crisis",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Stars and Stripes",
+            "headline": "US military aircraft disables tanker in Gulf of Oman, CENTCOM says",
+            "url": "https://stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html"
+          },
+          {
+            "role": "analysis",
+            "publisher": "CNBC",
+            "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+            "url": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html"
           }
         ]
       },
@@ -222,32 +245,26 @@
         "affinity": "morning",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "Tuesday's Seaquarium vote needs two-thirds",
-        "importance": 0.72,
-        "thesis": "The County Commission meets Tuesday at 9:30 a.m. on Terra's 99-year lease for the former Seaquarium, and the lease needs a supermajority.",
-        "synthesis": "Four special items are on the agenda: the Resilient Aquarium lease, a zoning application, a comprehensive-plan amendment and two acres of county right-of-way, for a new aquarium and a marina of up to 295 wet slips. Terra's outside closing date is December 30. Residents suing over a referendum want closing blocked, not the vote, and a Florida Bulldog report, as summarized by The American Developer, says Terra affiliates gave $321,750 to political committees tied to 10 county officials.",
-        "new_today": "Correction: yesterday's edition said Monday. The meeting is Tuesday, December 8.",
-        "why_it_matters": "It is the biggest public-land deal on the Rickenbacker corridor in years, and the outcome shapes Virginia Key's waterfront after the marina referendum failed.",
+        "title": "Seaquarium: tomorrow at 9:30, two-thirds or bust",
+        "importance": 0.74,
+        "thesis": "Terra's Virginia Key plan reaches the vote it has been racing toward, with a court date and a closing deadline stacked behind it.",
+        "synthesis": "The County Commission takes up four Seaquarium items Tuesday at 9:30 a.m.: the 99-year lease, zoning, a land-use amendment and county right-of-way. The lease needs two-thirds of the full board. Opponents demonstrated at the site, state wildlife regulators have recommended capping the marina at 250 boats to protect manatees, and the referendum lawsuit returns to court December 11. Terra must close by December 30.",
+        "new_today": "Protest at the site and the FWC 250-boat recommendation are now part of the record going into the vote.",
+        "why_it_matters": "It decides what replaces a landmark on the Rickenbacker, and it tests whether a long-dated public-land lease can clear a supermajority in an election-minded county.",
         "thread_id": "thread-seaquarium-marina-redevelopment",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
+            "publisher": "NBC 6 South Florida",
+            "headline": "Demonstrators gather outside former Miami Seaquarium to protest proposed marina development",
+            "url": "https://www.nbcmiami.com/news/local/demonstrators-gather-outside-former-miami-seaquarium-to-protest-proposed-marina-development/3896584/"
+          },
+          {
+            "role": "background",
             "publisher": "Local 10 News",
-            "headline": "Miami Seaquarium redevelopment vote pushed to December 8 as developer warns of possible collapse",
+            "headline": "Miami Seaquarium redevelopment vote pushed to December 8",
             "url": "https://www.local10.com/news/local/2026/11/18/miami-seaquarium-redevelopment-vote-pushed-to-december-8-as-developer-warns-of-possible-collapse/"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "WLRN",
-            "headline": "Residents ask judge to block Seaquarium lease until court decides voter referendum",
-            "url": "https://www.wlrn.org/environment/2026-11-30/residents-ask-judge-to-block-seaquarium-lease-the-until-court-decides-voter-referendum"
-          },
-          {
-            "role": "counterpoint",
-            "publisher": "The American Developer",
-            "headline": "Terra affiliates gave $321,750 to commissioner PACs in Seaquarium bid",
-            "url": "https://theamericandeveloper.com/news/terra-seaquarium-political-committee-contributions-321k/"
           }
         ]
       },
@@ -256,167 +273,135 @@
         "affinity": "morning",
         "topic": "sports",
         "topic_label": "Miami Sports",
-        "title": "A loss in Montreal, a long afternoon in Denver",
-        "importance": 0.66,
-        "thesis": "The Panthers' road trip ended with a 4-2 loss, and the 1-10 Dolphins are heavy underdogs at Denver today.",
-        "synthesis": "Oliver Kapanen scored twice, the second into an empty net, as Montreal beat Florida 4-2 and ended a six-game slide; Sam Reinhart and Anton Lundell scored, and the Panthers are 17-10-3. The Dolphins play at 8-3 Denver at 4:05 p.m. ET on FOX, without receiver Malik Washington, as roughly 9.5-point underdogs. The Heat, 14-7, last won December 3 against Washington behind Giannis Antetokounmpo's 29 and 13.",
-        "new_today": "Panthers result; Dolphins game day.",
-        "why_it_matters": "Of the four teams, the Heat and Panthers are the ones playing meaningful winter games; the Dolphins' season is now about the draft and the quarterback question.",
-        "thread_id": "thread-panthers-2026-27-season",
+        "title": "Denver 41, Miami 10, and a week with better options",
+        "importance": 0.62,
+        "thesis": "The Dolphins' season is now an evaluation exercise; the Heat and Panthers carry the week.",
+        "synthesis": "Denver beat the Dolphins 41-10 on Sunday, Miami's sixth straight loss, to 1-11. Bo Nix completed 23 of 27 for three touchdowns; Kyle McCord was 15 of 25 for 162 yards, sacked four times, his one touchdown a 33-yarder to rookie Chris Bell. The Heat (14-7 after Thursday's comeback over Washington) are scheduled at Indiana tonight.",
+        "new_today": "The Denver result; the Heat's next game.",
+        "why_it_matters": "Bell's touchdown is the kind of small thing a 1-11 season is now for. The draft order matters more than the scoreboard.",
+        "thread_id": "thread-dolphins-hafley-rebuild",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "NHL.com",
-            "headline": "Kapanen scores twice, Canadiens edge Panthers to end six-game slide",
-            "url": "https://www.nhl.com/news/florida-panthers-montreal-canadiens-game-recap-december-5-2026"
+            "publisher": "Local 10 News",
+            "headline": "Broncos dismantle Dolphins 41-10, hand Miami 6th straight loss",
+            "url": "https://www.local10.com/sports/local/2026/12/06/broncos-dismantle-dolphins-41-10-hand-miami-6th-straight-loss/"
           },
           {
             "role": "background",
-            "publisher": "Denver Broncos",
-            "headline": "Denver Broncos vs. Miami Dolphins: How to watch, listen and live stream",
-            "url": "https://denverbroncos.com/news/denver-broncos-vs-miami-dolphins-how-to-watch-listen-and-live-stream-the-broncos-week-13-game"
-          },
-          {
-            "role": "background",
-            "publisher": "ESPN",
-            "headline": "Heat 125-121 Wizards (Dec 3, 2026) Game Recap",
-            "url": "https://www.espn.com/nba/recap?gameId=401910086"
+            "publisher": "Miami Dolphins",
+            "headline": "Game Recap: Dolphins Drop Mile High Matchup to Broncos, 41-10",
+            "url": "https://www.miamidolphins.com/news/game-recap-dolphins-drop-mile-high-matchup-to-broncos"
           }
         ]
       },
       {
-        "id": "theme-cre-maturity-wall",
+        "id": "theme-amodei-global-pause",
         "affinity": "evening",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "The refinancing gap, read slowly",
-        "importance": 0.74,
-        "thesis": "Trepp's count that about three in four maturing Class A office loans need fresh equity is the quiet number behind Wednesday's hike.",
-        "synthesis": "In Trepp's review of 309 office loans maturing by September 2027, about 75% of Class A loans would need new equity to refinance, against 61% of Class B and C. The counterintuitive part is that the better buildings carry the bigger gaps, because they were financed at peak values and low rates. Trepp's November data showed office CMBS delinquency easing to 11.87% on resolutions, but a 10-year near 5% and a Fed still hiking leave little room for those resolutions to come cheaply.",
-        "new_today": "No new data; an analytical read for a Sunday evening, set against the week's rate news.",
-        "why_it_matters": "This is the arithmetic of your working year: equity checks, extensions and recapitalizations, priced off a curve that moved against borrowers again this week.",
-        "thread_id": "thread-cre-capital-markets-2026",
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "analysis",
-            "publisher": "CRE Daily",
-            "headline": "Office refinancing gap: 75% of Class A loans need equity",
-            "url": "https://www.credaily.com/?p=224596"
-          },
-          {
-            "role": "background",
-            "publisher": "Propmodo",
-            "headline": "The CRE doom headlines are back but the data is less scary than it sounds",
-            "url": "https://propmodo.com/the-cre-doom-headlines-are-back-but-the-data-is-less-scary-than-it-sounds/"
-          }
-        ]
-      },
-      {
-        "id": "theme-miami-art-week",
-        "affinity": "evening",
-        "topic": "miami",
-        "topic_label": "Miami Life & Culture",
-        "title": "Basel's last day, and what stays behind",
-        "importance": 0.58,
-        "thesis": "Art Basel Miami Beach closes today; the most durable story of the week may be the record showing by local galleries.",
-        "synthesis": "The Art Newspaper reported seven-figure sales from blue-chip galleries at Thursday's preview, and a record 12 galleries from Miami and Palm Beach in the fair, some reporting meaningful sales in VIP hours, including a $25,000 terrazzo work at Nina Johnson. Closing-weekend totals have not been published. When the tents come down, the galleries that showed are the part of Art Week that stays in the city.",
-        "new_today": "Final public day.",
-        "why_it_matters": "A deeper local gallery scene is the slow, unglamorous way Miami stops being a city that hosts art and becomes one that makes it.",
-        "thread_id": null,
-        "confidence": "medium",
+        "topic": "living",
+        "topic_label": "Art of Living",
+        "title": "A pause nobody can take alone",
+        "importance": 0.8,
+        "thesis": "The head of a frontier lab says the world should stop together if it can, and that it probably cannot.",
+        "synthesis": "In a post on Monday, Dario Amodei wrote that if there were \"a truly global, verifiable pause that included China, then yes, we should do it,\" while arguing that Anthropic and the US industry should not pause unilaterally and that the chances are very low. His practical alternative is a slowdown by other means: regulation in democracies, chip export controls, action against distillation, better lab security. Investing.com reported Anthropic shares about 2.5% lower premarket.",
+        "new_today": "The statement itself, a week after Anthropic disclosed its model found a new attack direction on post-quantum cryptography.",
+        "why_it_matters": "It is a coordination problem in its purest form, the same one behind every arms race and bank run, and it now sits inside a stock that Nasdaq-100 index funds must buy before December 21.",
+        "thread_id": "thread-anthropic-ipo",
+        "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "The Art Newspaper",
-            "headline": "South Florida galleries make sales and a big splash at Art Basel Miami Beach",
-            "url": "https://www.theartnewspaper.com/2026/12/03/south-florida-galleries-make-sales-and-a-big-splash-at-art-basel-miami-beach"
+            "publisher": "TechXplore (AFP)",
+            "headline": "Anthropic boss backs global AI pause if China included",
+            "url": "https://techxplore.com/news/2026-12-anthropic-boss-global-ai-china.html"
+          },
+          {
+            "role": "counterpoint",
+            "publisher": "Euronews",
+            "headline": "Should governments, not AI companies, decide how to deal with AI's threat to online security?",
+            "url": "https://euronews.com/2026/12/07/should-governments-not-ai-companies-decide-how-to-deal-with-ais-threat-to-online-security"
+          }
+        ]
+      },
+      {
+        "id": "theme-23-hour-trading",
+        "affinity": "evening",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "The market stopped closing last night",
+        "importance": 0.66,
+        "thesis": "Five US exchanges now trade stocks 23 hours a weekday; almost no one is using the new hours yet.",
+        "synthesis": "Starting Sunday at 9 p.m. ET, Nasdaq, NYSE Arca, Cboe EDGX, MEMX and 24X opened overnight sessions running to 4 a.m., with only a one-hour maintenance pause at 8 p.m. The NYSE's own hours are unchanged. Overnight trading is limit-order only, with a 20% price band, and currently accounts for under 1% of volume, about 37% of it from foreign accounts.",
+        "new_today": "The first overnight session ran last night.",
+        "why_it_matters": "The closing bell was a pause built into the system, a moment when prices stopped and people went home. A market that never rests changes when news is priced, and quietly, when the people watching it are allowed to stop.",
+        "thread_id": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Morgan Lewis",
+            "headline": "NYSE Arca and Nasdaq to Launch 23-Hour Trading Sessions",
+            "url": "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions"
+          },
+          {
+            "role": "analysis",
+            "publisher": "Jones Day",
+            "headline": "NYSE and Nasdaq Move to 23-Hour Trading Day: An Evolution, Not Yet a Revolution",
+            "url": "https://www.jonesday.com/en/insights/2026/09/nyse-and-nasdaq-move-to-23hour-trading-day-overnight-session-is-an-evolution-but-not-yet-a-revolution"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-12-06",
-      "title": "Roger Federer as Religious Experience",
-      "creator": "David Foster Wallace, The New York Times Play magazine, August 20, 2006",
-      "format": "article",
-      "minutes": 40,
-      "why": "Wallace spends a long essay, footnotes and all, trying to say what it is like to watch a human body do something nearly impossible, and why television cannot show it. Read it the day after a three-point loss, when sport is mostly felt as a result, as a reminder of what it looks like when it is felt as beauty.",
-      "url": "https://www.nytimes.com/2006/08/20/sports/playmagazine/20federer.html",
+      "id": "rh-2026-12-07",
+      "title": "Machines of Loving Grace: How AI Could Transform the World for the Better",
+      "creator": "Dario Amodei, October 2024",
+      "format": "essay",
+      "minutes": 55,
+      "why": "Two years before today's call for a global pause, Amodei wrote the long, specific, optimistic case for what powerful AI could do for biology, poverty and governance if it goes well. Read it tonight next to this morning's post to see what someone thinks is worth slowing down to protect.",
+      "url": "https://www.darioamodei.com/essay/machines-of-loving-grace",
       "related_interest": "living"
     },
     "beautiful_thing": {
-      "id": "bt-2026-12-06",
-      "title": "One Art",
-      "creator": "Elizabeth Bishop",
-      "era": "1976",
-      "body": "A villanelle, the strict French-derived form that repeats two refrains: here, 'The art of losing isn't hard to master' and a line ending in 'disaster.' First published in The New Yorker in 1976 and collected in Geography III, it moves from lost keys and a wasted hour to houses, cities, a continent and finally a person. Notice how the form itself does the work: each time the refrain returns, it sounds less like advice and more like a person talking herself through something, until the last stanza breaks its own composure with a parenthesis, '(Write it!)'. Bishop, who kept a house in Key West from the late 1930s, knew this coast; the poem knows something about losing that a scoreboard does not.",
-      "url": "https://www.poetryfoundation.org/poems/47536/one-art",
+      "id": "bt-2026-12-07",
+      "title": "The Gulf Stream",
+      "creator": "Winslow Homer",
+      "era": "1899, reworked by 1906",
+      "body": "Oil on canvas, about 28 by 49 inches, at The Metropolitan Museum of Art, which bought it in 1906. Homer built it from studies made on two winter trips to the Bahamas, in 1884-85 and 1898-99. A Black man lies on the deck of a small, dismasted boat; sharks circle, a waterspout rises behind him, and far off on the horizon is a ship that may or may not see him. Notice how calm his posture is against all that motion, and how the painting refuses to tell you how it ends. The Met reads it partly through the legacy of slavery and American imperialism; it is also simply the sea just south of us, painted by someone who knew it.",
+      "url": "https://www.metmuseum.org/art/collection/search/11122",
       "image": null,
-      "alt": "Text of Elizabeth Bishop's villanelle 'One Art'"
+      "alt": "Winslow Homer's painting of a man on a dismasted boat surrounded by sharks, with a waterspout behind him"
     },
-    "noticing_prompt": "Bishop's poem works by practicing small losses before large ones. Notice today which small thing you have already let go of without fuss, and how little you missed it.",
+    "noticing_prompt": "Notice where today has a built-in stopping point, a closing time, a last train, a door that locks, and what you do in the minute after it.",
     "daily_puzzle": {
-      "id": "dp-2026-12-06",
-      "type": "logic",
-      "prompt": "Ana, Ben and Cruz each own exactly one of a boat, a bike and a car, and no two own the same thing. Of these three statements, exactly one is true: (1) Ana owns the boat. (2) Ben does not own the boat. (3) Cruz does not own the bike. Who owns what?",
-      "hint": "If statement (1) were true, what would that force about statement (2)?",
-      "solution": "Ana owns the bike, Ben owns the boat, and Cruz owns the car.",
-      "explanation": "If Ana owns the boat, Ben does not, so (1) and (2) are both true; so Ana does not own the boat. If (2) were the only true one, Cruz would have to own the bike and the boat would be left for Ana, which is ruled out. So (3) is the true one: Ben owns the boat, Cruz is not on the bike, and Ana gets the bike."
+      "id": "dp-2026-12-07",
+      "type": "math",
+      "prompt": "Volumes 1 and 2 of an encyclopedia stand side by side on a shelf in the usual way, spines facing you, Volume 1 on the left. In each volume the pages together are 2 inches thick, and each cover is 1/8 inch thick. A bookworm starts at page 1 of Volume 1 and eats in a straight line to the last page of Volume 2. How far does it travel?",
+      "hint": "Pick up a book, hold it spine-out on a shelf, and look at which side its first page is on.",
+      "solution": "1/4 inch.",
+      "explanation": "With spines facing out, page 1 of Volume 1 sits against its right-hand cover, right next to Volume 2, and the last page of Volume 2 sits against its left-hand cover. The worm only crosses two covers."
     },
     "evening_unwind": {
-      "id": "eu-2026-12-06",
+      "id": "eu-2026-12-07",
       "evening_quote": {
-        "text": "Such as are thy habitual thoughts, such also will be the character of thy mind; for the soul is dyed by the thoughts.",
+        "text": "Some things are hurrying into existence, and others are hurrying out of it; and of that which is coming into existence part is already extinguished. Motions and changes are continually renewing the world, just as the uninterrupted course of time is always renewing the infinite duration of ages.",
         "attribution": "Marcus Aurelius",
-        "source": "Meditations, 5.16 (George Long translation)"
+        "source": "Meditations, 6.15 (George Long translation)"
       },
-      "evening_prompt": "Of everything you thought about today, the bracket, the Fed, the week ahead, which thought did you return to most, and is it one you would choose to be dyed by?"
+      "evening_prompt": "The market now runs through the night; what did you let keep running in your head after your own workday should have closed?"
     },
     "reading_queue": [
       {
         "title": "The Radical Reasons Why You Dream of Making Things by Hand",
         "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
         "verdict": "weekend",
-        "reason": "Saved September 3 for a weekend. Today is the last weekend day before a heavy week; it is still the right read for a quiet hour."
+        "reason": "Saved September 3 for a weekend and still unread; a Fed week is not the moment, Saturday is."
       }
     ],
     "quote": {
-      "text": "We are great fools. 'He has passed over his life in idleness,' say we: 'I have done nothing to-day.' What? have you not lived? that is not only the fundamental, but the most illustrious of all your occupations.",
-      "attribution": "Michel de Montaigne, Essays III.13, 'Of Experience' (Charles Cotton translation)"
-    },
-    "weekly_review": {
-      "what_mattered": "The market ended the week where it started, but on a new worry: AI demand rather than AI rules. The Fed's Wednesday hike survived a negative jobs print. At home, the Canes came three points short of an ACC title, and the Seaquarium's fate moved to a Tuesday supermajority vote.",
-      "three_developments": [
-        {
-          "title": "The AI trade got a demand question",
-          "detail": "A WSJ report put OpenAI's revenue flat near a $50 billion run rate, about 20% below target; the Nasdaq fell 2.37% Friday and the S&P 500 finished the week flat at 7,297.07."
-        },
-        {
-          "title": "Nvidia's governance problem reached the books",
-          "detail": "Huang testified before Congress early in the week; by Friday Nvidia said its 10-Q will be late, its first missed quarterly deadline since 2006, citing control weaknesses."
-        },
-        {
-          "title": "Jobs fell, the Fed did not blink",
-          "detail": "Payrolls -6,000 with -78,000 in revisions; a December 9 hike still priced near 93%-94%, the 10-year near 5%."
-        }
-      ],
-      "starred": "No stars, saves or dismisses came through the app this week.",
-      "momentum": "Your interests sit exactly level, all four at baseline, because no feedback arrived to move them. Markets filled the front page because the news did; Miami Sports had its biggest week of the fall and its hardest Saturday; Art of Living kept its evening slot every day, mostly through the rabbit holes.",
-      "threads_to_carry_forward": [
-        "thread-fed-rate-path",
-        "thread-ai-regulation-selloff",
-        "thread-nvidia-huang-board",
-        "thread-anthropic-ipo",
-        "thread-cre-capital-markets-2026",
-        "thread-seaquarium-marina-redevelopment",
-        "thread-hurricanes-fall-camp"
-      ],
-      "reading_list_triage": "Still one item, the Aeon essay on making things by hand, saved September 3. It has been offered on several weekends now. It is not stale, but if it keeps sliding, it may be telling you something; consider reading it today or letting it go.",
-      "weekend_rabbit_hole_id": "rh-2026-12-06",
-      "reflection_question": "On Friday one revenue number changed how the market saw a whole industry, and on Saturday one fake field goal changed how you will remember a season. Which of your own judgments this week rested on a single number, and would you defend it on a slower day?",
-      "learning_summary": "Another quiet week for learning: nothing came in from the app, so weights stayed level. No stories were opened or closed; five were updated today. Two errors from yesterday's edition are corrected here: the Fed decides on Wednesday, not Tuesday, and the Seaquarium vote is Tuesday, not Monday. Several sites could not be opened directly, so some figures rest on search summaries and are marked as reported."
+      "text": "Time is but the stream I go a-fishing in.",
+      "attribution": "Henry David Thoreau, Walden, ch. 2, 'Where I Lived, and What I Lived For'"
     }
   },
   "threads": [
@@ -425,9 +410,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-05",
-      "updates": 131,
-      "current_state": "Brent slipped again on December 4 to roughly $91-$92 (sources differ on the settle), down from about $96 midweek, as unverified IRGC mine claims met recovered Hormuz flows and IEA/Goldman surplus forecasts. Kpler counted 19 tanker attacks in November; CENTCOM says 163 vessels turned back under the blockade. Iran has threatened regional oil terminals.",
+      "last_updated": "2026-12-07",
+      "updates": 132,
+      "current_state": "Blockade enforcement escalated again: a US aircraft disabled the tanker M/T Fogas in the Gulf of Oman on December 6 (seventh ship disabled since July). Talks stalled. Brent back near $93 early December 7, up about 1.7%, with record US output and inventory builds capping gains.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1083,6 +1068,11 @@
           "date": "2026-12-05",
           "summary": "Oil fell for a second day on December 4 (Brent reported between about $90.73 and just under $92, roughly -1.4% to -2.4% depending on source) as Reuters could not verify the IRGC's claim of three new mine strikes and analysts pointed to recovered flows and a forecast surplus.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "On December 6 a US aircraft disabled the Angola-flagged tanker M/T Fogas in the Gulf of Oman after it repeatedly tried to evade the blockade on leaving an Iranian port (CENTCOM; no injuries reported). US forces have redirected 166 vessels and disabled seven since July. CNBC reports Gulf mediators struggling to revive stalled talks. Brent rose about 1.7% to roughly $93 early December 7, from about $91.6 Friday.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -1091,9 +1081,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-05",
-      "updates": 126,
-      "current_state": "December 8-9 meeting (decision Wednesday, December 9): a quarter-point hike to 4.00%-4.25% remains the base case (CME FedWatch about 93%-94% after the jobs report, as reported December 4). November payrolls -6,000 with -78,000 in revisions; unemployment 4.0% on a shrinking labor force; average hourly earnings +0.2% m/m, +3.0% y/y. The open question has shifted from the size of this hike to whether it is the last.",
+      "last_updated": "2026-12-07",
+      "updates": 127,
+      "current_state": "December 8-9 meeting, decision Wednesday, December 9: a quarter-point hike to 4.00%-4.25% priced at about 94.6% (5.4% for 50 bp) as of December 7. The 10-year is near 5.03%. The open question is whether the statement and dots signal this is the last hike.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -1719,6 +1709,11 @@
           "date": "2026-12-05",
           "summary": "November payrolls fell 6,000 against a consensus near 86,000-90,000; September and October revised down a combined 78,000; unemployment fell to 4.0% as the labor force shrank. The 10-year slipped a few basis points to about 5.02%-5.04%; FedWatch still about 93%-94% for +25 bp on December 9.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "Fed week opens: CME FedWatch shows about 94.6% odds of a 25 bp hike and 5.4% of 50 bp on Wednesday, December 9, as reported December 7. The 10-year sits near 5.03%.",
+          "change_type": "watch"
         }
       ]
     },
@@ -2274,9 +2269,9 @@
       "title": "Dolphins rebuild under Hafley",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-06",
-      "updates": 91,
-      "current_state": "1-10 on five straight losses; at Denver (8-3) December 6, 4:05 p.m. ET, FOX, as roughly 9.5-point underdogs. Kyle McCord starts; Malik Washington on IR.",
+      "last_updated": "2026-12-07",
+      "updates": 92,
+      "current_state": "1-11 on six straight losses after a 41-10 defeat at Denver on December 6. McCord 15 of 25 for 162 yards, sacked four times. The season is now about evaluation and draft position.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2732,17 +2727,22 @@
           "date": "2026-12-06",
           "summary": "Game day at Denver: 4:05 p.m. ET on FOX against an 8-3 Broncos team seeking a sixth straight home win; Miami is 1-10 and without receiver Malik Washington (IR, December 1). Lines cluster around Denver -9.5.",
           "change_type": "watch"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "Lost 41-10 at Denver on December 6, a sixth straight loss. Bo Nix went 23 of 27 for 258 yards and three touchdowns; Kyle McCord was 15 of 25 for 162 yards and was sacked four times, with the only Miami touchdown a 33-yard fourth-quarter throw to rookie Chris Bell.",
+          "change_type": "worsened"
         }
       ]
     },
     {
       "id": "thread-hurricanes-fall-camp",
-      "title": "Miami Hurricanes fall camp and the Mensah era",
+      "title": "Miami Hurricanes: the Mensah era and a second playoff run",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-06",
-      "updates": 52,
-      "current_state": "11-2 after a 34-31 loss to Wake Forest in the ACC Championship on December 5; no automatic bid. Awaiting the committee's final rankings and bracket on Selection Day, December 6; an at-large spot is possible but not assured. First-round games are December 18-19.",
+      "last_updated": "2026-12-07",
+      "updates": 53,
+      "current_state": "11-2 and in the playoff as the No. 7 seed despite the 34-31 ACC title loss. Hosts No. 10 Texas Tech at Hard Rock Stadium, Saturday, December 19, 7:30 p.m. ET (TNT); winner plays No. 2 Utah in the Fiesta Bowl. Second straight CFP appearance.",
       "timeline": [
         {
           "date": "2026-08-14",
@@ -3003,6 +3003,11 @@
           "date": "2026-12-06",
           "summary": "Lost the ACC Championship to Wake Forest 34-31 in Charlotte on December 5, still without a first ACC title. A fake field goal (a pitch from holder Dylan Joyce to the kicker) lost yardage, and Wake sealed it by stopping Darian Mensah short on fourth down. Miami (11-2) loses the automatic bid and waits on an at-large decision on Selection Day, December 6.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "Selected for the playoff anyway: the committee made Miami (11-2) the No. 7 seed on December 6. The Canes host No. 10 Texas Tech (11-2) at Hard Rock Stadium on Saturday, December 19, 7:30 p.m. ET on TNT/truTV/HBO Max; the winner meets No. 2 Utah (13-0) in the Fiesta Bowl. Cristobal says kicker Jake Weinberg will be available.",
+          "change_type": "improved"
         }
       ]
     },
@@ -3616,9 +3621,9 @@
       "title": "Miami Seaquarium's marina redevelopment",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-06",
-      "updates": 13,
-      "current_state": "Special commission vote Tuesday, December 8, 9:30 a.m., on Terra's 99-year Resilient Aquarium lease plus zoning and land-use items; lease approval needs two-thirds of the full board. Terra's outside closing date is December 30. Residents' referendum suit seeks to block closing, not the vote. Scrutiny of $321,750 in Terra-affiliate PAC contributions (reported).",
+      "last_updated": "2026-12-07",
+      "updates": 14,
+      "current_state": "County Commission votes Tuesday, December 8, 9:30 a.m., on Terra's 99-year lease plus zoning and land-use items; the lease needs two-thirds of the full board. Referendum suit hearing reset to December 11; Terra's bankruptcy-court closing deadline is December 30. FWC recommends a 250-boat marina cap.",
       "timeline": [
         {
           "date": "2026-08-02",
@@ -3684,6 +3689,11 @@
           "date": "2026-12-06",
           "summary": "Correction and confirmation: the special County Commission meeting is Tuesday, December 8, at 9:30 a.m. (not Monday), with four Seaquarium special items: the 99-year Resilient Aquarium lease, zoning, a comprehensive-plan amendment and two acres of county right-of-way. The lease needs a two-thirds vote. A Florida Bulldog report, as summarized by The American Developer, says Terra affiliates gave $321,750 to political committees tied to 10 county officials.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "Eve of the vote: the special meeting is Tuesday, December 8, 9:30 a.m., Stephen P. Clark Government Center (Seaquarium special items 1-4). Opponents demonstrated outside the site; state wildlife regulators (FWC) have recommended capping the marina at 250 boats. A judge declined to intervene before the vote and reset the referendum-suit hearing to December 11.",
+          "change_type": "watch"
         }
       ]
     },
@@ -4473,9 +4483,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-06",
-      "updates": 26,
-      "current_state": "Flat week, ugly finish: the S&P 500 ended December 4 at 7,297.07, unchanged on the week, after the OpenAI revenue report and Nvidia's late-filing notice drove a 1.47% Friday drop (Nasdaq -2.37%). Fed decision December 9 and the Anthropic lockup release December 15 are the next tests.",
+      "last_updated": "2026-12-07",
+      "updates": 27,
+      "current_state": "Friday's AI-led drop (S&P 500 7,297.07, -1.47%; Nasdaq -2.37%) carried into softer futures Monday, December 7, ahead of the Fed. New in the mix: Amodei's conditional call for a global pause, and the first overnight session on five US exchanges.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -4606,6 +4616,11 @@
           "date": "2026-12-06",
           "summary": "Weekly tally: the S&P 500 closed the week of November 30-December 4 at 7,297.07, essentially unchanged from 7,297.49 the Friday before (-0.42 points), as Friday's AI-led drop erased the week's gains. Year to date it is up about 6.6%. Yahoo Finance reported Nvidia fell about 8% on Friday.",
           "change_type": "unchanged"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "Monday premarket, December 7: S&P 500 and Nasdaq-100 futures lower (one early read: S&P futures -0.43% to 7,273.25, Nasdaq-100 -0.85%) after Friday's AI-led drop, with the Fed and the Amodei pause post in focus. US exchanges began 23-hour weekday trading Sunday night.",
+          "change_type": "watch"
         }
       ]
     },
@@ -4725,9 +4740,9 @@
       "title": "Anthropic's IPO",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-05",
-      "updates": 15,
-      "current_state": "Joins the Nasdaq-100 before the December 21 open (announced December 3), which brings index-fund buying. Closed December 1 at $110.76, about 33% above the $83 IPO price; traded lower premarket December 4 on the OpenAI report (close unverified). Reported December 15 lockup release still ahead.",
+      "last_updated": "2026-12-07",
+      "updates": 16,
+      "current_state": "Amodei publicly backed a global, verifiable AI pause conditional on China joining (December 7), ruling out a unilateral one; shares reportedly about 2.5% lower premarket. Nasdaq-100 inclusion before the December 21 open and the reported December 15 lockup release are still ahead.",
       "timeline": [
         {
           "date": "2026-11-14",
@@ -4802,6 +4817,11 @@
         {
           "date": "2026-12-05",
           "summary": "Nasdaq announced December 3 that Anthropic will join the Nasdaq-100 before the December 21 open; the stock traded lower premarket December 4 (about -2.8% in one report) as the OpenAI revenue report hit AI names. Close not verified.",
+          "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-07",
+          "summary": "On December 7 (reported by AFP and Bloomberg) Dario Amodei posted that he would back a \"truly global, verifiable pause\" in AI development that includes China, while saying Anthropic and the US industry should not pause unilaterally and that the odds of such a pause are very low. He favors a global slowdown through regulation, chip export controls, action on distillation and stronger lab security. Investing.com reported the shares about 2.5% lower premarket.",
           "change_type": "advanced"
         }
       ]
@@ -4889,7 +4909,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-12-06T09:30:00-05:00",
+    "content_freshness": "2026-12-07T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
