@@ -1,137 +1,136 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-12-08",
-    "date": "2026-12-08",
+    "id": "2026-12-09",
+    "date": "2026-12-09",
     "type": "weekday",
-    "generated_at": "2026-12-08T09:30:00-05:00",
+    "generated_at": "2026-12-09T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
       "greeting": "Good morning",
       "body_paragraphs": [
-        "Good morning. Tuesday, December 8.",
-        "The Fed began its two-day meeting this morning, and the market is approaching it with bruises. Stocks fell a second straight day on Monday, the S&P 500 down 1% and the Nasdaq 1.5%. The cause was specific, not a general mood: Nvidia, whose quarterly report is still late while its board investigates its CEO, and Tesla, which lost 10% when its merger talks with SpaceX ended over price.",
-        "That second story is worth reading more slowly tonight. Two companies run by the same man couldn't agree on what either was worth. Independent committees exist for exactly that situation, and this time they didn't find a price both could accept.",
-        "Oil helps a little. Brent has slipped back toward $89 as the market focuses on a forecast surplus more than on tankers, which gives the doves something going into tomorrow.",
-        "At home, the Seaquarium vote starts at 9:30, right as you read this. The Heat lost at Indiana without Giannis, the Panthers host Boston tonight, and baseball is in its first week of a lockout.",
-        "Worth your attention: Nvidia's filing and the Fed statement arrive around the same time Wednesday. Read the filing as closely as the statement."
+        "Good morning. Wednesday, December 9.",
+        "Two decisions land today, and one already landed yesterday. The Fed announces at 2:00 p.m.; a quarter-point hike to 4.00%-4.25% is priced near 94%, so the only real question is whether the statement says this is the last one. Nvidia's five-day filing extension also runs out around today. Stocks bounced Tuesday, the S&P 500 up 0.48%, but the 10-year moved back above 5%, and that matters more for anything financed with debt.",
+        "At home, the County Commission approved the Seaquarium lease 9-2 after nearly four hours of mostly opposed public comment. Ninety-nine years of Virginia Key shoreline now hinge on a judge on Friday and on state permits. Tonight's long read fits: Elinor Ostrom's Nobel lecture, given 17 years ago yesterday, on how shared places are actually governed.",
+        "The Panthers scored five in a period and beat Boston 7-3.",
+        "Worth your attention: the Fed's projections, not the hike itself."
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-ai-tech-rout",
-          "label": "Nvidia and Tesla drag the market down a second day"
-        },
-        {
-          "target_type": "theme",
           "target_id": "theme-fed-december-hike",
-          "label": "The Fed starts talking today"
+          "label": "Decision day at the Fed"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-tesla-spacex-no-deal",
-          "label": "Same owner, no agreement on price"
+          "target_id": "theme-seaquarium-lease",
+          "label": "Seaquarium: 9-2, now a judge"
+        },
+        {
+          "target_type": "rabbit_hole",
+          "target_id": "rh-2026-12-09",
+          "label": "Ostrom on governing what we share"
         }
       ]
     },
     "market_context": [
       {
         "label": "S&P 500",
-        "value": "7,222.54",
-        "change": "-1.02% Monday; futures about +0.55% early Tuesday",
-        "observed": "Close, Monday, December 7, 2026 (AP); futures December 8, 2026 premarket",
-        "note": "Second straight AI-led decline; one newsletter reported 7,229.36, so treat the last digits with care."
+        "value": "7,257.08",
+        "change": "+0.48% Tuesday",
+        "observed": "Close, Tuesday, December 8, 2026 (daily market recaps)",
+        "note": "Recovered roughly half of Monday's drop; software and cybersecurity led, breadth weak."
       },
       {
         "label": "Nasdaq Composite",
-        "value": "23,826.04",
-        "change": "-1.49% Monday; Nasdaq-100 futures about +0.89% early Tuesday",
-        "observed": "Close, Monday, December 7, 2026 (AP)",
-        "note": "Nvidia about -5.7%, Tesla about -10%."
+        "value": "24,026.11",
+        "change": "+0.84% Tuesday",
+        "observed": "Close, Tuesday, December 8, 2026 (daily market recaps)",
+        "note": "Some recaps print 24,026.10."
       },
       {
         "label": "10-year Treasury",
-        "value": "about 5.0%",
-        "change": "roughly flat",
-        "observed": "Reads from December 7-8, 2026 ranged from 4.998% to 5.04%",
-        "note": "Not a verified close; sources conflict by a few basis points."
+        "value": "about 5.03%",
+        "change": "up about 2 bp",
+        "observed": "Intraday, Tuesday, December 8, 2026 (CNBC, 5.026%)",
+        "note": "Intraday read, not a verified close."
       },
       {
         "label": "FOMC",
-        "value": "3.75%-4.00%; decision Wednesday, December 9 (tomorrow)",
-        "change": "25 bp hike priced at roughly 95% (some reads about 85%)",
-        "observed": "Market pricing as reported December 7-8, 2026",
-        "note": "November CPI follows on December 10. Watch the statement for a last-hike signal."
+        "value": "3.75%-4.00%; decision today, Wednesday, December 9, 2:00 p.m. ET",
+        "change": "25 bp hike priced near 94%; about 6% for 50 bp",
+        "observed": "CME FedWatch as reported December 8-9, 2026",
+        "note": "New projections today; November CPI follows Thursday, December 10."
       },
       {
         "label": "Brent crude",
-        "value": "about $89-$90",
-        "change": "down from about $93 early Monday",
-        "observed": "December 8, 2026, early trading as reported by HDFC Sky and others",
-        "note": "Intraday snapshots vary; surplus forecasts are outweighing tanker headlines."
+        "value": "about $90.5",
+        "change": "settled about $90.75 Tuesday (+$0.86); -0.3% early Wednesday",
+        "observed": "December 8 settle and early December 9, 2026, as reported",
+        "note": "IEA still forecasts a surplus this quarter; US crude stocks rose more than expected."
       }
     ],
     "public_day_context": {
-      "date_label": "Tuesday, December 8, 2026",
-      "weather": "Mostly sunny and dry: the National Weather Service Miami office called for a high near 84 and a low near 72, with patchy early fog and some afternoon clouds.",
-      "public_event": "FOMC meets December 8-9. Miami-Dade County Commission Seaquarium special meeting, 9:30 a.m. Panthers host Boston, 7 p.m."
+      "date_label": "Wednesday, December 9, 2026",
+      "weather": "Warm and mostly dry, with highs in the mid-80s (near 85) per local forecasts. A cold front arrives late Thursday with a few showers; Friday turns much cooler, and lows could reach the 50s by the weekend.",
+      "public_event": "FOMC decision 2:00 p.m. ET. Nvidia's 10-Q extension expires about today. Seaquarium referendum suit hearing Friday, December 11."
     },
     "what_changed": [
       {
-        "id": "wc-monday-selloff",
+        "id": "wc-seaquarium-approved",
+        "thread_id": "thread-seaquarium-marina-redevelopment",
+        "change_type": "advanced",
+        "title": "Seaquarium lease approved 9-2",
+        "previous_state": "The County Commission was set to vote Tuesday morning on Terra's 99-year lease and zoning items.",
+        "current_state": "Commissioners approved the lease, land-use amendment and rezoning 9-2, with the marina cut to 267 wet slips; a court hearing on the referendum suit is set for Friday.",
+        "why_it_matters": "The political fight is over; the legal one decides whether Virginia Key gets a mega-yacht marina.",
+        "confidence": "high",
+        "source": {
+          "publisher": "WLRN",
+          "url": "https://www.wlrn.org/environment/2026-12-08/miami-dade-approves-99-year-lease-for-seaquarium-clearing-the-way-for-mega-yachts-at-a-new-marina"
+        }
+      },
+      {
+        "id": "wc-stocks-rebound",
         "thread_id": "thread-ai-regulation-selloff",
-        "change_type": "worsened",
-        "title": "A second down day: S&P 500 -1.02%, Nasdaq -1.49%",
-        "previous_state": "Futures pointed modestly lower on Monday morning after Friday's AI-led drop.",
-        "current_state": "The S&P 500 closed at 7,222.54 and the Nasdaq at 23,826.04, with Nvidia down about 5.7% and Tesla about 10%; futures bounced early Tuesday.",
-        "why_it_matters": "Equities go into the Fed decision weaker, and with the losses concentrated in a few large names.",
-        "confidence": "high",
-        "source": {
-          "publisher": "Yahoo Finance (AP)",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212655395.html"
-        }
-      },
-      {
-        "id": "wc-tesla-spacex",
-        "thread_id": null,
-        "change_type": "new",
-        "title": "Tesla and SpaceX call off merger talks",
-        "previous_state": "Late last week, reports had the two companies aiming to announce a merger by Christmas.",
-        "current_state": "A December 7 filing says the special committees could not agree on terms, chiefly valuation; Tesla fell about 10%.",
-        "why_it_matters": "It removes a large deal from the market for now, and it was one of the main reasons for Monday's drop.",
-        "confidence": "high",
-        "source": {
-          "publisher": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
-        }
-      },
-      {
-        "id": "wc-oil-reverses",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "change_type": "reversed",
-        "title": "Brent gives back the tanker bump",
-        "previous_state": "Brent rose to about $93 early Monday after the US disabled a blockade-running tanker.",
-        "current_state": "Brent was near $89-$90 early Tuesday as forecasts of a supply surplus outweighed shipping risk.",
-        "why_it_matters": "Lower oil takes some pressure off the Fed going into Wednesday.",
+        "change_type": "improved",
+        "title": "Stocks bounce into the Fed: S&P 500 +0.48%, Nasdaq +0.84%",
+        "previous_state": "Two AI-led down days left the S&P 500 at 7,222.54 and the Nasdaq at 23,826.04 on December 7.",
+        "current_state": "The S&P 500 closed at 7,257.08 and the Nasdaq at 24,026.11 on December 8, led by software and cybersecurity, though breadth was weak.",
+        "why_it_matters": "It recovers about half of Monday, not the week; the Fed and Nvidia still decide the next leg.",
         "confidence": "medium",
         "source": {
-          "publisher": "MarineLink",
-          "url": "https://www.marinelink.com/news/oil-prices-slip-middle-east-tanker-544851"
+          "publisher": "StockMarketWatch",
+          "url": "https://stockmarketwatch.com/digest/2026-12-08"
         }
       },
       {
-        "id": "wc-heat-indiana",
-        "thread_id": "thread-heat-giannis-era",
-        "change_type": "worsened",
-        "title": "Heat lose 138-110 at Indiana without Antetokounmpo",
-        "previous_state": "The Heat were 14-7 on a four-game winning streak.",
-        "current_state": "They are 14-8 after Indiana scored 138, with Antetokounmpo out with left toe soreness.",
-        "why_it_matters": "This is his second lower-leg issue in a week.",
+        "id": "wc-panthers-bruins",
+        "thread_id": "thread-panthers-2026-27-season",
+        "change_type": "improved",
+        "title": "Panthers beat Boston 7-3",
+        "previous_state": "Florida was 17-10-3 and hosting Boston Tuesday night.",
+        "current_state": "Florida is 18-10-3 after a five-goal second period and Brady Tkachuk's hat trick in 6:06.",
+        "why_it_matters": "The team set a franchise record with its seventh hat trick of the season.",
         "confidence": "high",
         "source": {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/nba/recap/_/gameId/401937103"
+          "publisher": "NHL.com",
+          "url": "https://www.nhl.com/news/boston-bruins-florida-panthers-game-recap-december-8-2026"
+        }
+      },
+      {
+        "id": "wc-yield-above-5",
+        "thread_id": "thread-fed-rate-path",
+        "change_type": "watch",
+        "title": "The 10-year is back above 5% on decision eve",
+        "previous_state": "Reads on the 10-year ranged from 4.998% to 5.04% on December 7-8.",
+        "current_state": "CNBC had it up about 2 bp at 5.026% on Tuesday, with a 25 bp hike priced near 94%.",
+        "why_it_matters": "The long end is not easing ahead of the Fed, which keeps CRE refinancing costs where they hurt.",
+        "confidence": "medium",
+        "source": {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
         }
       }
     ],
@@ -141,66 +140,32 @@
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "The Fed starts talking today; the market already knows the first word",
-        "importance": 0.9,
-        "thesis": "A hike is all but priced; what is still open is the language around it and the dots behind it.",
-        "synthesis": "The FOMC's two-day meeting began this morning with the target at 3.75%-4.00% and a quarter-point increase priced at roughly 95%, though some reads put it nearer 85%. The decision lands Wednesday at 2 p.m., and November CPI follows Thursday, so the Fed decides one day before it sees the next inflation print. The 10-year has hovered around 5.0% since Friday.",
-        "new_today": "The meeting is under way; futures rebounded early after two losing sessions.",
-        "why_it_matters": "For CRE the number is settled; the forward guidance is not. A clear signal that this is the last hike would be the first good news for 2027 refinancing math in months. Another 'further firming' line would not.",
+        "title": "Decision day: the hike is priced, the sentence after it is not",
+        "importance": 0.92,
+        "thesis": "A quarter-point hike at 2:00 p.m. is close to certain; the market will trade the statement and the projections, not the move.",
+        "synthesis": "Futures priced a 25 bp hike to 4.00%-4.25% at about 94% on the eve of the decision, with a small tail for 50 bp. The 10-year edged up to roughly 5.03% Tuesday, and stocks bounced (S&P 500 +0.48%, Nasdaq +0.84%) after two AI-led down days. Brent settled near $90.75, a touch higher, but the surplus story still dominates. November payrolls fell 6,000, so the question is whether this is the last hike.",
+        "new_today": "The meeting ends today; statement and new rate projections at 2:00 p.m. ET. Stocks rebounded Tuesday; the 10-year is back above 5%.",
+        "why_it_matters": "With the 10-year at 5%, every word about \"further firming\" moves cap rates and the refinancing math on every CRE loan maturing into a 5% long end. A clear last-hike signal is the best news CRE could get this month.",
         "thread_id": "thread-fed-rate-path",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Yahoo Finance",
-            "headline": "Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms",
-            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
-          },
-          {
-            "role": "analysis",
-            "publisher": "TipRanks",
-            "headline": "Stock Market Today, Dec. 8: Markets Focus on Fed's Interest Rate Decision",
-            "url": "https://www.tipranks.com/news/stock-market-today-dec-8-markets-focus-on-feds-interest-rate-decision"
+            "publisher": "CNBC",
+            "headline": "Treasury yields edge higher ahead of Fed's December meeting",
+            "url": "https://www.cnbc.com/2026/12/08/treasury-yields-fed-rate-decision-december.html"
           },
           {
             "role": "background",
             "publisher": "CNBC",
             "headline": "10-year Treasury yield slides after unexpected November decline in jobs",
             "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html"
-          }
-        ]
-      },
-      {
-        "id": "theme-ai-tech-rout",
-        "affinity": "morning",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "Nvidia and Tesla drag the market down a second day",
-        "importance": 0.84,
-        "thesis": "Monday's selloff came from two specific companies, not a vague mood about AI.",
-        "synthesis": "The S&P 500 fell 1.02% to 7,222.54 and the Nasdaq 1.49% to 23,826.04 on Monday; the Dow lost 0.67%. Nvidia dropped about 5.7%, with its quarterly report still late and the board's investigation into Jensen Huang unresolved, and Tesla lost about 10% after its merger talks with SpaceX ended. Anthropic also fell after Amodei's pause post, by anywhere from 3% to 8% depending on when you looked. Futures were higher before Tuesday's open.",
-        "new_today": "Monday's closes, and a clearer sense of which names did the damage.",
-        "why_it_matters": "When a few giant companies drive the index, company news turns into macro news. Nvidia's filing is due around the same time as the Fed's decision, so Wednesday carries two separate risks.",
-        "thread_id": "thread-ai-regulation-selloff",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "Yahoo Finance (AP)",
-            "headline": "How major US stock indexes fared Monday 12/7/2026",
-            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212655395.html"
           },
           {
             "role": "background",
-            "publisher": "CNBC",
-            "headline": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-            "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"
-          },
-          {
-            "role": "analysis",
-            "publisher": "Investing.com",
-            "headline": "Anthropic shares fall as CEO Amodei reiterates call for AI development slowdown",
-            "url": "https://ca.investing.com/news/stock-market-news/anthropic-shares-fall-as-ceo-amodei-reiterates-call-for-ai-slowdown-with-china-4998383"
+            "publisher": "HDFC Sky",
+            "headline": "Oil Prices Today, Dec 9, 2026: Brent Falls 0.3%, WTI at $82",
+            "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
           }
         ]
       },
@@ -209,66 +174,60 @@
         "affinity": "morning",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "Seaquarium: the vote is this morning",
-        "importance": 0.76,
-        "thesis": "Terra's Virginia Key marina plan reaches a two-thirds vote at the same hour this edition goes out.",
-        "synthesis": "The County Commission takes up the 99-year lease, a land-use amendment, rezoning and right-of-way items at 9:30 a.m. The lease needs two-thirds of the full board. Earlier, in a non-binding vote, commissioners backed a framework that would pay the county at least $3 million a year, double the old Seaquarium's minimum rent. State wildlife regulators want the marina capped at 250 boats, the lawsuit seeking a countywide referendum is back in court Thursday, and Terra must close by December 30.",
-        "new_today": "Nothing yet. The vote happens this morning and the result is not known as this goes out.",
-        "why_it_matters": "It decides what replaces a landmark on the Rickenbacker, and it shows whether a long public-land lease can win a supermajority while a referendum lawsuit is still pending.",
+        "title": "Seaquarium: 9-2 for the marina, and now a judge",
+        "importance": 0.86,
+        "thesis": "Miami-Dade approved Terra's 99-year Seaquarium lease, but a referendum lawsuit and state permits stand between the vote and any construction.",
+        "synthesis": "After nearly four hours of mostly opposed public comment, commissioners voted 9-2 Tuesday for David Martin's lease, plus the land-use amendment and rezoning. Commissioner Regalado got the marina cut to 267 wet slips from 325 before the vote. Danielle Cohen Higgins and Micky Steinberg voted no. Judge Peter Lopez hears the suit arguing the deal needs a voter referendum on Friday, and building in the Biscayne Bay Aquatic Preserve still needs state permits.",
+        "new_today": "The vote happened: 9-2 approval on December 8. The Friday court hearing is now the decisive date.",
+        "why_it_matters": "It is a 99-year transfer of a public Virginia Key shoreline to a private marina and dining operator, a month after voters rejected another Virginia Key marina plan. Reports differ on the minimum rent (about $1 million or $3 million a year), so read the final lease before judging the economics.",
         "thread_id": "thread-seaquarium-marina-redevelopment",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "NBC 6 South Florida",
-            "headline": "Demonstrators gather outside former Miami Seaquarium to protest proposed marina development",
-            "url": "https://www.nbcmiami.com/news/local/demonstrators-gather-outside-former-miami-seaquarium-to-protest-proposed-marina-development/3896584/"
-          },
-          {
-            "role": "background",
-            "publisher": "Local 10 News",
-            "headline": "Miami Seaquarium redevelopment vote pushed to December 8",
-            "url": "https://www.local10.com/news/local/2026/11/18/miami-seaquarium-redevelopment-vote-pushed-to-december-8-as-developer-warns-of-possible-collapse/"
-          },
-          {
-            "role": "background",
             "publisher": "WLRN",
-            "headline": "Controversial Seaquarium marina clears another hurdle despite warnings from environmental regulators",
-            "url": "https://www.wlrn.org/environment/2026-11-17/controversial-seaquarium-marina-clears-another-hurdle-despite-warnings-from-environmental-regulators"
+            "headline": "Miami-Dade approves 99-year lease for Seaquarium, clearing the way for mega yachts at a new marina",
+            "url": "https://www.wlrn.org/environment/2026-12-08/miami-dade-approves-99-year-lease-for-seaquarium-clearing-the-way-for-mega-yachts-at-a-new-marina"
+          },
+          {
+            "role": "local_perspective",
+            "publisher": "Miami Herald via Yahoo News",
+            "headline": "Marina plan approved for Miami Seaquarium as Miami-Dade commission OKs lease",
+            "url": "https://www.yahoo.com/news/us/articles/marina-plan-approved-miami-seaquarium-000113460.html"
+          },
+          {
+            "role": "counterpoint",
+            "publisher": "Political Cortadito",
+            "headline": "Terra's controversial 99-year Seaquarium lease is back, amid protests, lawsuit",
+            "url": "https://politicalcortadito.com/2026/12/07/terra-controversial-99-year-seaquarium-lease-protest-lawsuit/"
           }
         ]
       },
       {
-        "id": "theme-iran-blockade-tanker",
+        "id": "theme-nvidia-late-filing",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Oil looks past the tankers and slips toward $89",
-        "importance": 0.7,
-        "thesis": "The blockade is still making news, but oil is now trading on the expected supply surplus.",
-        "synthesis": "Monday's bump after the Fogas tanker was disabled didn't last: by Tuesday morning Brent was near $89-$90 and WTI near $81, as traders put more weight on a forecast return to surplus this quarter than on Gulf shipping risk. Separately, Treasury removed eight aged Iran-linked tankers from its sanctions list on Monday, apparently so they can be scrapped, as part of a broader cleanup, and Secretary Bessent said Iran would lose its oil revenue by the end of December.",
-        "new_today": "A reversal from yesterday's rise to about $93, and the delistings.",
-        "why_it_matters": "Cheaper oil helps the doves on the eve of the Fed decision, and it shows how quickly this market has stopped reacting to individual incidents.",
-        "thread_id": "thread-iran-hormuz-crisis",
+        "title": "Nvidia's extension runs out the same day as the Fed",
+        "importance": 0.78,
+        "thesis": "Nvidia's delayed 10-Q is due around today, and the material weakness it already admitted is about people, not arithmetic.",
+        "synthesis": "Nvidia's December 4 late-filing notice bought five days, which points to about today. The notice already conceded material weaknesses in internal controls, chiefly that senior management did not report relationships as the company's conflict policy requires. The board probe covers Jensen Huang, former sales chief Ajay Puri and possible export-control violations, and has published no findings.",
+        "new_today": "The filing window closes about today; whether the 10-Q arrives on time, and what it says about the probe, is the next market-moving document after the Fed.",
+        "why_it_matters": "Nvidia is the largest single weight behind the AI trade that pulled the index down twice last week. A clean filing removes one overhang; another delay would put the stock back in the spotlight just as the Fed decision lands.",
+        "thread_id": "thread-nvidia-huang-board",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "The National",
-            "headline": "US removes Iran-linked tankers from sanctions list",
-            "url": "https://www.thenationalnews.com/business/energy/2026/12/08/us-removes-iran-linked-tankers-from-sanctions-list/"
+            "publisher": "AP via Spectrum News NY1",
+            "headline": "Nvidia misses an SEC deadline for a quarterly report as it investigates Jensen Huang's affairs",
+            "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/04/nvidia-misses-an-sec-deadline-for-a-quarterly-report-as-it-investigates-jensen-huangs-affairs"
           },
           {
             "role": "analysis",
-            "publisher": "gCaptain",
-            "headline": "U.S. Removes Eight Tankers From Sanctions List in Latest OFAC Review",
-            "url": "https://gcaptain.com/u-s-removes-eight-tankers-from-sanctions-list-in-latest-ofac-review/"
-          },
-          {
-            "role": "background",
-            "publisher": "MarineLink",
-            "headline": "Oil Prices Slip as Middle East Tanker Attacks Continue",
-            "url": "https://www.marinelink.com/news/oil-prices-slip-middle-east-tanker-544851"
+            "publisher": "Stock Analysis",
+            "headline": "Nvidia delays its 10-Q and reports material weaknesses in its financial controls",
+            "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses"
           }
         ]
       },
@@ -277,169 +236,147 @@
         "affinity": "morning",
         "topic": "sports",
         "topic_label": "Miami Sports",
-        "title": "Heat lose without Giannis; Panthers home tonight",
-        "importance": 0.66,
-        "thesis": "The Heat's streak ended as soon as their best player sat out.",
-        "synthesis": "Indiana beat Miami 138-110 on Monday, ending the Heat's four-game winning streak; Giannis Antetokounmpo missed the game with left toe soreness and Tyrese Haliburton scored a season-high 33 in 21 minutes. The Heat are 14-8. The Panthers (17-10-3) host Boston (17-10-1) at 7 p.m. tonight, after losing 4-1 in Boston last month. The Canes opened as about 6.5-point favorites over Texas Tech, and Cristobal says the defensive fixes will come from the current roster.",
-        "new_today": "The Indiana loss, Giannis's toe, tonight's Panthers game and the Canes' opening line.",
-        "why_it_matters": "One blowout doesn't mean much on its own. A recurring injury to the player the season is built around would.",
-        "thread_id": "thread-heat-giannis-era",
+        "title": "Panthers score five in a period; Brady Tkachuk takes three in six minutes",
+        "importance": 0.68,
+        "thesis": "The Panthers turned a 3-2 deficit into a 7-3 win over Boston with a five-goal second period.",
+        "synthesis": "Brady Tkachuk scored three times in 6:06, his third hat trick of the season and Florida's seventh as a team, a franchise record. Matthew Tkachuk had a goal and two assists, Reinhart three assists, Luostarinen two goals. Florida is 18-10-3. The Heat are idle while Antetokounmpo's left toe settles, and the Hurricanes have ten days until Texas Tech.",
+        "new_today": "Panthers 7, Bruins 3 on December 8.",
+        "why_it_matters": "Both Tkachuks figured in the scoring, and the win steadies the team after a loss at Montreal. The Heat question is still health: two lower-leg issues for Giannis in a week.",
+        "thread_id": "thread-panthers-2026-27-season",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "ESPN",
-            "headline": "Pacers 138-110 Heat (Dec 7, 2026) Game Recap",
-            "url": "https://www.espn.com/nba/recap/_/gameId/401937103"
+            "publisher": "NHL.com",
+            "headline": "Brady Tkachuk has hat trick, Panthers race past Bruins",
+            "url": "https://www.nhl.com/news/boston-bruins-florida-panthers-game-recap-december-8-2026"
           },
           {
             "role": "local_perspective",
-            "publisher": "Sports Illustrated (Panthers On SI)",
-            "headline": "Florida Panthers vs Boston Bruins Preview: Panthers Look to Defend Home Ice In Tuesday Night Showdown",
-            "url": "https://www.si.com/nhl/panthers/onsi/gameday/florida-panthers-vs-boston-bruins-preview-panthers-look-to-defend-home-ice-01m97ad8nc60"
+            "publisher": "Florida Hockey Now",
+            "headline": "A Very Brady Trilogy: Tkachuk Gets Third Hat Trick, Panthers Roll Bruins",
+            "url": "https://floridahockeynow.com/florida-panthers-7-boston-bruins-3-game-recap-summary-dec-8-2026-brady-tkachuk-third-hat-trick/"
           },
           {
-            "role": "background",
-            "publisher": "Yahoo Sports",
-            "headline": "Cristobal Shifts Focus To Texas Tech",
-            "url": "https://sports.yahoo.com/college-football/articles/cristobal-shifts-focus-texas-tech-151747846.html"
+            "role": "counterpoint",
+            "publisher": "Boston Hockey Now",
+            "headline": "Wheels Fall Off, Bruins Run Over by Panthers",
+            "url": "https://bostonhockeynow.com/2026-12-08-boston-bruins-florida-panthers-game-29-recap/"
           }
         ]
       },
       {
-        "id": "theme-mlb-lockout",
-        "affinity": "morning",
-        "topic": "sports",
-        "topic_label": "Miami Sports",
-        "title": "Baseball is locked out, and the Marlins' offseason with it",
-        "importance": 0.5,
-        "thesis": "The game's tenth work stoppage is about one issue, a salary cap, and the two sides are far apart on it.",
-        "synthesis": "MLB locked out its players at 12:01 a.m. on December 2, minutes after the labor agreement expired. Owners want a salary cap and a floor; the union opposes both, and Commissioner Manfred has said he can't imagine a deal without one. MLB has also sued the union. Free agency and trades are frozen, the in-person Winter Meetings are off, and spring training is at risk if this runs into February.",
-        "new_today": "Not new this morning; the lockout began December 2 and this edition had not covered it.",
-        "why_it_matters": "The Marlins finished 80-82 needing bullpen help, and that work can't start until there is a deal. If the owners win a payroll floor, it would also force low-spending teams like Miami to spend more.",
-        "thread_id": "thread-mlb-lockout",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "CBS Sports",
-            "headline": "MLB locks out players amid owners' push for salary cap: Inside the 10th work stoppage in league history",
-            "url": "https://www.cbssports.com/mlb/news/mlb-lockout-owners-mlbpa-salary-cap/"
-          },
-          {
-            "role": "background",
-            "publisher": "ABC News",
-            "headline": "MLB announces lockout amid dispute over salary cap",
-            "url": "https://abcnews.com/GMA/Culture/mlb-lockout-salary-cap-dispute-halt-baseball/story?id=138561073"
-          }
-        ]
-      },
-      {
-        "id": "theme-tesla-spacex-no-deal",
-        "affinity": "evening",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "Same owner, no agreement on price",
-        "importance": 0.72,
-        "thesis": "Two companies with the same controlling figure could not agree on what each was worth.",
-        "synthesis": "Special committees at Tesla and SpaceX ended merger talks, according to a Monday regulatory filing, after failing to agree on terms, mainly valuation. Reports had the sides discussing a premium of 10% to 30% for Tesla shareholders, and CNBC had reported only last week that they hoped to announce a deal by Christmas. Tesla fell about 10%. At least one analyst doesn't think the talks are over.",
-        "new_today": "The talks ended, according to Monday's filing.",
-        "why_it_matters": "Special committees exist because conflicted founders can't negotiate with themselves. This time the process did its job: it found no price both sets of independent directors could accept. Anyone who has negotiated a related-party deal will recognize the problem.",
-        "thread_id": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "CNBC",
-            "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
-            "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
-          },
-          {
-            "role": "analysis",
-            "publisher": "CBS News",
-            "headline": "Tesla and SpaceX end merger talks after failing to reach agreement on terms, filing says",
-            "url": "https://www.cbsnews.com/news/tesla-spacex-call-off-merger-discussions/"
-          },
-          {
-            "role": "background",
-            "publisher": "CNBC",
-            "headline": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-            "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html"
-          }
-        ]
-      },
-      {
-        "id": "theme-programming-before-code",
+        "id": "theme-knottiness-of-now",
         "affinity": "evening",
         "topic": "living",
         "topic_label": "Art of Living",
-        "title": "Programming was a way of thinking before it was code",
-        "importance": 0.68,
-        "thesis": "Samuel Arbesman argues that what lasts in programming is the thinking, not the typing, and that AI won't take the thinking away.",
-        "synthesis": "In an Aeon essay published December 1, Arbesman argues that programming existed before code and will survive AI. On his account it is a way of thinking: breaking a messy problem into precise steps, then being honest about what the steps actually do. It's a useful counterweight to a week when AI has mostly shown up as a stock price.",
-        "new_today": "Not news; an essay chosen to read slowly after two days of AI headlines.",
-        "why_it_matters": "If the valuable skill is clear decomposition and not syntax, it is a skill anyone can keep practicing, in an underwriting model or a contract or a kitchen, whatever the machines learn to do.",
+        "title": "The present is harder to find than it feels",
+        "importance": 0.66,
+        "thesis": "Jo Marchant argues that \"now\" is something each of us assembles, and different disciplines and cultures assemble it differently.",
+        "synthesis": "In a Royal Institution talk Aeon has published, the science writer Jo Marchant draws on her 2026 book In Search of Now to follow the present through philosophy, physics, psychology and anthropology. Her claim is that we build lived experience, our sensations, emotions and decisions, through how we interact with the world, and that the instant we think we inhabit is not one thing. The Marginalian's long reading of the book is the slower companion.",
+        "new_today": "Not news. It is a counterweight to a day organized around a 2:00 p.m. announcement.",
+        "why_it_matters": "You spend a lot of attention on what the next number will be. This is about the moment you are actually in while you wait, which the Stoics thought was the only part of life you hold.",
         "thread_id": null,
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
             "publisher": "Aeon",
-            "headline": "Programming existed before code. It will survive AI too",
-            "url": "https://aeon.co/essays/programming-existed-before-code-it-will-survive-ai-too"
+            "headline": "Always with us, yet ever elusive: on the knottiness of now",
+            "url": "https://aeon.co/videos/always-with-us-yet-ever-elusive-on-the-knottiness-of-now"
+          },
+          {
+            "role": "analysis",
+            "publisher": "The Marginalian",
+            "headline": "Jo Marchant on the science of the present moment",
+            "url": "https://www.themarginalian.org/2026/11/10/jo-marchant-now/"
+          }
+        ]
+      },
+      {
+        "id": "theme-art-basel-patient-money",
+        "affinity": "evening",
+        "topic": "miami",
+        "topic_label": "Miami Life & Culture",
+        "title": "Art Basel leaves town: buyers who spend, but slowly",
+        "importance": 0.6,
+        "thesis": "The 24th Miami Beach fair sold well at the top, but dealers describe collectors who take their time and a market split in two.",
+        "synthesis": "Art Basel Miami Beach ran December 4-6 with 272 galleries and representatives of more than 230 museums, on a reworked show floor. The fair reported strong sales; The Art Newspaper found collectors still willing to spend big but slower to close, in a market it called very bifurcated, and Il Sole 24 Ore described a risk-off approach. Secondary reports put attendance near 76,000.",
+        "new_today": "The post-fair verdicts are in, a few days after the crowds left Miami Beach.",
+        "why_it_matters": "Patient money at the top and thin demand in the middle is the same pattern you see in trophy office versus commodity office. It is also the week each year that shows what Miami is to the rest of the world.",
+        "thread_id": null,
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Art Basel",
+            "headline": "Art Basel Miami Beach concludes its 24th edition with strong sales and widespread acclaim for its reimagined showfloor",
+            "url": "https://www.artbasel.com/stories/art-basel-miami-beach-concludes-its-24th-edition-with-strong-sales-and-widespread-acclaim-for-its-reimagined-showfloor"
+          },
+          {
+            "role": "analysis",
+            "publisher": "The Art Newspaper",
+            "headline": "Art Basel Miami Beach caps a year of recovery for the art market",
+            "url": "https://www.theartnewspaper.com/2026/12/04/art-basel-miami-beach-caps-year-recovery-art-market"
+          },
+          {
+            "role": "counterpoint",
+            "publisher": "Il Sole 24 Ore",
+            "headline": "Collectors are taking a risk-off approach at Art Basel Miami Beach",
+            "url": "https://en.ilsole24ore.com/art/collectors-are-taking-a-risk-off-approach-at-art-basel-miami-beach-AJUO5pdC"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-12-08",
-      "title": "Nobel Lecture: Banking, Credit, and Economic Fluctuations",
-      "creator": "Ben S. Bernanke, Stockholm University, December 8, 2022",
+      "id": "rh-2026-12-09",
+      "title": "Beyond Markets and States: Polycentric Governance of Complex Economic Systems",
+      "creator": "Elinor Ostrom, Nobel Prize lecture, Stockholm University, December 8, 2009",
       "format": "lecture",
-      "minutes": 45,
-      "why": "Bernanke gave this lecture four years ago today. Its argument is that a downturn becomes a crisis when credit markets break, as failing banks turned a recession into the Great Depression and frozen credit deepened 2008. Watch or read it tonight, before a rate hike into falling payrolls and the highest CMBS delinquencies in years, and you'll know what to look for in the CRE data.",
-      "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/bernanke/lecture/",
-      "related_interest": "markets"
+      "minutes": 50,
+      "why": "Ostrom argued, from decades of fieldwork, that people can govern shared resources well without either selling them or handing them entirely to the state, if the rules, monitoring and sanctions fit the place. Read it the day after Miami-Dade leased a public Virginia Key shoreline for 99 years: it shows that monitoring and enforcement matter as much as the rent.",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/lecture/",
+      "related_interest": "miami"
     },
     "beautiful_thing": {
-      "id": "bt-2026-12-08",
-      "title": "The \"stairway to nowhere\" at the Fontainebleau",
-      "creator": "Morris Lapidus",
-      "era": "1954",
-      "body": "The Fontainebleau opened in 1954 as Lapidus's first major Miami Beach commission, a $15 million curving hotel that critics first hated. Its most famous feature is a sweeping staircase that leads to almost nothing: it went up to a small cloakroom, so that dinner guests could leave their coats upstairs and walk back down, in their jewelry, in full view of the lobby. The staircase survived the hotel's later renovation. Notice that the stairs work in one direction only: they were meant for coming down, and for being seen doing it. Lapidus later titled his autobiography Too Much Is Never Enough (1996). Art Week just ended; this has been on Collins Avenue for seventy years.",
-      "url": "https://en.wikipedia.org/wiki/Fontainebleau_Miami_Beach",
+      "id": "bt-2026-12-09",
+      "title": "The Idea of Order at Key West",
+      "creator": "Wallace Stevens",
+      "era": "1934",
+      "body": "Stevens, who spent winters in Key West for years, wrote this poem in 1934, and it was collected in Ideas of Order. A speaker walking the shore at evening hears a woman singing beside the sea, and the poem turns on the gap between the water's noise and what she makes of it: she was \"the single artificer of the world / In which she sang.\" Notice the ending. When the singing stops and the speaker turns toward the town, the lights of the fishing boats at anchor have \"mastered the night and portioned out the sea,\" and he asks pale Ramon Fernandez about the \"blessed rage for order.\"",
+      "url": "https://poets.org/poem/idea-order-key-west",
       "image": null,
-      "alt": "The curving facade and lobby staircase of the Fontainebleau hotel on Miami Beach"
+      "alt": "Text of the poem The Idea of Order at Key West by Wallace Stevens"
     },
-    "noticing_prompt": "Notice one thing today that was designed to be seen on the way down, whether a staircase, an entrance or a closing line, and whether it earns the extra flourish.",
+    "noticing_prompt": "Today a central bank sets the price of money until January, and a county has just committed a public shoreline for 99 years. Notice which one you hear people talk about by dinner, and which one will still be in force when they have forgotten both.",
     "daily_puzzle": {
-      "id": "dp-2026-12-08",
-      "type": "riddle",
-      "prompt": "What occurs once in a minute, twice in a moment, and never in a thousand years?",
-      "hint": "Look at the words themselves, not at the clock.",
-      "solution": "The letter M.",
-      "explanation": "\"Minute\" has one M, \"moment\" has two, and \"a thousand years\" has none."
+      "id": "dp-2026-12-09",
+      "type": "lateral",
+      "prompt": "You have two ordinary US coins that together make exactly 30 cents. One of them is not a nickel. What are the two coins?",
+      "hint": "The second sentence is true of one coin. It says nothing about the other.",
+      "solution": "A quarter and a nickel.",
+      "explanation": "The quarter is the coin that is not a nickel; the other coin is the nickel. No other pair of US coins adds up to 30 cents."
     },
     "evening_unwind": {
-      "id": "eu-2026-12-08",
+      "id": "eu-2026-12-09",
       "evening_quote": {
-        "text": "For the greatest part of what we say and do being unnecessary, if a man takes this away, he will have more leisure and less uneasiness. Accordingly on every occasion a man should ask himself, Is this one of the unnecessary things?",
+        "text": "Throwing away then all things, hold to these only which are few; and besides bear in mind that every man lives only this present time, which is an indivisible point, and that all the rest of his life is either past or it is uncertain.",
         "attribution": "Marcus Aurelius",
-        "source": "Meditations, 4.24 (George Long translation)"
+        "source": "Meditations, 3.10 (George Long translation)"
       },
-      "evening_prompt": "Of everything you checked today while waiting on tomorrow's Fed decision, which would you have lost nothing by learning about once, after the fact?"
+      "evening_prompt": "Between the Fed at two and the Seaquarium vote that came the day before, which outcome will you actually feel in your own life a year from now, and which did you only watch?"
     },
     "reading_queue": [
       {
         "title": "The Radical Reasons Why You Dream of Making Things by Hand",
         "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
         "verdict": "weekend",
-        "reason": "Saved September 3 for a weekend. It pairs naturally with tonight's Aeon essay on programming as craft; Saturday is still the right slot."
+        "reason": "Saved September 3 for a weekend. Saturday is three days off, and the cold front should make it a good reading day."
       }
     ],
     "quote": {
-      "text": "I have discovered that all the unhappiness of men arises from one single fact, that they cannot stay quietly in their own chamber.",
-      "attribution": "Blaise Pascal, Pensées, 139 (W. F. Trotter translation)"
+      "text": "Attention is the rarest and purest form of generosity.",
+      "attribution": "Simone Weil, letter to Joë Bousquet, April 13, 1942"
     }
   },
   "threads": [
@@ -448,9 +385,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-09",
       "updates": 133,
-      "current_state": "Blockade enforcement continues (seven ships disabled since July, the M/T Fogas on December 6) and talks remain stalled, but oil is trading the surplus: Brent near $89-$90 early December 8, down from about $93 a day earlier. Treasury delisted eight aged Iran-linked tankers on December 7, likely for scrapping.",
+      "current_state": "Blockade enforcement continues and talks remain stalled, but oil is trading the surplus: Brent settled about $90.75 on December 8 (up $0.86, snapping three declines) and was near $90.5 early December 9. The IEA still expects a surplus this quarter.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1124,9 +1061,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-08",
-      "updates": 128,
-      "current_state": "Meeting under way December 8-9; decision Wednesday, December 9. A 25 bp hike to 4.00%-4.25% is priced at roughly 95% (range of reported reads about 85%-95%). The 10-year is near 5.0%. November CPI follows on December 10. The open question is whether the statement signals a last hike.",
+      "last_updated": "2026-12-09",
+      "updates": 127,
+      "current_state": "Decision Wednesday, December 9, 2:00 p.m. ET, with new projections. A 25 bp hike to 4.00%-4.25% is priced near 94% (about 6% for 50 bp). The 10-year is near 5.03%. November CPI follows December 10.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -3679,9 +3616,9 @@
       "title": "Miami Seaquarium's marina redevelopment",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-07",
-      "updates": 14,
-      "current_state": "County Commission votes Tuesday, December 8, 9:30 a.m., on Terra's 99-year lease plus zoning and land-use items; the lease needs two-thirds of the full board. Referendum suit hearing reset to December 11; Terra's bankruptcy-court closing deadline is December 30. FWC recommends a 250-boat marina cap.",
+      "last_updated": "2026-12-09",
+      "updates": 15,
+      "current_state": "Lease approved 9-2 on December 8 with land-use and rezoning items; marina cut to 267 wet slips. Still pending: the referendum suit hearing Friday, December 11 (Judge Peter Lopez), state permits for the aquatic preserve, and clarity on the final rent terms (reports differ between a $1 million and a $3 million annual minimum).",
       "timeline": [
         {
           "date": "2026-08-02",
@@ -3752,6 +3689,11 @@
           "date": "2026-12-07",
           "summary": "Eve of the vote: the special meeting is Tuesday, December 8, 9:30 a.m., Stephen P. Clark Government Center (Seaquarium special items 1-4). Opponents demonstrated outside the site; state wildlife regulators (FWC) have recommended capping the marina at 250 boats. A judge declined to intervene before the vote and reset the referendum-suit hearing to December 11.",
           "change_type": "watch"
+        },
+        {
+          "date": "2026-12-08",
+          "summary": "County Commission approved Terra's 99-year lease 9-2 on December 8 (Cohen Higgins and Steinberg voting no), with the land-use amendment and rezoning, after nearly four hours of mostly opposed public comment. Wet slips were cut to 267 from 325. The referendum lawsuit goes before Judge Peter Lopez on Friday, December 11; state permits for work in the Biscayne Bay Aquatic Preserve are still needed.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -3821,9 +3763,9 @@
       "title": "Panthers' 2026-27 season takes shape",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-06",
-      "updates": 47,
-      "current_state": "17-10-3 after a 4-2 loss at Montreal on December 5, ending a two-game win streak on the road trip; still five wins in the last seven.",
+      "last_updated": "2026-12-09",
+      "updates": 48,
+      "current_state": "18-10-3 after a 7-3 home win over Boston on December 8, powered by a five-goal second period and Brady Tkachuk's third hat trick of the season.",
       "timeline": [
         {
           "date": "2026-08-22",
@@ -4059,6 +4001,11 @@
           "date": "2026-12-06",
           "summary": "Lost 4-2 at Montreal on December 5; Oliver Kapanen scored twice, including an empty-netter, ending the Canadiens' six-game skid. Reinhart and Lundell scored for Florida.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-08",
+          "summary": "Beat Boston 7-3 at home on December 8: Brady Tkachuk scored a hat trick in 6:06 during a five-goal second period, his third of the season and the team's seventh, a franchise record. Record 18-10-3.",
+          "change_type": "improved"
         }
       ]
     },
@@ -4541,9 +4488,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-08",
-      "updates": 28,
-      "current_state": "Two straight AI-led down days into the Fed: S&P 500 7,222.54 (-1.02%) and Nasdaq 23,826.04 (-1.49%) on December 7, with Nvidia and Tesla the heaviest weights. Futures bounced early December 8.",
+      "last_updated": "2026-12-09",
+      "updates": 29,
+      "current_state": "Two AI-led down days were partly retraced on December 8 (S&P 500 7,257.08, +0.48%; Nasdaq 24,026.11, +0.84%), but the bounce was narrow. Nvidia's delayed 10-Q and the Fed decision both land December 9.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -4684,6 +4631,11 @@
           "date": "2026-12-08",
           "summary": "Second straight AI-led drop on Monday, December 7: S&P 500 -1.02% to 7,222.54, Nasdaq -1.49% to 23,826.04, Dow -0.67% to 50,420.61 (AP). Nvidia fell about 5.7% and Tesla about 10% after its SpaceX merger talks ended. Futures rebounded Tuesday morning (S&P +0.55%, Nasdaq-100 +0.89% in one early read).",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-08",
+          "summary": "Rebound on December 8: S&P 500 +0.48% to 7,257.08, Nasdaq +0.84% to 24,026.11, led by software and cybersecurity; breadth was weak, with slightly more S&P names falling than rising.",
+          "change_type": "improved"
         }
       ]
     },
@@ -4692,9 +4644,9 @@
       "title": "Nvidia after Jensen Huang",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-09",
       "updates": 21,
-      "current_state": "The 10-Q is late for the first time since 2006 and is expected under the extension by about Wednesday, December 9; the board probe into Huang and possible export-control violations continues; Commerce hearing December 17. Shares fell about 8% on December 4 and about 5.7% more on December 7.",
+      "current_state": "The 10-Q for the quarter ended October 25 is late for the first time since 2006; the Form 12b-25 filed December 4 gives a five-day extension to about December 9. Nvidia has already disclosed material weaknesses tied to undisclosed relationships by senior management. The board probe into Huang, Ajay Puri and possible export-control violations continues, with no findings published.",
       "timeline": [
         {
           "date": "2026-11-12",
@@ -4998,7 +4950,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-12-08T09:30:00-05:00",
+    "content_freshness": "2026-12-09T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
