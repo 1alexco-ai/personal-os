@@ -1,37 +1,37 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-12-12",
-    "date": "2026-12-12",
-    "type": "weekday",
-    "generated_at": "2026-12-12T09:30:00-05:00",
+    "id": "2026-12-13",
+    "date": "2026-12-13",
+    "type": "weekly",
+    "generated_at": "2026-12-13T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
       "greeting": "Good morning",
       "body_paragraphs": [
-        "Good morning. Saturday, December 12.",
-        "The biggest market news of the week came from Jerusalem, not New York. Late Thursday, Gadi Eisenkot was sworn in as Israel's prime minister after a 58-50 Knesset vote, ending Netanyahu's tenure. Eisenkot said last month that Iran posed no immediate threat requiring military action. By Friday's settlement, Brent had dropped about 6% to roughly $84.77, its lowest since August. Nothing has changed at Hormuz. The war premium shrank anyway.",
-        "That should have been good news for the Fed. The Fed did not treat it as such. Goolsbee said inflation may be getting worse, Waller pushed for more hikes, and Cook was reported saying two or three more are in order, a day after stocks lost 3%. January hike odds stayed between roughly 71% and 80%. Stocks bounced only a little: the S&P 500 rose 0.28% to 7,066.17 on a chip rally and still lost about 3.2% on the week.",
-        "Nasdaq's reshuffle summed up the AI story. Anthropic joins the Nasdaq-100 on December 21, and CoreWeave leaves it the same day, while Nscale is still looking for the money to restart Anthropic's West Virginia campus. The index is adding the buyer of compute and dropping a seller.",
-        "At home, Judge Lopez heard the Seaquarium case and said he will probably not block the lease; a ruling comes within about a week. The Heat host the Knicks tonight, and the Bears come Sunday.",
-        "Worth your attention this weekend: oil's fall is a political bet, not a change in supply. Tonight, Anne Carson's Nobel lecture and Woolf's walk to buy a pencil are better uses of an hour than the futures."
+        "Good morning. Sunday, December 13, and the weekly edition.",
+        "The week had one shape: the Fed raised rates on Wednesday and said more are coming, the AI-financing scare hit on Thursday, and the S&P 500 gave back about 3.2%. The only relief came from abroad. Netanyahu's exit took 6% off Brent on Friday, though nothing at Hormuz had changed.",
+        "That relief gets tested at Monday's open. Overnight the IRGC claimed three tankers hit mines in the strait. It is unconfirmed, and CENTCOM called a similar round of claims disinformation a week ago, but oil only has to believe it a little. Tuesday then brings PPI and the first big Anthropic share release, six days before index funds have to buy.",
+        "At home the world arrives. G20 leaders meet at Doral Monday and Tuesday, Xi among them, and the Turnpike closes in stages for the motorcades. Sixty-four years ago that ground was a $49,000 swamp.",
+        "Saturday was kind: the Heat held off the Knicks for a tenth straight home win, and the Panthers survived Detroit in a shootout. The Dolphins host the Bears at 1.",
+        "For your desk, the December CMBS numbers say most maturing balance can't refinance without new equity, and that was at pre-hike rates. Worth your attention this week: whether oil believes Iran on Monday. Tonight, Russell on idleness is the right antidote to a week of futures."
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-eisenkot-oil",
-          "label": "Netanyahu out, oil down 6%"
+          "target_id": "theme-hormuz-mine-claims",
+          "label": "Iran's mine claims test oil"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-ai-financing-week",
-          "label": "Anthropic in, CoreWeave out"
+          "target_id": "theme-cre-december-maturities",
+          "label": "December's refinancing gap"
         },
         {
           "target_type": "rabbit_hole",
-          "target_id": "rh-2026-12-12",
-          "label": "Woolf goes out for a pencil"
+          "target_id": "rh-2026-12-13",
+          "label": "Russell, in praise of idleness"
         }
       ]
     },
@@ -40,202 +40,222 @@
         "label": "S&P 500",
         "value": "7,066.17",
         "change": "+0.28% Friday; about -3.2% for the week",
-        "observed": "Close, Friday, December 11, 2026 (AP tally)",
-        "note": "Gave back part of a morning rally as Fed speakers talked up hikes; energy lagged on oil's 6% drop."
+        "observed": "Close, Friday, December 11, 2026 (AP tally); markets closed for the weekend",
+        "note": "Week ran from 7,297.07 on December 4; Thursday's 2.91% drop did most of the damage."
       },
       {
         "label": "Nasdaq Composite",
         "value": "23,587.96",
-        "change": "+1.09% Friday",
+        "change": "+1.09% Friday; about -2.5% for the week",
         "observed": "Close, Friday, December 11, 2026 (AP tally)",
-        "note": "Chip rebound; Broadcom and Micron each up more than 6%, per market reports. Dow -0.31% to 48,993.88."
+        "note": "Chip bounce on Friday; the Nasdaq-100 reconstitution takes effect December 21."
       },
       {
         "label": "10-year Treasury",
         "value": "about 4.88%",
-        "change": "down about 3 bp from about 4.91%",
-        "observed": "December 11, 2026 (single end-of-day snapshot)",
-        "note": "About 4.93% early Friday morning; not an official Treasury close. Treat as approximate."
+        "change": "down about 3 bp Friday",
+        "observed": "December 11, 2026 (single end-of-day snapshot; no fresh print this weekend)",
+        "note": "Approximate, not an official Treasury close."
       },
       {
         "label": "FOMC",
         "value": "4.00%-4.25%",
-        "change": "Next decision Wednesday, January 27, 2027 (46 days); 25 bp hike priced about 71%-80%",
-        "observed": "CME FedWatch-based readings cited December 11, 2026",
-        "note": "Trackers disagree; Friday's Fed speakers did nothing to lower the odds."
+        "change": "Next decision Wednesday, January 27, 2027 (45 days); 25 bp hike last priced about 71%-80%",
+        "observed": "CME FedWatch-based readings cited December 11, 2026; no verified weekend update",
+        "note": "PPI Tuesday and retail sales Wednesday are the next inputs."
       }
     ],
     "public_day_context": {
-      "date_label": "Saturday, December 12, 2026",
-      "weather": "No fresh forecast could be verified this morning. As of Friday's forecast, Saturday should be sunny, dry and cool behind the front, with rain and storms most likely Monday night into Tuesday and another front around Wednesday, December 16. Check NWS Miami before you plan anything outdoors.",
-      "public_event": "Heat host the Knicks tonight at Kaseya Center (ABC). Panthers at Detroit, 7 p.m. Dolphins host the Bears Sunday at 1 p.m."
+      "date_label": "Sunday, December 13, 2026",
+      "weather": "Warm, with storms later: NWS forecast (issued December 12) calls for a high near 83 and a 30% chance of showers and thunderstorms after 4 p.m., rising to 50% overnight. A stronger front brings widespread rain and storms Monday night into Tuesday, possibly heavy, then cooler, drier air by midweek. Check NWS Miami before plans.",
+      "public_event": "Dolphins host the Bears at 1 p.m. (CBS) at Hard Rock Stadium. G20 leaders arrive for the Doral summit December 14-15; expect closures around Doral, the Turnpike and NW 36th/41st Street through Tuesday."
     },
     "what_changed": [
       {
-        "id": "wc-2026-12-12-eisenkot-oil",
+        "id": "wc-2026-12-13-hormuz-mines",
         "thread_id": "thread-iran-hormuz-crisis",
-        "change_type": "improved",
-        "title": "Israel changes prime ministers, and Brent falls to its lowest since August",
-        "previous_state": "Hormuz talks were stalled and Brent was near $90 on December 9, held down by a forecast surplus.",
-        "current_state": "Eisenkot replaced Netanyahu on December 10 and Brent fell about 6% to about $84.77 on December 11.",
-        "why_it_matters": "The war premium is fading even though nothing has changed at the strait, and that takes some pressure off the inflation numbers the Fed is watching.",
-        "confidence": "medium",
+        "change_type": "watch",
+        "title": "Iran claims three tankers hit mines; no confirmation",
+        "previous_state": "Brent fell about 6% to near $84.77 on December 11 as traders read Eisenkot's arrival as de-escalation.",
+        "current_state": "On December 13 the IRGC Navy claimed three tankers struck mines and burned since Saturday night; CENTCOM denied a similar set of claims on December 7-8.",
+        "why_it_matters": "It tests whether Friday's oil relief holds on Monday, a day before PPI.",
+        "confidence": "low",
         "source": {
-          "publisher": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+          "publisher": "The Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/article-917989"
         }
       },
       {
-        "id": "wc-2026-12-12-fed-speakers",
-        "thread_id": "thread-fed-rate-path",
+        "id": "wc-2026-12-13-heat",
+        "thread_id": "thread-heat-giannis-era",
         "change_type": "advanced",
-        "title": "Fed officials shrug off the selloff and talk up more hikes",
-        "previous_state": "In-line CPI on December 10 left January hike odds at roughly 71%-80%.",
-        "current_state": "On December 11 Cook (per reports), Goolsbee and Waller argued for more tightening and Barkin for a slower pace; odds unchanged in that range.",
-        "why_it_matters": "The Fed is not going to soften its path because stocks had one bad day.",
-        "confidence": "medium",
-        "source": {
-          "publisher": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
-        }
-      },
-      {
-        "id": "wc-2026-12-12-friday-bounce",
-        "thread_id": "thread-ai-regulation-selloff",
-        "change_type": "improved",
-        "title": "A partial bounce: S&P 500 +0.28%, Nasdaq +1.09%",
-        "previous_state": "The S&P 500 fell 2.91% to 7,046.57 on December 10, with nearly 95% of members down.",
-        "current_state": "Chip stocks led a modest rebound on December 11 (S&P 7,066.17, Nasdaq 23,587.96) while the Dow slipped 0.31%; the S&P lost about 3.2% on the week.",
-        "why_it_matters": "Friday recovered about a tenth of Thursday's losses, and it was not a broad rally.",
+        "title": "Heat beat the Knicks 104-98 for a tenth straight home win",
+        "previous_state": "15-8, hosting New York on Saturday night.",
+        "current_state": "16-8 after Antetokounmpo's 23 and 16 and a late 3 held off a 30-21 Knicks fourth quarter.",
+        "why_it_matters": "Thirteen wins in fifteen; the Clippers are next, on December 18.",
         "confidence": "high",
         "source": {
-          "publisher": "AP via The Herald-Review",
-          "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php"
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/article/knicks-fall-to-heat-for-sixth-loss-in-7-games-as-comeback-attempt-fizzles-out-042757194.html"
         }
       },
       {
-        "id": "wc-2026-12-12-nasdaq-100",
-        "thread_id": "thread-anthropic-ipo",
+        "id": "wc-2026-12-13-panthers",
+        "thread_id": "thread-panthers-2026-27-season",
+        "change_type": "advanced",
+        "title": "Panthers win in a shootout after losing a three-goal lead",
+        "previous_state": "19-10-3, Markstrom on seven straight wins, at Detroit Saturday.",
+        "current_state": "20-10-3 after a 5-4 shootout win; Lundell scored the only shootout goal and Markstrom won an eighth straight.",
+        "why_it_matters": "Two points either way, but late-game defending is now a pattern worth watching.",
+        "confidence": "high",
+        "source": {
+          "publisher": "NHL.com",
+          "url": "https://www.nhl.com/news/florida-panthers-detroit-red-wings-game-recap-december-12-2026"
+        }
+      },
+      {
+        "id": "wc-2026-12-13-g20",
+        "thread_id": "thread-g20-miami-summit",
         "change_type": "new",
-        "title": "Anthropic confirmed for the Nasdaq-100; CoreWeave removed",
-        "previous_state": "Anthropic's Fast Entry was announced December 3; the rest of the annual reshuffle was pending.",
-        "current_state": "Nasdaq named five additions and five removals on December 11, CoreWeave among the removals, effective before the open December 21.",
-        "why_it_matters": "Index funds will buy Anthropic and sell CoreWeave at the same time, a week after the AI-financing scare.",
-        "confidence": "high",
+        "title": "G20 at Doral Monday and Tuesday, with Xi confirmed",
+        "previous_state": "Not tracked in this edition.",
+        "current_state": "Leaders meet December 14-15; Xi is confirmed with a Trump meeting expected, and countywide closures run through December 16.",
+        "why_it_matters": "Monday's commute and the next chapter of US-China trade both run through Doral this week.",
+        "confidence": "medium",
         "source": {
-          "publisher": "GlobeNewswire (Nasdaq)",
-          "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
-        }
-      },
-      {
-        "id": "wc-2026-12-12-seaquarium",
-        "thread_id": "thread-seaquarium-marina-redevelopment",
-        "change_type": "advanced",
-        "title": "Seaquarium hearing held; ruling within about a week, injunction unlikely",
-        "previous_state": "Judge Lopez was due to hear the injunction request and motions to dismiss on December 11.",
-        "current_state": "He heard them, said an injunction is unlikely, and expects to rule within about a week.",
-        "why_it_matters": "Without an injunction, the county can sign before the December 30 close.",
-        "confidence": "high",
-        "source": {
-          "publisher": "WLRN",
-          "url": "https://www.wlrn.org/environment/2026-12-11/will-voters-get-a-say-in-a-new-seaquarium-a-judge-says-hell-decide-next-week"
+          "publisher": "Miami-Dade County",
+          "url": "https://www.miamidade.gov/g20/"
         }
       }
     ],
     "themes": [
       {
-        "id": "theme-eisenkot-oil",
+        "id": "theme-hormuz-mine-claims",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Netanyahu is out, and oil drops 6%",
-        "importance": 0.88,
-        "thesis": "A change of government in Israel did more for oil prices in a day than weeks of stalled Hormuz talks.",
-        "synthesis": "Gadi Eisenkot, a former army chief, was sworn in as prime minister late Thursday after his minority government won a 58-50 Knesset vote, ending Netanyahu's tenure. In November he said Iran posed no immediate threat requiring military action. On Friday Brent fell about 6% to roughly $84.77, its lowest since August, as traders bet on de-escalation; reports also cited another House war-powers vote and softer demand.",
-        "new_today": "Brent's lowest settlement since August, a day after the swearing-in. Nothing has changed at the strait itself.",
-        "why_it_matters": "Oil was the inflation input the Fed kept pointing to. A falling war premium helps the headline numbers and Miami gas prices, but Brent is still well above its pre-war level of about $72, and energy stocks led Friday's laggards.",
+        "title": "Oil's calm week meets a Sunday claim from the strait",
+        "importance": 0.86,
+        "thesis": "The week priced in peace because Israel changed governments; Iran spent Sunday morning claiming the strait is still a minefield.",
+        "synthesis": "Brent fell about 6% on Friday to near $84.77, its lowest since August, after Gadi Eisenkot replaced Netanyahu and the House passed a 213-208 war-powers resolution. On Sunday the IRGC Navy said three tankers struck mines and caught fire since Saturday night, one in the eastern strait and two north of Ghannam Island. There is no independent confirmation, and CENTCOM dismissed a similar round of claims a week ago as disinformation.",
+        "new_today": "The IRGC's claim of three mine strikes since Saturday night. It is unverified, and it is the first test of Friday's de-escalation trade.",
+        "why_it_matters": "If Monday's open believes the claim, part of Friday's oil relief goes away before Tuesday's PPI, which is exactly the inflation input the Fed has been leaning on. Miami gas prices follow Brent with a lag.",
         "thread_id": "thread-iran-hormuz-crisis",
-        "confidence": "medium",
+        "confidence": "low",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "The Times of Israel",
-            "headline": "Gadi Eisenkot sworn in as Israel's 15th prime minister, ousting Netanyahu",
-            "url": "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/"
+            "publisher": "The Jerusalem Post",
+            "headline": "Iran says three tankers hit naval mines in Strait of Hormuz",
+            "url": "https://www.jpost.com/middle-east/article-917989"
           },
           {
-            "role": "analysis",
-            "publisher": "Al Jazeera",
-            "headline": "Netanyahu out, Eisenkot in: What changes for Iran?",
-            "url": "https://www.aljazeera.com/news/2026/12/10/netanyahu-out-eisenkot-in-what-changes-for-iran"
+            "role": "counterpoint",
+            "publisher": "The Mary Sue",
+            "headline": "Is the Strait of Hormuz clear of naval mines? US and Iranian claims explained",
+            "url": "https://www.themarysue.com/us-says-the-main-strait-of-hormuz-shipping-routes-are-clear-of-mines-but-17-tankers-were-attacked-in-the-waterway-in-november/"
           },
           {
             "role": "background",
-            "publisher": "CNBC",
-            "headline": "Who is Gadi Eisenkot, Israel's new prime minister?",
-            "url": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "3News (Reuters-based)",
-            "headline": "Oil falls 6% to its lowest since August as Iran tensions ease",
-            "url": "https://3news.com/business/economy/oil-price-lowest-since-august"
+            "publisher": "Yahoo Finance",
+            "headline": "Gadi Eisenkot's rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
+            "url": "https://finance.yahoo.com/energy/articles/gadi-eisenkot-rise-power-israel-181500869.html"
           }
         ]
       },
       {
-        "id": "theme-fed-hawks-friday",
+        "id": "theme-week-in-markets",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "The Fed watched a 3% drop and kept talking about hikes",
-        "importance": 0.82,
-        "thesis": "Friday's Fed speakers made clear that one bad day for stocks will not soften the path.",
-        "synthesis": "Chicago's Austan Goolsbee said inflation may be getting worse, naming services and costs tied to the AI buildout. Christopher Waller pressed for more hikes, and Lisa Cook was reported saying at least two or three more are in order. Richmond's Tom Barkin preferred a slow, steady pace. None of them seemed moved by Thursday's selloff, and stocks gave back part of a morning rally.",
-        "new_today": "Four officials in one day, all pointing the same way. Goolsbee and Barkin vote on January 27.",
-        "why_it_matters": "Two or three more hikes would put the funds rate near 5% in 2027. For CRE that means refinancing math gets worse before it gets better, and the 10-year near 4.9% keeps cap rates under pressure.",
-        "thread_id": "thread-fed-rate-path",
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "CNBC",
-            "headline": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-            "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
-          },
-          {
-            "role": "analysis",
-            "publisher": "The Spokesman-Review",
-            "headline": "Fed policymakers express concerns about inflation path",
-            "url": "https://www.spokesman.com/stories/2026/dec/11/fed-policymakers-express-concerns-about-inflation-/"
-          }
-        ]
-      },
-      {
-        "id": "theme-seaquarium-lease",
-        "affinity": "morning",
-        "topic": "miami",
-        "topic_label": "Miami Life & Culture",
-        "title": "Seaquarium: the judge will rule next week, and probably won't stop the lease",
-        "importance": 0.74,
-        "thesis": "The referendum lawsuit survives for now, but the judge signaled he will not freeze the deal.",
-        "synthesis": "Judge Peter Lopez heard the injunction request and the county's and Terra's motions to dismiss on Friday. He said he is unlikely to order an injunction and expects to rule within about a week. Plaintiffs Gregory Frankel and Aaron Stauber argue that the Seaquarium's charter exemption from referendums does not reach the bay bottom the new marina needs.",
-        "new_today": "The hearing happened. The ruling did not, and the injunction looks unlikely.",
-        "why_it_matters": "Without an injunction, the mayor can sign before the December 30 close. The live question becomes whether the dismissal motion ends the referendum fight or leaves it running alongside a signed 99-year lease on Virginia Key.",
-        "thread_id": "thread-seaquarium-marina-redevelopment",
+        "title": "A hike, a 3% day, and a 3% week",
+        "importance": 0.84,
+        "thesis": "The Fed raised rates and promised more, the AI-financing scare broke a calm tape, and the S&P 500 gave back about 3.2% for the week.",
+        "synthesis": "The FOMC hiked 12-0 to 4.00%-4.25% on December 9 and penciled in 4.6% by end-2027. Thursday's 2.91% drop, on AI financing fears after Nscale paused its Anthropic campus, did most of the damage; Friday recovered only a sliver. The S&P 500 closed at 7,066.17 and the Nasdaq at 23,587.96. This week brings PPI on Tuesday, retail sales on Wednesday and Michigan sentiment on Friday.",
+        "new_today": "Weekly tallies: S&P 500 down about 3.2% from 7,297.07; Nasdaq Composite down about 2.5%. Tuesday's PPI is the next data point, forecast at -0.2% headline and +0.2% core.",
+        "why_it_matters": "The 10-year near 4.9% and a Fed still leaning toward hikes is the backdrop for every CRE refinancing you look at in January. A soft PPI would be the first data point this month that argues with the dots.",
+        "thread_id": "thread-ai-regulation-selloff",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "WLRN",
-            "headline": "Will voters get a say in a new Seaquarium? A judge says he'll decide next week",
-            "url": "https://www.wlrn.org/environment/2026-12-11/will-voters-get-a-say-in-a-new-seaquarium-a-judge-says-hell-decide-next-week"
+            "publisher": "AP via The Herald-Review",
+            "headline": "How major US stock indexes fared Friday, 12/11/2026",
+            "url": "https://www.theheraldreview.com/business/article/how-major-us-stock-indexes-fared-friday-12-11-2026-22576930.php"
+          },
+          {
+            "role": "analysis",
+            "publisher": "CNBC",
+            "headline": "Chicago Fed President Goolsbee worries that inflation is getting worse",
+            "url": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html"
+          },
+          {
+            "role": "background",
+            "publisher": "Atrani Capital (Substack)",
+            "headline": "Week #50: Market Update for December 7-11, 2026",
+            "url": "https://atranicapital.substack.com/p/week-50-market-update-for-december-618"
+          }
+        ]
+      },
+      {
+        "id": "theme-anthropic-lockup-index",
+        "affinity": "morning",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "Anthropic: shares unlock Tuesday, index buyers arrive the next Monday",
+        "importance": 0.72,
+        "thesis": "Anthropic gets new supply on December 15 and forced index demand on December 21, and the order matters.",
+        "synthesis": "Up to about 303 million shares, roughly 27% of the IPO float, become sellable from 6 a.m. ET Tuesday, according to secondary summaries of the prospectus lockup schedule; employees were already released at the November 19 debut. Six days later the stock joins the Nasdaq-100, as CoreWeave leaves. Further tranches run into February.",
+        "new_today": "The size and timing of Tuesday's release, now widely reported ahead of the week.",
+        "why_it_matters": "It is the cleanest live case of the AI trade's split: a buyer of compute getting index money while a seller of compute loses it, with insiders able to sell in between. The figures come from secondary sites; the prospectus is the authority.",
+        "thread_id": "thread-anthropic-ipo",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "GlobeNewswire (Nasdaq)",
+            "headline": "Nasdaq announces annual reconstitution of the Nasdaq-100 Index",
+            "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+          },
+          {
+            "role": "analysis",
+            "publisher": "Crypto Briefing",
+            "headline": "Anthropic's first major lock-up expiration arrives December 15",
+            "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/"
+          }
+        ]
+      },
+      {
+        "id": "theme-g20-doral",
+        "affinity": "morning",
+        "topic": "miami",
+        "topic_label": "Miami Life & Culture",
+        "title": "The G20 comes to Doral, and the Turnpike closes for it",
+        "importance": 0.8,
+        "thesis": "For two days, the world's biggest economies meet on a golf resort off NW 36th Street, and the county reorganizes around the motorcades.",
+        "synthesis": "Leaders meet at Trump National Doral Monday and Tuesday, December 14-15. China's embassy confirms Xi Jinping, who is in the US December 13-16, with a Trump meeting expected; Carney, Takaichi, Sheinbaum and Macron are listed, Russia is sending Lavrov, and South Africa was not invited. The stated agenda is deregulation, growth and securing energy supply. Miami-Dade warns of closures December 10-16, with staged closures along about 70 miles of the Turnpike Monday.",
+        "new_today": "Xi's attendance is confirmed and Monday's Turnpike and NW 41st Street closures are scheduled.",
+        "why_it_matters": "Practical: Doral, the airport, downtown and Metrobus all slow down Monday and Tuesday, so plan around the Turnpike and NW 36th/41st Street. Substantive: a Trump-Xi meeting four weeks before the January 10 truce expiry, with Section 301 tariffs pending, is the market-relevant part.",
+        "thread_id": "thread-g20-miami-summit",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Miami-Dade County",
+            "headline": "G20 Leaders' Summit: Prepare for Countywide Traffic Impacts & Detours, Dec. 10-16",
+            "url": "https://www.miamidade.gov/g20/"
           },
           {
             "role": "local_perspective",
-            "publisher": "Local 10",
-            "headline": "Judge weighs whether Miami Seaquarium redevelopment lease should go to voters",
-            "url": "https://www.local10.com/news/local/2026/12/11/judge-weighs-whether-miami-seaquarium-redevelopment-lease-should-go-to-voters/"
+            "publisher": "NBC 6 Miami",
+            "headline": "All G20 Summit traffic impacts: See the road closures in Miami",
+            "url": "https://www.nbcmiami.com/g20-miami/all-g20-summit-traffic-impacts-see-the-road-closures-detours-in-south-florida/3898002/"
+          },
+          {
+            "role": "background",
+            "publisher": "Fox 8 (Gray)",
+            "headline": "G20 Summit in Miami: Who is attending and what is on the agenda",
+            "url": "https://www.fox8live.com/2026/12/11/see-who-is-attending-g20-summit-trump-is-hosting-miami/"
           }
         ]
       },
@@ -244,141 +264,174 @@
         "affinity": "morning",
         "topic": "sports",
         "topic_label": "Miami Sports",
-        "title": "Knicks tonight, Panthers in Detroit, Bears tomorrow",
-        "importance": 0.66,
-        "thesis": "A full weekend, and only one of the three games looks hard to call.",
-        "synthesis": "The Heat (15-8) host the Knicks tonight at Kaseya Center on ABC, listed at 8:30 p.m. (one listing says 9:30), two nights after beating Cleveland by 50. The Panthers, on Jacob Markstrom's seven-game winning streak, play at Detroit at 7 p.m. The 1-11 Dolphins host the 10-2 Bears Sunday at 1 p.m. in throwbacks. The Hurricanes have a week before Texas Tech.",
-        "new_today": "Schedule only; no games since Thursday.",
-        "why_it_matters": "Knicks at home is the first real test of the Heat with Giannis back. The Dolphins game is about the draft order more than the standings.",
-        "thread_id": "thread-heat-giannis-era",
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "NBA.com",
-            "headline": "Knicks vs. Heat, December 12, 2026",
-            "url": "https://www.nba.com/heat/game/0022600345-knicks-vs-heat-miami-fl-12-12-2026"
-          },
-          {
-            "role": "background",
-            "publisher": "Fubo News",
-            "headline": "Panthers vs. Red Wings: Where to Watch, TV Channel and Time (Dec. 12)",
-            "url": "https://fubo.tv/news/nhl/florida-panthers-vs-detroit-red-wings-where-to-watch-december-12-2026"
-          },
-          {
-            "role": "background",
-            "publisher": "NHL.com",
-            "headline": "Verhaeghe scores late, Panthers shut out Penguins",
-            "url": "https://www.nhl.com/news/pittsburgh-penguins-florida-panthers-game-recap-december-10-2026"
-          }
-        ]
-      },
-      {
-        "id": "theme-ai-financing-week",
-        "affinity": "evening",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "Anthropic joins the Nasdaq-100 as CoreWeave leaves it",
+        "title": "Heat hold, Panthers survive, Dolphins host the Bears",
         "importance": 0.78,
-        "thesis": "The week's two AI stories came from the same industry: the company buying compute gets into the index, and one of the companies selling it gets dropped.",
-        "synthesis": "Nasdaq's annual reshuffle, announced Friday, adds Anthropic, GM, Hilton, Kimberly-Clark and Medline before the open on December 21 and removes CoreWeave among five others. Meanwhile Nscale, which signed about $100 billion in AI deals, is still looking for the financing to restart the West Virginia campus meant for Anthropic. It says the money should close in the first quarter, and talks with Nvidia over a credit backstop are not finished. Chip stocks bounced Friday, but nothing about the financing has been settled.",
-        "new_today": "CoreWeave's removal from the Nasdaq-100, and CNBC's account of how Nscale's commitments got ahead of its funding.",
-        "why_it_matters": "This is the CRE story inside the AI story: long leases to an investment-grade tenant are worth only as much as the builder's ability to finance the building. Worth a slower read tonight.",
-        "thread_id": "thread-ai-credit-stress",
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "analysis",
-            "publisher": "CNBC",
-            "headline": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it's scrambling for financing",
-            "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "GlobeNewswire (Nasdaq)",
-            "headline": "Nasdaq Announces Annual Reconstitution of the Nasdaq-100 Index",
-            "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
-          }
-        ]
-      },
-      {
-        "id": "theme-carson-nobel-lecture",
-        "affinity": "evening",
-        "topic": "living",
-        "topic_label": "Art of Living",
-        "title": "Anne Carson's Nobel lecture is about one small Greek word",
-        "importance": 0.64,
-        "thesis": "This year's Nobel lecture in literature is about how a person can become a category.",
-        "synthesis": "Anne Carson, the Canadian poet and classicist who won the 2026 prize, gave her lecture, 'Kinds of Who', on December 7. She starts from the Greek word 'tis', which can turn a person into 'whoever'. At its center is Achilles and the Trojan prince Lykaon, whom Achilles once ransomed as a person and later kills as a category. It ends on one of Homer's similes, with two ducks on a calm sea. The full text is free on the Nobel site.",
-        "new_today": "Not news this morning. The prizes were handed out in Stockholm on Thursday, and the lecture is a good thing to read this weekend.",
-        "why_it_matters": "A week of index moves and personnel changes is a week of thinking in categories. Carson's lecture is about what that costs, and it takes about as long to read as a long lunch.",
-        "thread_id": null,
+        "thesis": "A good Saturday for the winter teams, and a long Sunday afternoon in prospect for the football one.",
+        "synthesis": "The Heat beat the Knicks 104-98, Antetokounmpo with 23 and 16 and a late 3 after a 15-point lead shrank in the fourth; Miami is 16-8 with ten straight home wins. The Panthers let a three-goal lead slip in Detroit, then won 5-4 in a shootout on Lundell's goal, Markstrom's eighth straight win. The 1-11 Dolphins host the 10-2 Bears at 1 p.m., with McCord expected to start.",
+        "new_today": "Heat 104-98 over New York (16-8); Panthers 5-4 SO at Detroit (20-10-3); McCord reportedly starting today.",
+        "why_it_matters": "The Heat's home record is now a real thing. The Canes' playoff game against Texas Tech is Saturday at Hard Rock, 7:30 p.m.",
+        "thread_id": "thread-heat-giannis-era",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "The Nobel Prize",
-            "headline": "Anne Carson, Nobel Prize lecture: Kinds of Who",
-            "url": "https://www.nobelprize.org/prizes/literature/2026/carson/lecture/"
+            "publisher": "Yahoo Sports",
+            "headline": "Knicks fall to Heat for sixth loss in 7 games as comeback attempt fizzles out",
+            "url": "https://sports.yahoo.com/nba/article/knicks-fall-to-heat-for-sixth-loss-in-7-games-as-comeback-attempt-fizzles-out-042757194.html"
           },
           {
-            "role": "analysis",
-            "publisher": "Ara (English edition)",
-            "headline": "A great hero and two ducks star in Anne Carson's Nobel Prize speech",
-            "url": "https://en.ara.cat/culture/great-hero-and-two-ducks-star-in-anne-carson-s-nobel-prize-speech_1_5936164.html"
+            "role": "primary_reporting",
+            "publisher": "NHL.com",
+            "headline": "Panthers recover, top slumping Red Wings in shootout",
+            "url": "https://www.nhl.com/news/florida-panthers-detroit-red-wings-game-recap-december-12-2026"
+          },
+          {
+            "role": "background",
+            "publisher": "Miami Dolphins",
+            "headline": "Injury Report: Week 14 Dolphins vs Bears",
+            "url": "https://www.miamidolphins.com/news/injury-report-week-14-dolphins-vs-bears"
+          }
+        ]
+      },
+      {
+        "id": "theme-cre-december-maturities",
+        "affinity": "evening",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "December's maturity wall, read slowly",
+        "importance": 0.74,
+        "thesis": "Delinquencies are improving on paper, but most of this month's maturing CMBS still can't refinance without new equity.",
+        "synthesis": "Trepp counts $4.88 billion of private-label CMBS hitting hard maturity in December across 124 loans, 62% already with a special servicer. Sized at a 1.35x DSCR and 6.39%-7.06% rates, 47 loans holding 58.7% of the balance cannot refinance at current size; closing the gap takes about $829 million of new equity. Office is the largest slice at $1.33 billion, 76% in special servicing, with a $341.8 million gap.",
+        "new_today": "The December cohort numbers, measured at November 20 rates, before the December 9 hike.",
+        "why_it_matters": "This is your desk. Rates set before the hike already left most of the balance short, so January quotes will be tighter still, and the 2027 wall is larger. The equity gap is where pref and rescue capital gets priced.",
+        "thread_id": "thread-cre-capital-markets-2026",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "CRE Daily (Trepp data)",
+            "headline": "$4.88B of CMBS Hits Hard Maturity in December",
+            "url": "https://www.credaily.com/briefs/4-88b-of-cmbs-hits-hard-maturity-in-december/"
+          },
+          {
+            "role": "background",
+            "publisher": "CRE Daily (Trepp data)",
+            "headline": "Office Refinancing Gap: 75% of Class A Loans Need Equity",
+            "url": "https://www.credaily.com/briefs/office-refinancing-gap-75-of-class-a-loans-need-equity/"
+          }
+        ]
+      },
+      {
+        "id": "theme-doral-swamp-to-summit",
+        "affinity": "evening",
+        "topic": "miami",
+        "topic_label": "Miami Life & Culture",
+        "title": "Doral was a $49,000 swamp named for a marriage",
+        "importance": 0.58,
+        "thesis": "Before Doral was a city or a summit venue, it was two names joined together on a piece of wet land.",
+        "synthesis": "In the late 1950s Alfred and Doris Kaskel bought about 2,400 acres of swampland west of the airport for roughly $49,000, meaning to build a golf course and hotel. The club opened in 1962 under a name made from the first letters of their names, Dor and Al, and in its second year hosted the first Doral Open. The city that grew around it was incorporated in 2003.",
+        "new_today": "Nothing new; it is a slower way into the week's local story.",
+        "why_it_matters": "It is a Miami development story in miniature: cheap land, one bet, a road grid that followed, and a resort big enough to host heads of state. The city's own history page is a short, pleasant read.",
+        "thread_id": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "role": "background",
+            "publisher": "City of Doral",
+            "headline": "Doral History",
+            "url": "https://www.cityofdoral.com/about/doral-history"
+          },
+          {
+            "role": "background",
+            "publisher": "Community Newspapers",
+            "headline": "From Swampland to the Booming City of Doral",
+            "url": "https://communitynewspapers.com/?p=323092"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-12-12",
-      "title": "Street Haunting: A London Adventure",
-      "creator": "Virginia Woolf (The Yale Review, October 1927)",
+      "id": "rh-2026-12-13",
+      "title": "In Praise of Idleness",
+      "creator": "Bertrand Russell (Harper's Magazine, October 1932)",
       "format": "essay",
-      "minutes": 25,
-      "why": "Woolf leaves the house on a winter evening, between tea and dinner, to buy a pencil, and the errand turns into an essay about how walking a city lets you briefly be other people. After a week of watching screens, this is a good Saturday read, best before a walk of your own.",
-      "url": "https://scalar.lehigh.edu/virginia-woolfs-essays-and-short-fiction-a-collection-/street-haunting-a-london-adventure-1927",
+      "minutes": 30,
+      "why": "Russell argues, partly as a joke and mostly not, that the belief in work as a virtue does real harm, and that a four-hour day would leave room for the things that make a civilization worth having. After a week of hikes, lockups and growth agendas, a Sunday is the right day to take his argument seriously, slowly and without checking the futures.",
+      "url": "https://humanum.arts.cuhk.edu.hk/humftp/Faculty/kwan_tw/E-text/Russell/praise.htm",
       "related_interest": "living"
     },
     "beautiful_thing": {
-      "id": "bt-2026-12-12",
-      "title": "Detroit Industry Murals",
-      "creator": "Diego Rivera",
-      "era": "1932-1933",
-      "body": "Rivera painted 27 fresco panels around the inner courtyard of the Detroit Institute of Arts, now called Rivera Court. The museum's director, William Valentiner, commissioned them, and Edsel Ford paid for them. Rivera worked mostly from Ford's River Rouge plant, but the walls also show Detroit's medical, pharmaceutical and chemical industries, and he considered the cycle the finest work of his life. Notice how the two big walls of the assembly line are packed with workers and machines, while above them giant reclining figures hold the raw materials of steel. Then find the vaccination panel, which clergy condemned in 1933 as blasphemous. The Panthers play a few miles away tonight.",
-      "url": "https://dia.org/riveracourt",
+      "id": "bt-2026-12-13",
+      "title": "América Invertida (Inverted America)",
+      "creator": "Joaquín Torres-García",
+      "era": "1943",
+      "body": "A small pen-and-ink drawing of South America upside down, the southern tip at the top. Torres-García made it in Montevideo the same year he founded his Taller Torres-García, the workshop later called the Escuela del Sur, to argue that the south should take its bearings from itself rather than from Europe: 'our north is the South.' Notice how little it takes. The continent is barely altered, only turned, and a line marks the equator, yet the familiar shape suddenly reads as new. It has become an icon in Uruguay. In a week when the world's leaders meet in Doral, it is a reminder that who sits at the top of a map is a choice.",
+      "url": "https://smarthistory.org/?p=1759",
       "image": null,
-      "alt": "Diego Rivera's Detroit Industry frescoes covering the walls of Rivera Court at the Detroit Institute of Arts."
+      "alt": "Joaquín Torres-García's 1943 ink drawing of South America shown upside down, with the southern tip at the top of the page."
     },
-    "noticing_prompt": "Rivera spent eight months painting the work of strangers. Today, while you're off, notice one person at work, behind a ventanita, on a ferry or at a lifeguard stand, and one practiced movement of theirs they don't know anyone saw.",
+    "noticing_prompt": "Torres-García turned a familiar map around and it looked new. Today, look at one place you pass every week, a corner, a storefront, your own street, from the other direction, and find one thing you have never seen there.",
     "daily_puzzle": {
-      "id": "dp-2026-12-12",
-      "type": "math",
-      "prompt": "On Saturday morning you bike from Brickell to Key Biscayne at 12 mph. Tired, you ride back the same way at 6 mph. What was your average speed for the whole round trip?",
-      "hint": "Average speed is total distance divided by total time, and the slow leg takes longer.",
-      "solution": "8 mph.",
-      "explanation": "Call each leg d miles. The trip out takes d/12 hours and the trip back d/6, for a total of 3d/12 = d/4 hours. Total distance 2d divided by d/4 is 8 mph, not the 9 you get by averaging the two speeds, because you spend twice as long at the slower one."
+      "id": "dp-2026-12-13",
+      "type": "riddle",
+      "prompt": "Forward, I am heavy. Backward, I am not. What am I?",
+      "hint": "Read the second sentence as literally as you can, then try spelling a heavy word backward.",
+      "solution": "A TON.",
+      "explanation": "A ton is heavy, and 'ton' spelled backward is 'not', so backward it literally is 'not'."
     },
     "evening_unwind": {
-      "id": "eu-2026-12-12",
+      "id": "eu-2026-12-13",
       "evening_quote": {
-        "text": "Hold every hour in your grasp. Lay hold of to-day's task, and you will not need to depend so much upon to-morrow's. While we are postponing, life speeds by.",
-        "attribution": "Seneca",
-        "source": "Letters to Lucilius, 1.2 (Richard Gummere translation)"
+        "text": "Seek not that the things which happen should happen as you wish; but wish the things which happen to be as they are, and you will have a tranquil flow of life.",
+        "attribution": "Epictetus",
+        "source": "Enchiridion, 8 (George Long translation)"
       },
-      "evening_prompt": "This week's stories all ended in 'next': a ruling next week, financing next quarter, a hike next month. What did you have hold of today that wasn't waiting on any of them?"
+      "evening_prompt": "This week a selloff, a vote in Jerusalem and a claim from the strait all moved prices you could not touch; which of them did you spend thought on today that you could have simply let happen?"
     },
     "reading_queue": [
       {
         "title": "The Radical Reasons Why You Dream of Making Things by Hand",
         "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
-        "verdict": "weekend",
-        "reason": "Saved September 3 for a weekend, and it's the weekend. It pairs well with Rivera's assembly-line walls."
+        "verdict": "still_valuable",
+        "reason": "Saved September 3 and offered most weekends since. It pairs naturally with Russell tonight; if it slides again, it may be time to decide whether you still want it."
       }
     ],
     "quote": {
-      "text": "No one perhaps has ever felt passionately towards a lead pencil.",
-      "attribution": "Virginia Woolf, 'Street Haunting: A London Adventure' (1927)"
+      "text": "I want to say, in all seriousness, that a great deal of harm is being done in the modern world by belief in the virtuousness of work, and that the road to happiness and prosperity lies in an organised diminution of work.",
+      "attribution": "Bertrand Russell, 'In Praise of Idleness' (1932)"
+    },
+    "weekly_review": {
+      "what_mattered": "Money got more expensive and the AI trade got a financing problem. The Fed hiked on Wednesday and signaled more, Nscale's paused campus turned Thursday into a 3% day, and the S&P 500 lost about 3.2% on the week. Israel's change of government took the war premium out of oil, and Iran is already testing that. At home, the Seaquarium lease passed and its court challenge looks likely to fail, and the G20 arrives in Doral.",
+      "three_developments": [
+        {
+          "title": "The Fed hiked and kept talking",
+          "detail": "A 12-0 hike to 4.00%-4.25% on December 9, dots at 4.6% for end-2027, in-line CPI, then Cook, Goolsbee and Waller arguing for more even after the selloff. January hike odds sit around 71%-80%."
+        },
+        {
+          "title": "AI financing became the story",
+          "detail": "Nscale paused its Anthropic-anchored West Virginia campus for lack of money, the S&P fell 2.91% on December 10, and Nasdaq dropped CoreWeave from the Nasdaq-100 while adding Anthropic, effective December 21."
+        },
+        {
+          "title": "Netanyahu out, oil down",
+          "detail": "Gadi Eisenkot took office December 10 and Brent fell about 6% to near $84.77, its lowest since August. The strait itself did not change, and Sunday's unverified IRGC mine claims are a reminder of that."
+        }
+      ],
+      "starred": "No stars, saves or dismisses came through the app this week, so the edition is still steering by your standing interests rather than fresh signals.",
+      "momentum": "All four interests are level at baseline for another week; nothing moved them. Markets carried the front page because the week demanded it. Miami Life gained ground on the strength of the Seaquarium vote and the summit. Sports had a good week (Heat 16-8, Panthers 20-10-3, Canes into the playoff) except for the Dolphins. Art of Living held its evening slot every day.",
+      "threads_to_carry_forward": [
+        "thread-iran-hormuz-crisis",
+        "thread-fed-rate-path",
+        "thread-anthropic-ipo",
+        "thread-ai-credit-stress",
+        "thread-cre-capital-markets-2026",
+        "thread-g20-miami-summit",
+        "thread-seaquarium-marina-redevelopment",
+        "thread-hurricanes-fall-camp"
+      ],
+      "reading_list_triage": "Still one item: the Aeon essay on making things by hand, saved September 3. It is not superseded and it suits a Sunday, but it has now been offered on many weekends. Read it tonight after Russell, or mark it done and let it go; either is a fine answer.",
+      "weekend_rabbit_hole_id": "rh-2026-12-13",
+      "reflection_question": "This week a 3% drop, a new prime minister and a claim from the strait each changed how markets priced the future in a single day. What did you decide this week that you would still decide the same way if none of those had happened?",
+      "learning_summary": "No feedback arrived from the app this week, so your interest weights stayed level and nothing was learned from taps. One story was opened today (the G20 at Doral), and the Red Sea story was marked dormant after two quiet weeks. Several sites could not be opened directly from the cloud run, so some figures rest on search summaries and are marked as reported or approximate."
     }
   },
   "threads": [
@@ -387,9 +440,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-12",
-      "updates": 134,
-      "current_state": "Israel has a new prime minister: Gadi Eisenkot's minority government won a 58-50 confidence vote on December 10, sending Netanyahu into opposition. Oil read it as de-escalation: Brent fell about 6% to about $84.77 on December 11, the lowest since August (WTI near $77), still above the roughly $72 pre-war level. The House reportedly passed another war-powers resolution December 10; the Senate has rejected earlier ones. No change reported at Hormuz itself.",
+      "last_updated": "2026-12-13",
+      "updates": 135,
+      "current_state": "Brent ended the week near $84.77 (December 11), lowest since August, after Gadi Eisenkot replaced Netanyahu on December 10 and the House passed a 213-208 war-powers resolution. On December 13 the IRGC claimed three more tankers hit mines since Saturday night; no independent confirmation, and CENTCOM denied a similar round of claims a week earlier. Monday's oil open is the first test of whether the market believes it.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1060,6 +1113,11 @@
           "date": "2026-12-12",
           "summary": "Gadi Eisenkot sworn in as Israel's prime minister late December 10 after a 58-50 Knesset vote, ending Netanyahu's tenure; he had said in November that Iran posed no immediate threat requiring military action. Reports say the House again passed an Iran war-powers resolution December 10 (roll call 354; tally not independently confirmed). Brent fell about 6% on December 11 to about $84.77, its lowest settlement since August.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "IRGC Navy claims three tankers struck naval mines and caught fire in the Strait of Hormuz from Saturday night, December 12, into Sunday (one in the eastern strait, two north of Ghannam Island on routes Iran calls unauthorized). Unverified; CENTCOM called similar claims on December 7-8 'IRGC disinformation' and says main routes are clear.",
+          "change_type": "watch"
         }
       ]
     },
@@ -1068,9 +1126,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "updates": 130,
-      "current_state": "Range 4.00%-4.25% after the December 9 hike; dots point to 4.6% by end-2027. November CPI in line (core +0.2% m/m, 2.9% y/y). On December 11 Cook, Goolsbee and Waller all argued for more tightening, Barkin for a slower pace; Goolsbee and Barkin vote in 2027. January 27, 2027 hike odds about 71%-80% depending on tracker. 10-year about 4.88% on December 11 (single snapshot; about 4.93% early that morning).",
+      "current_state": "Range 4.00%-4.25% after the December 9 hike; dots point to 4.6% by end-2027. November CPI in line (core +0.2% m/m, 2.9% y/y). Cook, Goolsbee and Waller argued for more tightening on December 11. January 27, 2027 hike odds last read about 71%-80% (December 11). This week: PPI Tuesday, December 15; retail sales and industrial production Wednesday; Michigan sentiment Friday.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2060,9 +2118,9 @@
       "title": "Heat: the Giannis era begins",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-11",
-      "updates": 44,
-      "current_state": "15-8 after a 139-89 home win over Cleveland on December 10. Host the Knicks Saturday, December 12 at Kaseya Center (8:30 p.m. ET on ABC per NBA listing; one listing says 9:30); next, the Clippers on December 18.",
+      "last_updated": "2026-12-13",
+      "updates": 45,
+      "current_state": "16-8 after a 104-98 home win over New York on December 12, the tenth straight win at Kaseya Center and 13 of the last 15. Next: the Clippers on December 18.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2278,6 +2336,11 @@
           "date": "2026-12-11",
           "summary": "Giannis returns; Heat rout Cleveland 139-89 to reach 15-8.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "Beat the Knicks 104-98 at home on December 12: Antetokounmpo 23 points and 16 rebounds (one recap says 17) with a late 3-pointer; Brunson 24 on 26 shots. Miami led by 15 after three and held off a 30-21 fourth quarter. 16-8, tenth straight home win.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -2286,9 +2349,9 @@
       "title": "Dolphins rebuild under Hafley",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-11",
-      "updates": 92,
-      "current_state": "1-11 on six straight losses. Host the 10-2 Bears Sunday, December 13, 1 p.m. (CBS) in 1966 throwbacks; Hafley had not named a starter as of the last reports. Week 15 at Green Bay, December 20.",
+      "last_updated": "2026-12-13",
+      "updates": 93,
+      "current_state": "1-11 on six straight losses. Host the 10-2 Bears today, Sunday, December 13, 1 p.m. (CBS); McCord expected to start with Willis questionable (groin) per the final injury report. Week 15 at Green Bay, December 20.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2749,6 +2812,11 @@
           "date": "2026-12-07",
           "summary": "Lost 41-10 at Denver on December 6, a sixth straight loss. Bo Nix went 23 of 27 for 258 yards and three touchdowns; Kyle McCord was 15 of 25 for 162 yards and was sacked four times, with the only Miami touchdown a 33-yard fourth-quarter throw to rookie Chris Bell.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "Kyle McCord expected to start against Chicago on December 13 (per Ian Rapoport via Heavy); Malik Willis, back at practice after IR, was officially questionable (groin) on the final report. Jared Wayne out; Ollie Gordon II, Austin Jackson and Trey Moore doubtful.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -2757,9 +2825,9 @@
       "title": "Miami Hurricanes: the Mensah era and a second playoff run",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-13",
       "updates": 54,
-      "current_state": "No. 7 seed hosting No. 10 Texas Tech in the CFP first round at Hard Rock Stadium, Saturday, December 19, 7:30 p.m. ET (opened about a 6.5-point favorite); winner meets No. 2 Utah in the Fiesta Bowl.",
+      "current_state": "No. 7 seed (some outlets list No. 6) hosting Texas Tech in the CFP first round at Hard Rock Stadium, Saturday, December 19, 7:30 p.m. ET (TNT/truTV/HBO Max); Miami opened about a 6.5-point favorite, total 64.5. Winner meets No. 2 Utah in the Fiesta Bowl.",
       "timeline": [
         {
           "date": "2026-08-14",
@@ -3190,9 +3258,9 @@
       "title": "2026 CRE capital markets under pressure",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-11",
-      "updates": 66,
-      "current_state": "Trepp November: overall CMBS delinquency 7.73%, office 11.87%, improvement driven by resolutions. After the December 9 hike lenders still compete for clean deals (Bisnow), but Trepp sees a nearly $19B office and apartment refinancing gap over 12 months; some deals are being pushed to 2027. The 3% equity drop on December 10 adds pressure on the equity side.",
+      "last_updated": "2026-12-13",
+      "updates": 67,
+      "current_state": "Trepp November: overall CMBS delinquency 7.73%, office 11.87%, improving on resolutions. But December's $4.88B hard-maturity cohort shows 58.7% of balance unable to refinance at current size, needing about $829M of new equity (office: $1.33B, 76% in special servicing). 2026 hard maturities total about $76.6B; roughly 20%+ of outstanding CMBS matures in 2027.",
       "timeline": [
         {
           "date": "2026-07-24",
@@ -3528,6 +3596,11 @@
           "date": "2026-12-04",
           "summary": "Trepp November: overall CMBS delinquency 7.73% (-14 bp, second monthly decline); office 11.87% (-46 bp from 12.33%), as resolutions outpaced new delinquencies. Roughly 20%+ of outstanding CMBS matures in 2027.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "Trepp (via CRE Daily): $4.88B of private-label CMBS hits hard maturity in December across 124 loans; 47 loans ($2.86B, 58.7%) cannot refinance at current size at a 1.35x DSCR and 6.39%-7.06% rates, a combined $829.4M equity gap. Office is the largest slice at $1.33B, 76% already in special servicing, with a $341.8M gap.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -3795,9 +3868,9 @@
       "title": "Panthers' 2026-27 season takes shape",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-11",
-      "updates": 49,
-      "current_state": "19-10-3 after a 2-0 home shutout of Pittsburgh on December 10; Markstrom has won seven straight. At Detroit (10-17-3 per one preview) Saturday, December 12, 7 p.m. ET.",
+      "last_updated": "2026-12-13",
+      "updates": 50,
+      "current_state": "20-10-3 after a 5-4 shootout win at Detroit on December 12; Markstrom has won eight straight starts. The third-period collapse (a three-goal lead gone) is the thing to watch.",
       "timeline": [
         {
           "date": "2026-08-22",
@@ -4043,6 +4116,11 @@
           "date": "2026-12-11",
           "summary": "2-0 shutout of Pittsburgh; Markstrom wins a seventh straight.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "Beat Detroit 5-4 in a shootout on December 12 after blowing a three-goal lead (Detroit tied it in the final two minutes); Lundell scored the only shootout goal, Forsling had a goal and two assists, Markstrom (34 saves per NHL.com) won his eighth straight. 20-10-3.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -4313,9 +4391,9 @@
       "id": "thread-houthi-red-sea-control",
       "title": "Houthi capture of Yemen's Red Sea coast and the Bab el-Mandeb strait",
       "topic": "markets",
-      "status": "active",
-      "last_updated": "2026-12-01",
-      "updates": 15,
+      "status": "dormant",
+      "last_updated": "2026-12-13",
+      "updates": 16,
       "current_state": "Active again as of November 29: coalition strikes on Ras Isa (five targets) and about 19 Houthi missile and drone sites (counts vary by report); Houthis claim hits on Jeddah port and Saudi gas and military targets, which Saudi authorities have not confirmed, and urge workers and ships to leave Saudi Red Sea ports. Matters because the Red Sea route (Yanbu, the East-West pipeline) is Saudi Arabia's way around Hormuz. As of November 30, The National reports the Houthis warning that Jeddah and all Saudi Red Sea ports will be targeted; Saudi Arabia says it intercepted missiles aimed at Riyadh and the Eastern Province.",
       "timeline": [
         {
@@ -4392,6 +4470,11 @@
           "date": "2026-11-30",
           "summary": "Reactivated: the Saudi-led coalition warned civilians to evacuate, then struck Yemen's Ras Isa fuel port and about 19 missile and drone targets on November 29; the Houthis claim strikes on Jeddah port and Saudi gas and military sites (unconfirmed) and tell shipping to leave Saudi Red Sea ports. Coalition says it intercepted three ballistic missiles aimed at Riyadh and the Eastern Province.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "Marked dormant: no new Red Sea reporting found since November 30; Gulf shipping risk continues in the Iran-Hormuz thread.",
+          "change_type": "watch"
         }
       ]
     },
@@ -4525,9 +4608,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-12",
+      "last_updated": "2026-12-13",
       "updates": 31,
-      "current_state": "S&P 500 closed the week at 7,066.17 (+0.28% Friday, about -3.2% on the week) after Thursday's 2.91% drop; the Nasdaq rose 1.09% Friday to 23,587.96 on a chip bounce while the Dow slipped 0.31%. Energy lagged as oil fell 6%.",
+      "current_state": "S&P 500 ended the week of December 7-11 at 7,066.17, down about 3.2% (from 7,297.07), after Thursday's 2.91% drop and Friday's 0.28% bounce; the Nasdaq Composite closed at 23,587.96, down about 2.5% on the week. Next tests: PPI Tuesday and the Anthropic share release the same day.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -4812,9 +4895,9 @@
       "title": "Anthropic's IPO",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-12",
-      "updates": 18,
-      "current_state": "Joins the Nasdaq-100 before the open on Monday, December 21 (confirmed December 11; Fast Entry announced December 3), alongside GM, Hilton, Kimberly-Clark and Medline; CoreWeave is among the five removed. The reported December 15 lockup release is next. The Nscale pause touches its compute supply, not its listing.",
+      "last_updated": "2026-12-13",
+      "updates": 19,
+      "current_state": "First major lockup release Tuesday, December 15 (up to about 303M shares, per secondary reports of the prospectus schedule), then Nasdaq-100 entry before the open Monday, December 21, alongside GM, Hilton, Kimberly-Clark and Medline, with CoreWeave removed. Supply arrives the week before index demand.",
       "timeline": [
         {
           "date": "2026-11-14",
@@ -4905,6 +4988,11 @@
           "date": "2026-12-12",
           "summary": "Nasdaq's December 11 reconstitution confirms Anthropic among five Nasdaq-100 additions (with GM, Hilton, Kimberly-Clark, Medline), effective before the open on December 21; Anthropic's place was first announced December 3 under Fast Entry rules.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-13",
+          "summary": "Up to about 303 million shares (174M Class A, 129M Class N) become eligible to sell from 6 a.m. ET Tuesday, December 15, roughly 27% of the 1.127 billion IPO shares, per secondary market reports summarizing the prospectus schedule; later tranches run into February 2027.",
+          "change_type": "watch"
         }
       ]
     },
@@ -4996,6 +5084,22 @@
           "change_type": "new"
         }
       ]
+    },
+    {
+      "id": "thread-g20-miami-summit",
+      "title": "G20 leaders summit at Doral",
+      "topic": "miami",
+      "status": "emerging",
+      "last_updated": "2026-12-13",
+      "updates": 1,
+      "current_state": "Leaders meet at Trump National Doral Monday-Tuesday, December 14-15. Xi Jinping confirmed by China's embassy (US visit December 13-16), with a Trump meeting expected; Carney, Takaichi, Sheinbaum and Macron listed; Russia sending Lavrov; South Africa not invited. Agenda: deregulation, growth and energy supply. Countywide closures December 10-16, including staged closures along about 70 miles of the Turnpike Monday.",
+      "timeline": [
+        {
+          "date": "2026-12-13",
+          "summary": "Opened on the eve of the December 14-15 Doral summit: Xi confirmed, closures under way across Miami-Dade, Turnpike closures Monday for motorcades.",
+          "change_type": "new"
+        }
+      ]
     }
   ],
   "topic_filters": [
@@ -5017,7 +5121,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-12-12T09:30:00-05:00",
+    "content_freshness": "2026-12-13T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
