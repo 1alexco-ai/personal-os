@@ -1,158 +1,202 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-12-14",
-    "date": "2026-12-14",
+    "id": "2026-12-15",
+    "date": "2026-12-15",
     "type": "weekday",
-    "generated_at": "2026-12-14T09:30:00-05:00",
+    "generated_at": "2026-12-15T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
       "greeting": "Good morning",
       "body_paragraphs": [
-        "Good morning. Monday, December 14.",
-        "The week opens with two kinds of claim. Overnight the IRGC said five tankers hit mines in the strait; CENTCOM said, flatly, that no ship has ever hit one in the recognized lanes. Brent rose about 1% anyway. That is what a market with no cushion looks like: it pays a little for a story the US military calls false.",
-        "At home, the G20 opens at Doral this morning, and the meeting that matters is Tuesday's dinner between Trump and Xi. Officials are already calling it a stocktaking with nothing to announce. The realistic best case is an extension of a truce that expires January 10, while the Section 301 tariffs keep moving toward hearings.",
-        "Tuesday is crowded for markets too: the first large Anthropic unlock at 6 a.m., PPI at 8:30, with a January hike already priced near 77%. Futures are higher this morning, which tells you little.",
-        "The Dolphins lost 29-23 to the Bears but played their best game in weeks; McCord threw for 315. The Panthers are in Philadelphia tonight.",
-        "Worth your attention: whether Tuesday's PPI makes the January hike a certainty. Tonight, Bastiat on what tariffs hide."
+        "Good morning. Tuesday, December 15.",
+        "The S&P 500 gave back Monday's early gains and closed back in a correction, 10.7% below its October record. Oracle's beat after the close has futures up this morning, but it cuts both ways: cloud revenue up 146%, and $30.8 billion of capex in one quarter. That is last week's financing question, written in Oracle's own numbers.",
+        "Three things arrive today. Producer prices at 8:30, with a January hike already priced near 85% by one reading. Anthropic's first big unlock, live since 6 a.m., after Monday's swing from a 4% premarket drop to a gain. And in Doral, the Trump-Xi dinner, after a first day that brought a Christmas ceasefire claim, a Vietnam trade statement and a real chance the summit ends without a joint declaration.",
+        "Iran now claims eight tankers. Brent settled up one cent.",
+        "Giannis had a triple-double in Chicago; the Panthers came back from three down and lost in the eighth round of a shootout. Heavy rain today, a front tonight, a cool Wednesday.",
+        "Worth your attention: PPI first, then whether anyone actually sells. Tonight, Stevenson on the lantern you cannot see."
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-g20-doral",
-          "label": "The G20, and Tuesday's dinner"
+          "target_id": "theme-week-in-markets",
+          "label": "Correction, then PPI"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-week-in-markets",
-          "label": "Tuesday: PPI and the unlock"
+          "target_id": "theme-g20-doral",
+          "label": "Doral, day one"
         },
         {
           "target_type": "rabbit_hole",
-          "target_id": "rh-2026-12-14",
-          "label": "Bastiat, what is not seen"
+          "target_id": "rh-2026-12-15",
+          "label": "The Lantern-Bearers"
         }
       ]
     },
     "market_context": [
       {
         "label": "S&P 500",
-        "value": "7,066.17",
-        "change": "+0.28% Friday; about -3.2% last week",
-        "observed": "Close, Friday, December 11, 2026",
-        "note": "No new close yet; one early report had Dow futures +0.6% Monday morning, December 14."
+        "value": "6,984.58",
+        "change": "-1.15% Monday",
+        "observed": "Close, Monday, December 14, 2026",
+        "note": "10.7% below the October 6 record close of 7,818.93. Futures up roughly 0.5%-0.7% early Tuesday on Oracle, per several premarket reports."
       },
       {
         "label": "Nasdaq Composite",
-        "value": "23,587.96",
-        "change": "+1.09% Friday; about -2.5% last week",
-        "observed": "Close, Friday, December 11, 2026",
-        "note": "Nasdaq-100 futures up about 0.6% early Monday, December 14 (single early report)."
+        "value": "23,308.75",
+        "change": "-1.18% Monday",
+        "observed": "Close, Monday, December 14, 2026",
+        "note": "Chipmakers and the largest tech names led the decline."
       },
       {
         "label": "10-year Treasury",
-        "value": "about 4.90%",
-        "change": "roughly flat vs. December 11",
-        "observed": "Early Monday, December 14, 2026 (one report: 4.903%; a December 11 table shows 4.901%)",
-        "note": "Approximate; yesterday's edition used a 4.88% snapshot, so treat the difference as source noise, not a move."
+        "value": "about 4.86%",
+        "change": "down from about 4.90% Monday morning",
+        "observed": "Close, Monday, December 14, 2026 (single source: 4.859%)",
+        "note": "Approximate; bonds rallied as stocks fell."
       },
       {
         "label": "FOMC",
         "value": "4.00%-4.25%",
-        "change": "Next decision Wednesday, January 27, 2027 (44 days); 25 bp hike priced about 77% on Polymarket",
-        "observed": "Polymarket reading cited December 13, 2026; CME FedWatch-based readings were about 71%-80% on December 11",
-        "note": "PPI Tuesday, retail sales Wednesday."
+        "change": "Next decision Wednesday, January 27, 2027 (43 days); 25 bp hike priced about 85% on CME FedWatch",
+        "observed": "FedWatch figure cited in a December 15 premarket note; Polymarket was about 77% on December 13",
+        "note": "Single-source reading; PPI today at 8:30, retail sales Wednesday."
       },
       {
         "label": "Brent crude",
-        "value": "near $85",
-        "change": "up about 1% in Asian trading Monday",
-        "observed": "Monday morning, December 14, 2026 (Asian session)",
-        "note": "Friday's close is reported between $84.77 and $85.35 depending on source."
+        "value": "$84.78",
+        "change": "+$0.01 Monday",
+        "observed": "Settlement, Monday, December 14, 2026",
+        "note": "Traded as high as about $85.40 intraday before fading."
       }
     ],
     "public_day_context": {
-      "date_label": "Monday, December 14, 2026",
-      "weather": "Stormy start to the week: reports citing NWS Miami put the highest severe-weather risk on Monday, with 1-3 inches of rain widely and isolated totals of 4-6 inches possible through midweek on saturated ground. A cold front clears by Tuesday evening; Wednesday morning lows in the upper 50s to mid 60s depending on source. Check NWS Miami for watches before you drive.",
-      "public_event": "G20 leaders summit at Trump National Doral, December 14-15: staged Turnpike closures for motorcades, Doral schools online, closures countywide through December 16. Panthers at Philadelphia, 7 p.m."
+      "date_label": "Tuesday, December 15, 2026",
+      "weather": "Wet and stormy: Fox Weather has a high near 80 with a 90% chance of rain and about an inch, locally more; NBC6 expects heavy rain and a few strong storms today, with the cold front through early Wednesday and highs struggling to reach the 70s.",
+      "public_event": "G20 day two at Trump National Doral; Trump-Xi dinner this evening; closures countywide through December 16. Panthers at Boston tonight."
     },
     "what_changed": [
       {
-        "id": "wc-2026-12-14-hormuz",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "change_type": "watch",
-        "title": "Iran's claim grows to five tankers; CENTCOM issues a flat denial",
-        "previous_state": "On December 13 the IRGC claimed three tankers had struck mines since Saturday night, unconfirmed.",
-        "current_state": "The IRGC now claims five, with no names or flags; CENTCOM says no ship has hit a mine in the recognized lanes and Brent is up about 1% near $85.",
-        "why_it_matters": "Oil is rising on claims the US military says are false, which tells you how thin the market's cushion is.",
-        "confidence": "medium",
-        "source": {
-          "publisher": "Middle East Eye",
-          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
-        }
-      },
-      {
-        "id": "wc-2026-12-14-g20",
-        "thread_id": "thread-g20-miami-summit",
-        "change_type": "advanced",
-        "title": "Trump-Xi set as a Tuesday dinner, with no announcements expected",
-        "previous_state": "Xi confirmed for the Doral summit, with a Trump meeting expected but unscheduled.",
-        "current_state": "A private dinner Tuesday evening, described as unscripted stocktaking; Trump says the January 10 truce will be extended.",
-        "why_it_matters": "Low expectations make an extension the realistic best case, not a broader deal.",
-        "confidence": "medium",
-        "source": {
-          "publisher": "Dawn",
-          "url": "https://www.dawn.com/news/2051089/trump-xi-seek-trade-truce-extension"
-        }
-      },
-      {
-        "id": "wc-2026-12-14-dolphins",
-        "thread_id": "thread-dolphins-hafley-rebuild",
-        "change_type": "advanced",
-        "title": "Dolphins lose 29-23 to the Bears; McCord throws for 315",
-        "previous_state": "1-11, hosting the 10-2 Bears with McCord expected to start.",
-        "current_state": "1-12 after a 29-23 loss; McCord was 24 of 44 for a career-high 315 yards, one touchdown, no interceptions.",
-        "why_it_matters": "A respectable loss, and a usable audition, in a season now about evaluation.",
+        "id": "wc-2026-12-15-markets",
+        "thread_id": "thread-ai-regulation-selloff",
+        "change_type": "worsened",
+        "title": "The S&P 500 slips back into a correction",
+        "previous_state": "Friday's close was 7,066.17 and futures were up about 0.6% early Monday.",
+        "current_state": "The rally faded and the S&P 500 closed at 6,984.58, down 1.15% and 10.7% below the October 6 record; futures are higher again this morning on Oracle.",
+        "why_it_matters": "It sets up PPI as a test of whether the hike-and-correction story deepens or pauses.",
         "confidence": "high",
         "source": {
-          "publisher": "Local 10 News",
-          "url": "https://www.local10.com/sports/local/2026/12/13/dolphins-fall-to-bears-29-23-in-front-of-sea-of-chicago-fans-at-hard-rock-stadium/"
+          "publisher": "Associated Press via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
+        }
+      },
+      {
+        "id": "wc-2026-12-15-g20",
+        "thread_id": "thread-g20-miami-summit",
+        "change_type": "advanced",
+        "title": "A Christmas ceasefire claim and a Vietnam deal on day one; the declaration is in doubt",
+        "previous_state": "The summit was opening with no announcements expected beyond a Vietnam signing.",
+        "current_state": "Trump said Russia and Ukraine agreed to a December 24-26 ceasefire, signed a Vietnam trade statement, and faces objections that could leave the summit without a joint declaration.",
+        "why_it_matters": "The ceasefire claim is the most consequential thing said in Doral so far, and it rests on Trump's account.",
+        "confidence": "medium",
+        "source": {
+          "publisher": "Associated Press via The Spokesman-Review",
+          "url": "https://www.spokesman.com/stories/2026/dec/14/global-leaders-weigh-trade-deals-war-and-ai-at-tru/"
+        }
+      },
+      {
+        "id": "wc-2026-12-15-hormuz",
+        "thread_id": "thread-iran-hormuz-crisis",
+        "change_type": "watch",
+        "title": "Iran's count rises to eight tankers; Brent settles flat",
+        "previous_state": "The IRGC claimed five tankers and Brent was up about 1% in Asian trading Monday.",
+        "current_state": "Iran claims three more strikes Monday (eight in all), CENTCOM still calls it false, and Brent settled at $84.78, up a cent.",
+        "why_it_matters": "The market has stopped paying for unverified claims.",
+        "confidence": "medium",
+        "source": {
+          "publisher": "Nation Thailand",
+          "url": "https://www.nationthailand.com/news/world/40074640"
+        }
+      },
+      {
+        "id": "wc-2026-12-15-heat",
+        "thread_id": "thread-heat-giannis-era",
+        "change_type": "improved",
+        "title": "Heat win in Chicago on a Giannis triple-double",
+        "previous_state": "16-8 after beating the Knicks on December 12.",
+        "current_state": "17-8 after a 125-120 win at Chicago, with Antetokounmpo at 28-14-10 and Adebayo scoring 30.",
+        "why_it_matters": "Third straight win, but a 24-point lead nearly disappeared.",
+        "confidence": "high",
+        "source": {
+          "publisher": "HoopsHype via Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/heat-defeat-bulls-125-120-040359401.html"
+        }
+      },
+      {
+        "id": "wc-2026-12-15-panthers",
+        "thread_id": "thread-panthers-2026-27-season",
+        "change_type": "worsened",
+        "title": "Panthers rally from 3-0 down, lose in an eight-round shootout",
+        "previous_state": "20-10-3 on a three-game winning streak, playing at Philadelphia Monday.",
+        "current_state": "Lost 4-3 in a shootout at Philadelphia to go 20-10-4; at Boston tonight.",
+        "why_it_matters": "A point salvaged, but the streak ends on the front half of a back-to-back.",
+        "confidence": "high",
+        "source": {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/florida-panthers-philadelphia-flyers-2026121415/"
         }
       }
     ],
     "themes": [
       {
-        "id": "theme-hormuz-mine-claims",
+        "id": "theme-week-in-markets",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Five tankers, says Iran. None, says CENTCOM.",
-        "importance": 0.84,
-        "thesis": "The claims grew overnight and the denial got flatter, and oil split the difference by rising about 1%.",
-        "synthesis": "The IRGC now says five tankers struck mines and caught fire since Saturday night, all on what it calls unauthorised routes, and has offered no vessel names, flags or crew details. CENTCOM answered on Sunday that no ship has ever hit a sea mine in the recognized traffic lanes and that the main routes, cleared earlier this year, remain clear. Brent traded near $85 in Asian hours Monday, up about 1% from Friday's close near its lowest since August.",
-        "new_today": "The claim rose from three tankers to five, and CENTCOM issued a categorical denial rather than a dismissal.",
-        "why_it_matters": "Friday's oil relief was the only good news in a 3% down week; a market that half-believes Iran keeps energy and rate-hike pressure alive into Tuesday's PPI.",
-        "thread_id": "thread-iran-hormuz-crisis",
+        "title": "Back in a correction, and PPI at 8:30",
+        "importance": 0.86,
+        "thesis": "Monday's early rally died and the S&P 500 closed 10.7% below its October record, so this morning's producer prices land on a market already leaning toward a January hike.",
+        "synthesis": "The S&P 500 fell 1.15% to 6,984.58 on Monday, the Nasdaq Composite 1.18% to 23,308.75 and the Dow 494 points to 48,499.55, with chipmakers, the largest tech names and banks doing most of the damage. Bonds caught the bid: the 10-year ended near 4.86% (one source), down from about 4.90% in the morning. Futures are up roughly half a percent before the open on Oracle's beat, with November PPI due at 8:30 (consensus about -0.2% headline, +0.2% core).",
+        "new_today": "The index is back below the 10% correction line for the first time since November 20, and one CME FedWatch reading now puts a January hike near 85%.",
+        "why_it_matters": "A January hike on top of a correction is the rate-and-repricing mix that hits CRE refinancing hardest; a soft PPI is the one thing this week that could loosen it.",
+        "thread_id": "thread-fed-rate-path",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Middle East Eye",
-            "headline": "US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz",
-            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
-          },
-          {
-            "role": "background",
-            "publisher": "Xinhua",
-            "headline": "U.S. denies Iranian claims of 5 oil tankers hitting mines in Hormuz Strait",
-            "url": "https://english.news.cn/20261214/9d86ba828f71408f8c7eee7323fc60a3/c.html"
+            "publisher": "Associated Press via Yahoo Finance",
+            "headline": "How major US stock indexes fared Monday 12/14/2026",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212215163.html"
           },
           {
             "role": "analysis",
-            "publisher": "Quartz",
-            "headline": "Brent crude holds near $90 as supply surplus outweighs Hormuz risks",
-            "url": "https://qz.com/brent-crude-near-90-supply-surplus-hormuz-risks-120826"
+            "publisher": "Yahoo Finance",
+            "headline": "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html"
+          }
+        ]
+      },
+      {
+        "id": "theme-oracle-capex",
+        "affinity": "morning",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "Oracle beats, and spends $30.8 billion doing it",
+        "importance": 0.74,
+        "thesis": "Oracle's quarter answered the demand question for AI cloud and sharpened the financing one.",
+        "synthesis": "Fiscal second-quarter revenue rose 38% to about $22.1 billion against roughly $21.3 billion expected, adjusted EPS was $2.04 against $1.89, and cloud infrastructure revenue rose 146% to $10 billion. Capital spending of $30.8 billion drove free cash flow to about negative $24.4 billion, and the CFO warned of near-term margin pressure; remaining performance obligations of $638 billion were up from a year ago but down from last quarter. The shares rose after hours, by anywhere from under 1% to about 6% depending on when the snapshot was taken.",
+        "new_today": "The first big AI-infrastructure print since last week's selloff, and it is lifting futures this morning.",
+        "why_it_matters": "Last week's drop was about who pays for the data centers; a beat that burns $24 billion in a quarter keeps that question open for lenders and for the credit market Alex watches.",
+        "thread_id": "thread-ai-credit-stress",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Yahoo Finance",
+            "headline": "ORCL pares some after-hours gains on heavy capex, rising debt; CFO warns margins will face near-term pressure",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/orcl-pares-hours-gains-heavy-000750414.html"
           }
         ]
       },
@@ -161,72 +205,88 @@
         "affinity": "morning",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "The G20 opens in Doral; the real meeting is Tuesday's dinner",
+        "title": "Day one in Doral: a Christmas truce claim, a Vietnam deal, a declaration in doubt",
         "importance": 0.82,
-        "thesis": "Two days of summit, one dinner that matters, and officials are already lowering expectations for it.",
-        "synthesis": "Leaders convene at Trump National Doral today and tomorrow. Xi arrived to crowds waving Chinese flags; Lavrov is here and Putin will appear by video. Trump hosts Xi for a private dinner Tuesday evening that a senior official called a fairly unscripted stocktaking, with no announcements expected, even as the US-China truce runs out January 10 and Trump says it will be extended. Protesters are confined to a fenced lot more than a mile away, and Doral schools have gone online.",
-        "new_today": "The Trump-Xi meeting is now set as a Tuesday dinner with expectations explicitly lowered; the summit itself opens this morning.",
-        "why_it_matters": "Your commute today and the tariff calendar for 2027 both run through the same resort off NW 36th Street; the truce date is the one to write down.",
+        "thesis": "The summit produced announcements on the first day and a fight over the final text, which may make Doral the first G20 since 2008 to end without a joint declaration.",
+        "synthesis": "Trump said Russia and Ukraine had agreed to a complete ceasefire from December 24 through 26, after a call with Putin, who addressed the summit by video. Trump and Vietnam's To Lam signed a statement calling their reciprocal trade agreement substantially concluded. The US draft declaration ran into objections, and Lula criticized the exclusion of South Africa with Trump in the room; whether any joint text passes should be clear this afternoon, before tonight's Trump-Xi dinner.",
+        "new_today": "A ceasefire announcement and a trade signing on day one, and reporting that the joint declaration may fail.",
+        "why_it_matters": "For Miami it is another day of closures, through Wednesday; for markets the dinner's likely outcome, an extension of the trade truce that expires January 10, matters more than anything signed in the ballroom.",
         "thread_id": "thread-g20-miami-summit",
         "confidence": "medium",
         "sources": [
           {
             "role": "local_perspective",
-            "publisher": "WLRN",
-            "headline": "Doral enacts strict security for G20, putting off protesters",
-            "url": "https://www.wlrn.org/government-politics/2026-12-10/doral-enacts-strict-security-for-g20-putting-off-protesters"
+            "publisher": "WPLG Local 10",
+            "headline": "G20 in Doral: Zelenskyy's absence looms large as leaders talk AI, trade",
+            "url": "https://www.local10.com/news/local/2026/12/14/g20-in-doral-zelenskyys-absence-looms-large-as-leaders-talk-ai-trade/"
           },
           {
             "role": "primary_reporting",
-            "publisher": "CBS News",
-            "headline": "What to know as Trump prepares to host G20 summit at Doral resort",
-            "url": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/"
+            "publisher": "Associated Press via The Spokesman-Review",
+            "headline": "Global leaders weigh trade deals, war and AI at Trump's Doral resort during G20",
+            "url": "https://www.spokesman.com/stories/2026/dec/14/global-leaders-weigh-trade-deals-war-and-ai-at-tru/"
           },
           {
             "role": "analysis",
-            "publisher": "Dawn",
-            "headline": "Trump, Xi seek trade truce extension",
-            "url": "https://www.dawn.com/news/2051089/trump-xi-seek-trade-truce-extension"
-          },
-          {
-            "role": "background",
-            "publisher": "NBC 6 South Florida",
-            "headline": "G20 summit disruptions across Miami-Dade County: What to expect",
-            "url": "https://www.nbcmiami.com/g20-miami/these-are-the-disruptions-to-expect-across-miami-dade-county-during-g20-summit/3896264/"
+            "publisher": "Kyunghyang Shinmun",
+            "headline": "Lula: G20 'loses its keys in the dark and looks for them under a streetlight'",
+            "url": "https://www.khan.co.kr/en/article/202612151653017/"
           }
         ]
       },
       {
-        "id": "theme-week-in-markets",
+        "id": "theme-anthropic-unlock",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "A bounce in the futures, and a crowded Tuesday",
-        "importance": 0.8,
-        "thesis": "After a 3% down week, Monday starts higher, but Tuesday stacks PPI and the first big Anthropic unlock on the same morning.",
-        "synthesis": "Futures rose early Monday, with Nasdaq-100 futures up about 0.6% in one early report, and the 10-year sits near 4.90%. Tuesday at 6 a.m. ET up to about 303 million Anthropic shares become sellable; at 8:30, November PPI is expected to show a 0.2% headline decline and a 0.2% core rise. Retail sales follow Wednesday, Micron reports later in the week, and Polymarket put a January hike at about 77% on Sunday, up from 53% a week earlier.",
-        "new_today": "Futures open the week higher; hike odds on Polymarket climbed to about 77%.",
-        "why_it_matters": "A hot PPI would harden the January hike that cap rates and refinancing math already assume; the Anthropic supply lands six days before index buyers have to show up.",
-        "thread_id": "thread-fed-rate-path",
+        "title": "The Anthropic gate opened at 6 a.m.",
+        "importance": 0.7,
+        "thesis": "Up to 303 million shares became sellable this morning, after a Monday that swung from a 4% premarket drop to a gain.",
+        "synthesis": "Anthropic fell about 4% premarket on Monday ahead of the release, then reversed to trade up as much as about 6% in the afternoon as analysts started coverage after the quiet period: Cantor Fitzgerald named it a top pick with a $160 target, BMO began at $150 while warning of more volatility from later lockups. The stock joins the Nasdaq-100 before the open on Monday, December 21. Eligible to sell is not the same as sold; today's volume will say how many holders want out.",
+        "new_today": "The unlock is live and sell-side coverage has begun.",
+        "why_it_matters": "It is the largest single test yet of how much AI enthusiasm survives fresh supply, a week after the sector led a 3% drop.",
+        "thread_id": "thread-anthropic-ipo",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Unusual Whales",
-            "headline": "November PPI lands Tuesday as Polymarket prices a January Fed hike at 77%",
-            "url": "https://unusualwhales.com/news/week-ahead-november-ppi-retail-sales-fed-hike-odds-oracle-micron-2026-12-13"
+            "publisher": "Yahoo Finance",
+            "headline": "Anthropic shares fall ahead of Tuesday's IPO lockup expiration",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-fall-ahead-tuesday-133200628.html"
+          },
+          {
+            "role": "analysis",
+            "publisher": "Yahoo Finance",
+            "headline": "Anthropic shares decline ahead of major lockup expiry as BMO initiates coverage with $150 price target",
+            "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-shares-decline-ahead-major-105933720.html"
+          }
+        ]
+      },
+      {
+        "id": "theme-hormuz-mine-claims",
+        "affinity": "morning",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "Eight tankers, says Iran. Brent moves one cent.",
+        "importance": 0.68,
+        "thesis": "The claims kept growing and the oil market stopped paying for them.",
+        "synthesis": "Iran's navy added three more claimed mine strikes on Monday, bringing its count to eight since Saturday night, still with no vessel names, flags or casualty figures; CENTCOM called the claims false and says no ship has hit a mine in the recognized lanes. Brent rose intraday toward $85.40 and then settled at $84.78, up a cent, as expectations of a 2027 supply surplus outweighed the headlines. Flows through the strait are reported near 10.5 million barrels a day this month, down from 11.8 million in November.",
+        "new_today": "The claimed count rose from five to eight, and the market's response went from +1% to flat.",
+        "why_it_matters": "A market that shrugs off unverified claims is calmer, but it also means only a confirmed strike would move it now, and that would move it fast.",
+        "thread_id": "thread-iran-hormuz-crisis",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Nation Thailand",
+            "headline": "Brent holds at US$84.78 on Dec 14 on 2027 surplus outlook",
+            "url": "https://www.nationthailand.com/news/world/40074640"
           },
           {
             "role": "background",
-            "publisher": "Crypto Briefing",
-            "headline": "Anthropic's first major lock-up expiration arrives December 15",
-            "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/"
-          },
-          {
-            "role": "background",
-            "publisher": "Nasdaq (GlobeNewswire)",
-            "headline": "Nasdaq announces annual reconstitution of the Nasdaq-100 index",
-            "url": "https://www.globenewswire.com/news-release/2026/12/12/3420290/6948/en/nasdaq-announces-annual-reconstitution-of-the-nasdaq-100-index.html"
+            "publisher": "Middle East Eye",
+            "headline": "US Centcom refutes IRGC claims that five tankers hit naval mines in Hormuz",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-centcom-refutes-irgc-claims-five-tankers-hit-naval-mines-hormuz-today"
           }
         ]
       },
@@ -235,135 +295,141 @@
         "affinity": "morning",
         "topic": "sports",
         "topic_label": "Miami Sports",
-        "title": "Dolphins lose close, Panthers in Philly, Canes count to Saturday",
+        "title": "Giannis triple-doubles in Chicago; the Panthers lose in round eight",
         "importance": 0.72,
-        "thesis": "The 1-12 team played its best game in weeks and still lost; the winter teams and the Canes carry the week.",
-        "synthesis": "The Bears beat the Dolphins 29-23 at a Hard Rock Stadium full of Chicago fans. Kyle McCord threw for a career-high 315 yards on 24 of 44, with a touchdown to Caleb Douglas and no interceptions, and Miami outgained a team favored by about 16.5. The Panthers play at Philadelphia tonight at 7. The Hurricanes host Texas Tech in the CFP first round Saturday at 7:30, opened as 6.5-point favorites, with Malachi Toney reported back from his ankle issue.",
-        "new_today": "Dolphins fall to 1-12; Panthers' next game is tonight.",
-        "why_it_matters": "McCord's 315 yards is the first real data point for the quarterback question this lost season has to answer; Saturday is the biggest game in town until the Heat's Clippers date on December 18.",
-        "thread_id": "thread-dolphins-hafley-rebuild",
+        "thesis": "The Heat won a game they nearly gave away, and the Panthers nearly won one they had given away.",
+        "synthesis": "Miami beat the Bulls 125-120 at the United Center: Antetokounmpo had 28 points, 14 rebounds and 10 assists, Adebayo scored 30 and hit a late three, and a 24-point lead built on a 47-24 second quarter nearly vanished against Norman Powell's 34. In Philadelphia, the Panthers fell behind 3-0, tied it in the third on goals by Bennett and Jones about two minutes apart, then lost 4-3 when Sean Couturier scored in the eighth round of the shootout. Florida is 20-10-4 and plays in Boston tonight; the Heat are 17-8. The Canes host Texas Tech on Saturday at 7:30 p.m.",
+        "new_today": "Heat to 17-8 with a third straight win; the Panthers' three-game streak ends with a point.",
+        "why_it_matters": "Two good teams showing the same habit from opposite sides: big leads that do not stay big.",
+        "thread_id": "thread-heat-giannis-era",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Local 10 News",
-            "headline": "Dolphins fall to Bears 29-23 in front of sea of Chicago fans at Hard Rock Stadium",
-            "url": "https://www.local10.com/sports/local/2026/12/13/dolphins-fall-to-bears-29-23-in-front-of-sea-of-chicago-fans-at-hard-rock-stadium/"
+            "publisher": "HoopsHype via Yahoo Sports",
+            "headline": "Heat defeat Bulls 125-120 behind 28-point, 14-rebound, 10-assist triple-double for Giannis Antetokounmpo",
+            "url": "https://sports.yahoo.com/nba/articles/heat-defeat-bulls-125-120-040359401.html"
           },
           {
-            "role": "analysis",
-            "publisher": "The Phinsider",
-            "headline": "Bears vs. Dolphins final score, reactions: Miami refuses to go away",
-            "url": "https://www.thephinsider.com/miami-dolphins-scores-results/126028/chicago-bears-vs-miami-dolphins-final-score-winners-losers-reactions-recap-week-14-2026"
+            "role": "primary_reporting",
+            "publisher": "Yahoo Sports",
+            "headline": "Florida Panthers 3 - Philadelphia Flyers 4: final score and box score",
+            "url": "https://sports.yahoo.com/nhl/florida-panthers-philadelphia-flyers-2026121415/"
+          },
+          {
+            "role": "local_perspective",
+            "publisher": "Florida Hockey Now",
+            "headline": "Panthers comeback comes up short in SO loss to Flyers",
+            "url": "https://floridahockeynow.com/philadelphia-flyers-4-florida-panthers-3-8-round-shootout-game-summary-recap-dec-14-2026/"
           },
           {
             "role": "background",
             "publisher": "Sports Illustrated",
-            "headline": "Texas Tech vs. Miami opening odds for College Football Playoff first round",
-            "url": "https://www.si.com/betting/texas-tech-vs-miami-opening-odds-for-college-football-playoff-first-round-miami-favored-to-advance"
+            "headline": "Texas Tech vs. Miami prediction, odds and key players for the College Football Playoff first round",
+            "url": "https://www.si.com/betting/texas-tech-vs-miami-prediction-odds-and-key-players-for-college-football-playoff-first-round-2026"
           }
         ]
       },
       {
-        "id": "theme-g20-at-eighteen",
+        "id": "theme-g20-without-a-sentence",
         "affinity": "evening",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "From a museum in a crisis to a golf resort in a trade war",
-        "importance": 0.62,
-        "thesis": "The G20 was born as an emergency room, and the promise it made on its first night is the one under most strain this week.",
-        "synthesis": "The group began in 1999 as a forum for finance ministers and first met at leaders' level in November 2008, at the National Building Museum in Washington, called to coordinate a response to a financial crisis that had started in the United States. Among its first commitments was a pledge to refrain from new barriers to trade and investment for 12 months, a pledge renewed at summits since. This week's host has proposed Section 301 tariffs on 14 economies and is reported to have narrowed the agenda to a backdrop for one bilateral dinner.",
-        "new_today": "Not news, context: the summit's founding purpose read against what it has become.",
-        "why_it_matters": "Institutions tend to outlive the crisis that made them; asking what this one is for now is a better use of an evening than parsing communiqué language.",
-        "thread_id": "thread-tariffs-section-301",
+        "title": "What a summit is for, if nobody signs the last page",
+        "importance": 0.6,
+        "thesis": "A G20 declaration has always been mostly ritual, and the ritual is the point: it is the one page eighteen years of rivals have managed to agree on every time.",
+        "synthesis": "Reporting from Seoul and Hong Kong says that if no consensus is reached today, the United States as host may issue only a statement in its own name, which would be a first since the leaders' summits began in 2008. Lula's line in the room was that the G20 'loses its keys in the dark and looks for them under a streetlight.' Declarations are rarely binding, but they record what the largest economies will at least say together, and that floor has held through a financial crisis, a pandemic and wars between members.",
+        "new_today": "The first serious reporting that the joint declaration could fail.",
+        "why_it_matters": "Markets do not trade on communiques, but the absence of one is information about how much cooperation is left to fall back on when the next shock arrives.",
+        "thread_id": "thread-g20-miami-summit",
+        "confidence": "low",
+        "sources": [
+          {
+            "role": "analysis",
+            "publisher": "Kyunghyang Shinmun",
+            "headline": "Lula: G20 'loses its keys in the dark and looks for them under a streetlight'; he takes aim at Trump to his face",
+            "url": "https://www.khan.co.kr/en/article/202612151653017/"
+          },
+          {
+            "role": "counterpoint",
+            "publisher": "TimesLIVE",
+            "headline": "Western leaders denounce Putin over Ukraine at Trump's G20",
+            "url": "https://www.timeslive.co.za/news/world/2026-12-15-western-leaders-denounce-putin-over-ukraine-at-trumps-g20/"
+          }
+        ]
+      },
+      {
+        "id": "theme-evenings-already-lengthening",
+        "affinity": "evening",
+        "topic": "living",
+        "topic_label": "Art of Living",
+        "title": "The evenings have already turned",
+        "importance": 0.52,
+        "thesis": "The shortest day is Monday, but at Miami's latitude the earliest sunset is already behind us; the light comes back first at the end of the day.",
+        "synthesis": "The solstice arrives Monday, December 21, at 3:50 p.m. EST. Because solar days run slightly longer than 24 hours around the solstice, solar noon drifts later each day, so the earliest sunset comes before the solstice and the latest sunrise after it. The closer you are to the equator, the earlier the earliest sunset falls: in Miami it came around the start of December, which means the evenings are already gaining while the mornings keep losing into January.",
+        "new_today": "Nothing breaking; a week before the date we mark, the turn has already happened where most people would notice it.",
+        "why_it_matters": "The calendar's turning point and the felt one are different days; noticing the gap is a small lesson in how change arrives before it is announced.",
+        "thread_id": null,
         "confidence": "high",
         "sources": [
           {
             "role": "background",
-            "publisher": "G20 Research Group, University of Toronto",
-            "headline": "2008 Washington Summit",
-            "url": "https://g20.utoronto.ca/summits/2008washington.html"
-          },
-          {
-            "role": "analysis",
-            "publisher": "Council on Foreign Relations",
-            "headline": "What to expect from the G20 summit: a sherpa's view",
-            "url": "https://www.cfr.org/articles/what-to-expect-from-the-g20-summit-a-sherpas-view"
-          },
-          {
-            "role": "analysis",
-            "publisher": "Brookings",
-            "headline": "Global governance breakthrough: the G20 summit and the future agenda",
-            "url": "https://www.brookings.edu/research/global-governance-breakthrough-the-g20-summit-and-the-future-agenda/"
-          }
-        ]
-      },
-      {
-        "id": "theme-long-nights-geminids",
-        "affinity": "evening",
-        "topic": "living",
-        "topic_label": "Art of Living",
-        "title": "A week from the longest night, the sky is still shedding",
-        "importance": 0.5,
-        "thesis": "The Geminids peaked over Sunday night, but stragglers keep coming for days, and the dry air behind Tuesday's front may be the better gift.",
-        "synthesis": "The Geminid shower peaked early Monday, with a thin crescent moon setting a few hours after sunset and leaving dark skies. EarthSky notes that Geminids can still be caught, at lower rates, through about December 25 in a dark sky. The front due Tuesday should clear South Florida by evening and bring cooler, drier air, and the solstice falls on December 21.",
-        "new_today": "Peak night has passed; the useful window is the clear air later this week.",
-        "why_it_matters": "A few minutes looking up from a dark patch of Key Biscayne or the Everglades edge is cheap, unproductive and exactly the point.",
-        "thread_id": null,
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "EarthSky",
-            "headline": "Everything you need to know: Geminid meteor shower",
-            "url": "https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower/"
+            "publisher": "timeanddate.com",
+            "headline": "Why isn't the year's earliest sunset on the winter solstice?",
+            "url": "https://www.timeanddate.com/astronomy/earliest-sunset.html"
           },
           {
             "role": "background",
-            "publisher": "Universe Today",
-            "headline": "From frost to fire: catching the December 2026 Geminid meteors",
-            "url": "https://www.universetoday.com/articles/from-frost-to-fire-catching-the-december-2026-geminid-meteors"
+            "publisher": "U.S. Naval Observatory",
+            "headline": "Sunrise and sunset times near the solstices",
+            "url": "https://aa.usno.navy.mil/faq/rs_solstices"
+          },
+          {
+            "role": "background",
+            "publisher": "FOX 5 New York",
+            "headline": "Winter solstice 2026: exact date and time the shortest day of the year arrives",
+            "url": "https://www.fox5ny.com/news/winter-solstice-2026-exact-date-time-shortest-day-year-arrives"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-12-14",
-      "title": "What Is Seen and What Is Not Seen",
-      "creator": "Frédéric Bastiat (1850; Library of Economics and Liberty edition)",
+      "id": "rh-2026-12-15",
+      "title": "The Lantern-Bearers",
+      "creator": "Robert Louis Stevenson (1888; Project Gutenberg, in 'Across the Plains')",
       "format": "essay",
-      "minutes": 45,
-      "why": "Bastiat's broken window and the dozen parables after it are about one habit: counting the effect you can see and ignoring the one you cannot, from public works to tariffs. With Section 301 tariffs heading to hearings and a trade truce being renegotiated over dinner in Doral this week, it is the right week to read the original rather than the slogan made from it.",
-      "url": "https://www.econlib.org/library/Bastiat/basEss1.html",
-      "related_interest": "markets"
+      "minutes": 30,
+      "why": "Stevenson remembers boys on the Scottish coast walking the autumn dark with tin bull's-eye lanterns buckled under their coats, invisible to anyone who passed, and turns it into an argument that the poetry of any life is hidden from the outside observer. In the darkest week of the year, after a day of summits and share counts that are all surface, it is the right corrective; it is the essay that says 'to miss the joy is to miss all.'",
+      "url": "https://gutenberg.org/files/614/614-h/614-h.htm",
+      "related_interest": "living"
     },
     "beautiful_thing": {
-      "id": "bt-2026-12-14",
-      "title": "The crystal easels at MASP",
-      "creator": "Lina Bo Bardi",
-      "era": "1968 (reinstated 2015)",
-      "body": "When the Museu de Arte de São Paulo opened its building on Avenida Paulista in 1968, Bo Bardi did away with gallery walls. Each painting hung on a sheet of glass set upright in a block of concrete, the whole collection standing in one open hall, with the information about each work placed on the back. The easels were taken down in the 1990s and returned in December 2015, rebuilt by METRO Arquitetos from little more than a sketch. Notice what the arrangement does: you meet a Raphael and a Renoir in the same field of view, with no wall telling you which room you are in, and you see other visitors through the glass behind the paint.",
-      "url": "https://www.archdaily.com/778964/concrete-and-glass-linas-easels-and-a-new-old-way-of-displaying-art",
+      "id": "bt-2026-12-15",
+      "title": "Floating Clouds (Nubes), Aula Magna",
+      "creator": "Alexander Calder, with architect Carlos Raul Villanueva",
+      "era": "1953, Ciudad Universitaria de Caracas",
+      "body": "In the main auditorium of Villanueva's university campus in Caracas, the acoustic baffles are Calder sculptures: large colored panels hung from the ceiling and set along the walls at angles, which Calder sometimes called flying saucers. Acoustic engineer Robert Newman adapted them from Calder's sketches so that they would shape the sound in the hall, and the campus was inscribed as a UNESCO World Heritage site in 2000, with the Aula Magna and its Clouds named among its masterpieces. Notice that nothing in the room separates the art from the engineering: the thing you look at is the thing that lets you hear.",
+      "url": "https://whc.unesco.org/en/list/986/",
       "image": null,
-      "alt": "Paintings mounted on upright glass panels set in concrete blocks, arranged across an open gallery floor at MASP in São Paulo."
+      "alt": "Colored panels of irregular shape suspended above and along the walls of a large modernist auditorium."
     },
-    "noticing_prompt": "Today, when a road is closed or a plan is cancelled for you, notice what you do with the time instead; the detour is the part nobody counts.",
+    "noticing_prompt": "In today's rain, notice what people carry close under a coat or an arm to keep it dry; what someone protects tells you more about them than what they show.",
     "daily_puzzle": {
-      "id": "dp-2026-12-14",
-      "type": "lateral",
-      "prompt": "You have two clocks with ordinary 12-hour dials. One has stopped completely. The other runs, but loses exactly one minute every day. Which clock shows the correct time more often, and roughly how much more often?",
-      "hint": "Ask how long the slow clock must drift before its hands line up with the true time again.",
-      "solution": "The stopped clock. It is right twice a day, while the slow clock is right only once every 720 days, so the stopped clock is right about 1,440 times as often.",
-      "explanation": "To be right again, the slow clock must fall a full 12 hours (720 minutes) behind, which at one minute a day takes 720 days. Lewis Carroll used this puzzle to show that being right often is not the same as being useful."
+      "id": "dp-2026-12-15",
+      "type": "logic",
+      "prompt": "Two clerks work the same marina office. Lena lies all day on Mondays, Tuesdays and Wednesdays and tells the truth on the other days. Uri lies all day on Thursdays, Fridays and Saturdays and tells the truth on the other days. One morning each of them says: 'Yesterday was one of my lying days.' What day is it?",
+      "hint": "For each clerk, find every day on which that sentence could be said: either it is true on a truthful day, or false on a lying day.",
+      "solution": "Thursday.",
+      "explanation": "Lena can say it only on Monday (a lie, since Sunday was truthful) or Thursday (true, since Wednesday was a lying day). Uri can say it only on Thursday (a lie, since Wednesday was truthful) or Sunday (true, since Saturday was a lying day). The only day that works for both is Thursday."
     },
     "evening_unwind": {
-      "id": "eu-2026-12-14",
+      "id": "eu-2026-12-15",
       "evening_quote": {
-        "text": "Let not future things disturb thee, for thou wilt come to them, if it shall be necessary, having with thee the same reason which now thou usest for present things.",
-        "attribution": "Marcus Aurelius",
-        "source": "Meditations, 7.8 (George Long translation)"
+        "text": "Just as the same chain fastens the prisoner and the soldier who guards him, so hope and fear, dissimilar as they are, keep step together; fear follows hope.",
+        "attribution": "Seneca",
+        "source": "Letters to Lucilius, 5.7-8 (Richard Gummere translation)"
       },
-      "evening_prompt": "Half of today's news was about tomorrow, a dinner, a data print, a share unlock; which of them did you rehearse today, and did the rehearsal change anything you could actually do?"
+      "evening_prompt": "Of today's appointed events, a price index at 8:30, a share unlock at 6, a dinner in Doral, which one did you find yourself hoping about, and what fear came along on the same chain?"
     },
     "reading_queue": [
       {
@@ -373,8 +439,8 @@
       }
     ],
     "quote": {
-      "text": "There is only one difference between a bad economist and a good economist: the bad economist confines himself to the visible effect; the good economist takes into account both the effect that can be seen and those effects that must be foreseen.",
-      "attribution": "Frédéric Bastiat, 'What Is Seen and What Is Not Seen' (1850)"
+      "text": "For to miss the joy is to miss all.",
+      "attribution": "Robert Louis Stevenson, 'The Lantern-Bearers' (1888)"
     }
   },
   "threads": [
@@ -383,9 +449,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-14",
-      "updates": 136,
-      "current_state": "Claims and denials are now running in parallel: the IRGC says five tankers hit mines since December 12 (unverified, no names or flags); CENTCOM says the recognized lanes are clear and no ship has hit a mine in them. Brent near $85 Monday morning, up about 1% from Friday's close near $85 (sources differ: $84.77-$85.35), lowest since August. A confirmed strike would be the thing that moves it back toward $90.",
+      "last_updated": "2026-12-15",
+      "updates": 137,
+      "current_state": "Iran claims eight tankers hit mines since December 12 (unverified); CENTCOM says the recognized lanes are clear and the claims are false. Brent settled $84.78 on December 14, flat, near its lowest since August; the market is no longer paying for unconfirmed claims. Flows through the strait about 10.5 mb/d this month, below the prewar ~13.5 mb/d.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1066,6 +1132,11 @@
           "date": "2026-12-14",
           "summary": "IRGC raised its claim to five tankers hitting mines and burning since Saturday night, on 'unauthorised' routes; no vessel names or flags given. CENTCOM said on December 13 that no ship has ever hit a mine in the recognized traffic lanes and that the main routes remain clear. Brent traded near $85, up about 1%, in Asian hours Monday.",
           "change_type": "watch"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "Iran's navy claimed three more tankers hit mines Monday, eight in all since December 12, still with no names, flags or casualties; CENTCOM called the claims false. Brent rose intraday toward $85.40 but settled at $84.78, up $0.01, on 2027 surplus expectations; Hormuz flows reported near 10.5 mb/d in December vs 11.8 mb/d in November.",
+          "change_type": "unchanged"
         }
       ]
     },
@@ -1074,9 +1145,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-14",
-      "updates": 130,
-      "current_state": "Range 4.00%-4.25% after the December 9 hike; dots point to 4.6% by end-2027. Polymarket priced a January 27 hike at about 77% as of December 13 (up from 53% a week earlier); CME-based readings were about 71%-80% on December 11. This week: PPI Tuesday (consensus -0.2% headline, +0.2% core), retail sales Wednesday (consensus flat), Michigan sentiment Friday. 10-year near 4.90%.",
+      "last_updated": "2026-12-15",
+      "updates": 131,
+      "current_state": "Range 4.00%-4.25% after the December 9 hike; dots point to 4.6% by end-2027. January 27 hike priced about 85% per one CME FedWatch reading cited December 15 (Polymarket ~77% on December 13). PPI Tuesday December 15, retail sales Wednesday, Michigan sentiment Friday. 10-year near 4.86% at Monday's close (single source).",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -1727,6 +1798,11 @@
           "date": "2026-12-12",
           "summary": "Fed speakers on December 11 leaned hawkish despite Thursday's 3% equity drop: Cook said at least two or three more hikes are in order (per secondary reports); Goolsbee worried inflation is 'getting worse', citing services and AI-buildout costs; Waller pressed the case for more hikes; Barkin preferred 'slow and steady'. January hike odds about 71%-80%; 10-year about 4.88% (single snapshot).",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "Into Tuesday's PPI (consensus about -0.2% headline, +0.2% core), one CME FedWatch reading put a January 27 hike near 85% (single source; Polymarket ~77% on December 13). 10-year ended Monday near 4.86% as bonds rallied with stocks falling.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -2066,9 +2142,9 @@
       "title": "Heat: the Giannis era begins",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-13",
-      "updates": 45,
-      "current_state": "16-8 after a 104-98 home win over New York on December 12, the tenth straight win at Kaseya Center and 13 of the last 15. Next: the Clippers on December 18.",
+      "last_updated": "2026-12-15",
+      "updates": 46,
+      "current_state": "17-8 after a 125-120 win at Chicago on December 14, third straight win, behind a Giannis triple-double and 30 from Adebayo; the habit to watch is leads that shrink late. Christmas Day vs. Boston.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2289,6 +2365,11 @@
           "date": "2026-12-13",
           "summary": "Beat the Knicks 104-98 at home on December 12: Antetokounmpo 23 points and 16 rebounds (one recap says 17) with a late 3-pointer; Brunson 24 on 26 shots. Miami led by 15 after three and held off a 30-21 fourth quarter. 16-8, tenth straight home win.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "Won 125-120 at Chicago on December 14: Antetokounmpo 28 points, 14 rebounds, 10 assists (triple-double); Adebayo 30 with a late three; Mitchell 14 assists. Miami led by 24 after a 47-24 second quarter before Chicago (Norman Powell 34) rallied. 17-8, third straight win.",
+          "change_type": "improved"
         }
       ]
     },
@@ -2778,7 +2859,7 @@
       "title": "Miami Hurricanes: the Mensah era and a second playoff run",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-15",
       "updates": 54,
       "current_state": "Hosts Texas Tech in the CFP first round at Hard Rock Stadium, Saturday, December 19, 7:30 p.m. ET (TNT/truTV/HBO Max); Miami opened about a 6.5-point favorite, total 64.5; seeding listed variously as No. 6 or No. 7. Malachi Toney is reported back from his ankle issue; previews flag Miami's pass defense (97th in EPA per pass) against Texas Tech's air attack. Winner meets No. 2 Utah in the Fiesta Bowl.",
       "timeline": [
@@ -3211,9 +3292,9 @@
       "title": "2026 CRE capital markets under pressure",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-13",
-      "updates": 67,
-      "current_state": "Trepp November: overall CMBS delinquency 7.73%, office 11.87%, improving on resolutions. But December's $4.88B hard-maturity cohort shows 58.7% of balance unable to refinance at current size, needing about $829M of new equity (office: $1.33B, 76% in special servicing). 2026 hard maturities total about $76.6B; roughly 20%+ of outstanding CMBS matures in 2027.",
+      "last_updated": "2026-12-15",
+      "updates": 68,
+      "current_state": "Trepp November: CMBS delinquency 7.73%, office 11.87%, improving on resolutions; special servicing flat at $71.35B (11.65%). December's $4.88B hard-maturity cohort shows 58.7% of balance unable to refinance at current size (about $829M equity gap). Rates are the constraint: a January hike is now priced near 85% by one reading.",
       "timeline": [
         {
           "date": "2026-07-24",
@@ -3554,6 +3635,11 @@
           "date": "2026-12-13",
           "summary": "Trepp (via CRE Daily): $4.88B of private-label CMBS hits hard maturity in December across 124 loans; 47 loans ($2.86B, 58.7%) cannot refinance at current size at a 1.35x DSCR and 6.39%-7.06% rates, a combined $829.4M equity gap. Office is the largest slice at $1.33B, 76% already in special servicing, with a $341.8M gap.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "Trepp (via CRE Direct, December 11): CMBS special servicing edged up 0.23% in November to $71.35B, about 11.65% of the $612.24B tracked universe. Mall special servicing was 17.16% in October, with distress spreading to well-occupied malls that cannot refinance at current rates.",
+          "change_type": "unchanged"
         }
       ]
     },
@@ -3821,9 +3907,9 @@
       "title": "Panthers' 2026-27 season takes shape",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-14",
-      "updates": 50,
-      "current_state": "20-10-3 after the 5-4 shootout win at Detroit on December 12; Markstrom has won eight straight starts. At Philadelphia tonight, Monday, December 14, 7 p.m. The third-period collapse in Detroit is the thing to watch.",
+      "last_updated": "2026-12-15",
+      "updates": 51,
+      "current_state": "20-10-4 after a 4-3 shootout loss at Philadelphia on December 14 (rallied from 3-0 down). At Boston tonight, Tuesday, December 15, the back half of a back-to-back.",
       "timeline": [
         {
           "date": "2026-08-22",
@@ -4074,6 +4160,11 @@
           "date": "2026-12-13",
           "summary": "Beat Detroit 5-4 in a shootout on December 12 after blowing a three-goal lead (Detroit tied it in the final two minutes); Lundell scored the only shootout goal, Forsling had a goal and two assists, Markstrom (34 saves per NHL.com) won his eighth straight. 20-10-3.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "Lost 4-3 in an eight-round shootout at Philadelphia on December 14 after trailing 3-0; Bennett and Jones scored about two minutes apart in the third to tie, and Couturier won it in round eight. Three-game win streak ends. 20-10-4.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -4561,9 +4652,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-14",
-      "updates": 31,
-      "current_state": "S&P 500 ended the week of December 7-11 at 7,066.17, down about 3.2%; Nasdaq Composite 23,587.96, down about 2.5%. Futures rose early Monday, December 14 (Nasdaq-100 futures +0.6%, Dow futures +0.6%, per one early report). Next tests: PPI and the Anthropic share release Tuesday, Micron's earnings later in the week.",
+      "last_updated": "2026-12-15",
+      "updates": 32,
+      "current_state": "S&P 500 at 6,984.58 after Monday's 1.15% drop, 10.7% below its October 6 record and back in correction; Nasdaq 23,308.75. Futures higher Tuesday morning on Oracle. Next tests: PPI Tuesday, the Anthropic unlock (live December 15), retail sales Wednesday, Micron later in the week.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -4719,6 +4810,11 @@
           "date": "2026-12-12",
           "summary": "Partial bounce December 11: S&P 500 +0.28% to 7,066.17, Nasdaq +1.09% to 23,587.96 on a chip rebound (Broadcom, Micron up more than 6%, per reports), Dow -0.31% to 48,993.88. Hawkish Fed speakers capped the rally. S&P 500 down about 3.2% on the week.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "Monday's early rally faded: S&P 500 -1.15% to 6,984.58 (10.7% below the October 6 record of 7,818.93, back in correction), Nasdaq -1.18% to 23,308.75, Dow -494 to 48,499.55; chipmakers, megacap tech and banks led. Futures up about 0.5%-0.7% early Tuesday on Oracle's beat.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -4848,9 +4944,9 @@
       "title": "Anthropic's IPO",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-14",
-      "updates": 19,
-      "current_state": "First major lockup release tomorrow, Tuesday, December 15, from 6 a.m. ET (up to about 303M shares: 174M Class A, 129M Class N, per secondary reports of the prospectus schedule), then Nasdaq-100 entry before the open Monday, December 21, with CoreWeave removed. Later tranches run into February 2027. Supply arrives the week before index demand.",
+      "last_updated": "2026-12-15",
+      "updates": 20,
+      "current_state": "First major lockup release live from 6 a.m. ET Tuesday, December 15 (up to about 303M shares); stock swung from -4% premarket to a gain on Monday as Cantor ($160) and BMO ($150) initiated coverage. Nasdaq-100 entry before the open Monday, December 21; later tranches from January into February 2027.",
       "timeline": [
         {
           "date": "2026-11-14",
@@ -4946,6 +5042,11 @@
           "date": "2026-12-13",
           "summary": "Up to about 303 million shares (174M Class A, 129M Class N) become eligible to sell from 6 a.m. ET Tuesday, December 15, roughly 27% of the 1.127 billion IPO shares, per secondary market reports summarizing the prospectus schedule; later tranches run into February 2027.",
           "change_type": "watch"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "Shares fell about 4% premarket Monday, December 14, then reversed to trade up as much as about 6% as coverage began after the quiet period (Cantor Fitzgerald overweight, $160 target; BMO $150, warning of volatility from later lockups). Up to about 303M shares became eligible for sale from 6 a.m. ET Tuesday, December 15.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -4954,9 +5055,9 @@
       "title": "AI borrowing and the credit market",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-12",
-      "updates": 3,
-      "current_state": "Nscale's Monarch campus in West Virginia (meant to supply Anthropic under a $45B six-year commitment) is in a phased slowdown pending financing Nscale expects in Q1 2027; no Nvidia backstop signed, IPO pushed to 2027, $1.65B Anyscale deal dropped. CoreWeave leaves the Nasdaq-100 on December 21. Chip stocks bounced December 11, but the financing question is unresolved.",
+      "last_updated": "2026-12-15",
+      "updates": 4,
+      "current_state": "Demand is real and the bill is large: Oracle burned about $24.4B of free cash flow in one quarter on $30.8B of capex while beating estimates. Nscale's Anthropic-anchored West Virginia campus remains in a phased slowdown pending Q1 2027 financing; CoreWeave leaves the Nasdaq-100 on December 21.",
       "timeline": [
         {
           "date": "2026-11-26",
@@ -4971,6 +5072,11 @@
         {
           "date": "2026-12-12",
           "summary": "Nasdaq's annual reconstitution (announced December 11) removes CoreWeave from the Nasdaq-100 effective before the open December 21. Nscale says financing should close in Q1 2027; talks with Nvidia and others over a credit backstop and bridge financing continue, IPO pushed to 2027 (CNBC).",
+          "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "Oracle's fiscal Q2 (reported December 14) beat on revenue ($22.1B, +38%) and EPS ($2.04), with cloud infrastructure +146% to $10B, but capex of $30.8B drove free cash flow to about -$24.4B; the CFO warned of near-term margin pressure and RPO of $638B fell sequentially. Shares rose after hours (reports range from under 1% to about 6%).",
           "change_type": "advanced"
         }
       ]
@@ -5043,9 +5149,9 @@
       "title": "G20 leaders summit at Doral",
       "topic": "miami",
       "status": "active",
-      "last_updated": "2026-12-14",
-      "updates": 2,
-      "current_state": "In session December 14-15 at Trump National Doral. Trump-Xi private dinner Tuesday evening, framed by officials as stocktaking with no announcements expected; truce expires January 10 and Trump says it will be extended. A Vietnam trade agreement signing is expected. Putin by video, Lavrov in person. Closures countywide through December 16; protest zone at 6200 NW 87th Avenue; Doral schools online.",
+      "last_updated": "2026-12-15",
+      "updates": 3,
+      "current_state": "Day two December 15 at Trump National Doral. Day one brought a Trump-announced December 24-26 Russia-Ukraine ceasefire, a Vietnam trade statement, and a fight over the US draft declaration that could leave only a chair's statement. Trump-Xi dinner tonight; a truce extension (expires January 10) is the likely outcome. Closures through December 16.",
       "timeline": [
         {
           "date": "2026-12-13",
@@ -5055,6 +5161,11 @@
         {
           "date": "2026-12-14",
           "summary": "Summit opens at Trump National Doral today. Xi's motorcade arrived to flag-waving crowds; Lavrov is in Miami and Putin will join by video. Trump hosts Xi for a private dinner Tuesday evening that officials call an unscripted stocktaking, with no announcements expected; the US-China truce expires January 10 and Trump says it will be extended. Protesters are confined to a fenced lot at 6200 NW 87th Avenue; Doral schools are online.",
+          "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-15",
+          "summary": "Day one (December 14): Trump said Russia and Ukraine agreed to a complete ceasefire December 24-26 after a call with Putin, who addressed the summit by video; Trump and Vietnam's To Lam signed a statement calling their reciprocal trade agreement substantially concluded. The US draft declaration drew objections, raising the prospect of the first G20 without a joint declaration since 2008 (per Kyunghyang/SCMP reporting); Lula criticized South Africa's exclusion. Outcome expected the afternoon of December 15, before the Trump-Xi dinner.",
           "change_type": "advanced"
         }
       ]
@@ -5079,7 +5190,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-12-14T09:30:00-05:00",
+    "content_freshness": "2026-12-15T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
