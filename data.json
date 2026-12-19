@@ -1,165 +1,151 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-12-18",
-    "date": "2026-12-18",
+    "id": "2026-12-19",
+    "date": "2026-12-19",
     "type": "weekday",
-    "generated_at": "2026-12-18T09:30:00-05:00",
+    "generated_at": "2026-12-19T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
       "greeting": "Good morning",
       "body_paragraphs": [
-        "Good morning. Friday, December 18.",
-        "The correction blinked. The S&P 500 jumped 3.2% to 7,196.60, its second-best day of the year, and the Nasdaq 4.1%. Nvidia did most of the lifting, up about 12%, after Howard Lutnick told senators he did not believe Jensen Huang knew about the chips Megaspeed smuggled into China. Nothing was resolved; a feared outcome simply failed to arrive.",
-        "Underneath, the boom is increasingly financed rather than merely believed. Micron reported a record $63.6 billion quarter and slipped after hours anyway, and Anthropic is reportedly arranging $17 billion of debt to buy Nvidia chips, with Apollo and Blackstone at the table.",
-        "The other markets did not share the cheer. At least eight tankers were hit in a day, Brent rose 4% to $89.66, jobless claims fell to 181,000, and the 10-year climbed to about 4.98%. Oil and a tight labor market are the Fed's whole case for January.",
-        "At home, a judge ruled the Seaquarium marina needs no referendum. The Canes host Texas Tech tomorrow night.",
-        "Worth your attention: the 10-year near 5% is the number your deals live on, whatever Nvidia does."
+        "Good morning. Saturday, December 19.",
+        "The rebound kept going. The S&P 500 rose 1.5% Friday to 7,301.33, its third straight gain, and has now recovered about half its correction in three sessions. Some of Friday was plumbing: the year's last quarterly expiration, a record by most estimates. The more telling trade was the split. Micron fell about 9% after a record quarter because its guidance was merely excellent, while Anthropic rose into Monday's Nasdaq-100 entry, when index funds must buy an estimated $12.7 billion of it. Flows, not earnings, set the week's prices.",
+        "Bonds stayed unimpressed. The 10-year finished near 4.98%, and Brent closed the week near $90, up about 6%, as Iran claimed more tankers struck by mines east of Hormuz. Oil and a tight labor market are why a January hike sits around 80% in the futures. The cost shows up quietly in commercial real estate, where Bisnow reports the refinancing gap now reaches buildings that pay on time.",
+        "Tonight the Canes host Texas Tech in the playoff, and the most important call of the week was made in Amarillo: an appeals court refused to stop Thomas Castellanos from playing. The NCAA's own filing put it plainly; once he plays, it cannot be undone.",
+        "Monday is the solstice. The rabbit hole and the beautiful thing are both about darkness, and both are for this weekend.",
+        "Worth your attention: the sizing test at a 5% base rate, which will shape next year's deals more than any rally."
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-lutnick-nvidia-relief",
-          "label": "Lutnick clears Huang; Nvidia +12%"
+          "target_id": "theme-micron-anthropic-index",
+          "label": "Micron falls on a record; Anthropic joins the index"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-fed-two-track",
-          "label": "The 10-year closes in on 5%"
+          "target_id": "theme-cre-refi-healthy-buildings",
+          "label": "The refi gap reaches healthy buildings"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-seaquarium-ruling",
-          "label": "No vote on the Seaquarium marina"
+          "target_id": "theme-canes-castellanos",
+          "label": "A courtroom sets tonight's Canes game"
         }
       ]
     },
     "market_context": [
       {
         "label": "S&P 500",
-        "value": "7,196.60",
-        "change": "+3.2% (+222.52) Thursday",
-        "observed": "Close, Thursday, December 17, 2026 (AP)",
-        "note": "Second-best day of 2026 per AP; about 8% below the October 6 record of 7,818.93."
+        "value": "7,301.33",
+        "change": "+1.5% (+104.73) Friday",
+        "observed": "Close, Friday, December 18, 2026 (AP)",
+        "note": "Third straight gain; up 6.7% for 2026 and about 6.6% below the October 6 record of 7,818.93."
       },
       {
         "label": "Nasdaq Composite",
-        "value": "24,420.18",
-        "change": "+4.1% (+971.68) Thursday",
-        "observed": "Close, Thursday, December 17, 2026 (AP)",
-        "note": "Nvidia about +12%; Philadelphia semiconductor index about +8.6%."
+        "value": "24,888.18",
+        "change": "+1.9% (+468.00) Friday",
+        "observed": "Close, Friday, December 18, 2026 (AP)",
+        "note": "Micron fell about 9% on guidance; record quarterly options expiration."
       },
       {
         "label": "10-year Treasury",
         "value": "about 4.98%",
-        "change": "up roughly 8-10 bp Thursday",
-        "observed": "Late Thursday, December 17, 2026 (reports range 4.975%-4.994%)",
-        "note": "30-year about 5.37%. Rose with oil and after claims of 181,000."
+        "change": "roughly flat (-1 bp) Friday",
+        "observed": "Close, Friday, December 18, 2026 (CNBC and data aggregators; one lists 4.99%)",
+        "note": "2-year about 4.81%, 30-year about 5.37%; 2s10s about 17 bp."
       },
       {
         "label": "FOMC",
         "value": "4.00%-4.25%",
-        "change": "Next decision Wednesday, January 27, 2027 (40 days); 25 bp hike priced roughly 80% or more",
-        "observed": "Last well-sourced FedWatch reading ~80-82% on December 16; one unverified post-claims report of 88%",
-        "note": "Treat as approximate; claims and oil both point toward a hike."
+        "change": "Next decision Wednesday, January 27, 2027 (39 days); 25 bp hike priced roughly 80%-87%",
+        "observed": "Secondary reports of CME FedWatch, December 16-18, 2026; no direct reading verified this morning",
+        "note": "Approximate. Oil and a 57-year-low claims average both lean toward a hike."
       },
       {
         "label": "Brent crude",
-        "value": "$89.66",
-        "change": "+$3.48 (+4%) Thursday",
-        "observed": "Settlement, Thursday, December 17, 2026 (Reuters)",
-        "note": "WTI $81.51. About $89.54 in early Friday trade."
+        "value": "about $90.01",
+        "change": "+0.4% Friday; about +6% on the week",
+        "observed": "Settlement, Friday, December 18, 2026 (EnergyNow; WSJ reported $90.02)",
+        "note": "WTI $81.25. Biggest weekly gain in two months on tanker attacks."
       }
     ],
     "public_day_context": {
-      "date_label": "Friday, December 18, 2026",
-      "weather": "Not verified this morning: forecast sources could not be reached by this run. Check the NWS Miami forecast before plans.",
-      "public_event": "Quarterly options and futures expiration today; the Nasdaq-100 reconstitution (Anthropic in, CoreWeave out) takes effect before the open Monday. Hurricanes host Texas Tech Saturday 7:30 p.m. at Hard Rock Stadium; Panthers host Calgary Saturday; Dolphins at Green Bay Sunday 1 p.m. Winter solstice Monday."
+      "date_label": "Saturday, December 19, 2026",
+      "weather": "Not verified this morning: forecast sources could not be reached by this run. For reference, a typical December 19 in Miami runs about 80°F by day and 67°F at night (climatology, not a forecast). Check the NWS Miami forecast before tonight's game.",
+      "public_event": "Hurricanes host Texas Tech in the CFP first round tonight, 7:30 p.m. at Hard Rock Stadium; Panthers host Calgary tonight. Dolphins at Green Bay Sunday 1 p.m.; Heat host Sacramento Sunday. Anthropic enters the Nasdaq-100 before Monday's open. Winter solstice Monday, December 21."
     },
     "what_changed": [
       {
-        "id": "wc-2026-12-18-markets",
+        "id": "wc-2026-12-19-markets",
         "thread_id": "thread-ai-regulation-selloff",
         "change_type": "improved",
-        "title": "S&P 500 surges 3.2%",
-        "previous_state": "The index closed at 6,974.08 on December 16, about 10.8% below its record after a narrow 1.2% bounce.",
-        "current_state": "It jumped 3.2% on December 17 to 7,196.60, its second-best day of the year, about 8% below the record.",
-        "why_it_matters": "Two up days do not end a correction, but they change the tone heading into options expiration and the Nasdaq-100 reshuffle.",
+        "title": "A third straight gain for the S&P 500",
+        "previous_state": "The index jumped 3.2% on December 17 to 7,196.60, about 8% below its record.",
+        "current_state": "It rose another 1.5% on December 18 to 7,301.33, about 6.6% below the record, on a record options expiration.",
+        "why_it_matters": "Half the correction is gone in three sessions; Friday's portion owed something to expiry mechanics, so Monday is the cleaner read.",
         "confidence": "high",
         "source": {
-          "publisher": "AP via WPTF",
-          "url": "https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/"
+          "publisher": "AP via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
         }
       },
       {
-        "id": "wc-2026-12-18-nvidia",
-        "thread_id": "thread-nvidia-huang-board",
-        "change_type": "improved",
-        "title": "Lutnick testifies Huang did not know",
-        "previous_state": "Nvidia faced three federal probes and a board inquiry into its CEO's ties to a Megaspeed executive, with no official account of what happened.",
-        "current_state": "Lutnick told senators he does not believe Huang knew of the smuggling and expects the former Megaspeed executive to be charged; Nvidia rose about 12%.",
-        "why_it_matters": "The tail risk to Nvidia's leadership shrank; the investigations themselves did not.",
+        "id": "wc-2026-12-19-micron",
+        "thread_id": "thread-ai-credit-stress",
+        "change_type": "reversed",
+        "title": "Micron's record quarter meets a 9% drop",
+        "previous_state": "Micron reported a record $63.6 billion quarter and slipped modestly after hours.",
+        "current_state": "The stock fell about 9% on December 18 as analysts called its guidance underwhelming and Wells Fargo downgraded it.",
+        "why_it_matters": "The market is now grading AI suppliers on the second derivative, which is how late-cycle trades usually behave.",
         "confidence": "medium",
         "source": {
-          "publisher": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html"
         }
       },
       {
-        "id": "wc-2026-12-18-oil",
+        "id": "wc-2026-12-19-oil",
         "thread_id": "thread-iran-hormuz-crisis",
         "change_type": "worsened",
-        "title": "Brent near $90 on the war's worst tanker day",
-        "previous_state": "Brent settled at $86.18 on December 16 as attacks spread off Iraq and Saudi Arabia.",
-        "current_state": "At least eight tankers were hit in 24 hours and Brent settled at $89.66, up 4%.",
-        "why_it_matters": "Rising oil strengthens the Fed's case for a January hike.",
+        "title": "Brent closes the week above $90",
+        "previous_state": "Brent settled at $89.66 on December 17 after a record eight tankers were struck.",
+        "current_state": "It settled near $90.01 on December 18, up about 6% for the week, as Iran claimed more mine strikes east of the strait.",
+        "why_it_matters": "A $90 week arrives with the Fed already leaning toward a January hike.",
         "confidence": "high",
         "source": {
-          "publisher": "Reuters via Business Recorder",
-          "url": "https://www.brecorder.com/news/40454008/oil-settles-3pc-higher-on-me-tanker-attacks"
+          "publisher": "The National",
+          "url": "https://thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks"
         }
       },
       {
-        "id": "wc-2026-12-18-yields",
-        "thread_id": "thread-fed-rate-path",
-        "change_type": "worsened",
-        "title": "10-year near 4.98% after a 57-year-low claims average",
-        "previous_state": "The 10-year was near 4.87% on December 16 after Williams flagged 2027 tightening.",
-        "current_state": "Claims fell to 181,000 (four-week average lowest since 1969) and the 10-year rose to about 4.98%.",
-        "why_it_matters": "Borrowing costs for real estate moved up on a day stocks rallied.",
-        "confidence": "medium",
+        "id": "wc-2026-12-19-canes",
+        "thread_id": "thread-hurricanes-fall-camp",
+        "change_type": "new",
+        "title": "Texas Tech's quarterback is cleared to play tonight",
+        "previous_state": "Thomas Castellanos had been left ineligible by a Kentucky appeals ruling, with the CFP warning of a forfeit if he played.",
+        "current_state": "A Texas judge granted him a restraining order and the state appeals court refused the NCAA's emergency stay on December 18.",
+        "why_it_matters": "Miami now prepares for Tech's best player, and the result could be relitigated if the NCAA's pending petition succeeds.",
+        "confidence": "high",
         "source": {
-          "publisher": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-lowest-in-more-than-57-years-5092711"
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing"
         }
       },
       {
-        "id": "wc-2026-12-18-seaquarium",
-        "thread_id": "thread-seaquarium-marina-redevelopment",
-        "change_type": "advanced",
-        "title": "Seaquarium marina needs no referendum",
-        "previous_state": "Judge Lopez had heard the injunction request December 11 and signaled he was unlikely to grant it.",
-        "current_state": "He ruled December 17 that the charter exemption covers the plan, denied the injunction and kept the suit alive for an expected appeal.",
-        "why_it_matters": "The lease can proceed toward its December 30 close while the appeal and permits play out.",
+        "id": "wc-2026-12-19-heat",
+        "thread_id": "thread-heat-giannis-era",
+        "change_type": "improved",
+        "title": "Heat beat the Clippers to reach 18-9",
+        "previous_state": "Miami was 17-9 after a loss at Memphis on December 16.",
+        "current_state": "It beat the Clippers 117-106 on December 18 behind 30 points and 14 rebounds from Antetokounmpo.",
+        "why_it_matters": "A routine win, but a needed answer to the Memphis night when Giannis scored 12.",
         "confidence": "high",
         "source": {
-          "publisher": "WLRN",
-          "url": "https://www.wlrn.org/environment/2026-12-17/seaquarium-marina-ruling-lawsuit-vote"
-        }
-      },
-      {
-        "id": "wc-2026-12-18-mlb",
-        "thread_id": "thread-mlb-lockout",
-        "change_type": "advanced",
-        "title": "Lockout talks pause until January",
-        "previous_state": "Talks had resumed December 10 without progress, with another session set for December 17.",
-        "current_state": "The December 17 session skipped the salary cap; the next meeting is expected in January.",
-        "why_it_matters": "Marlins moves stay frozen into 2027, and the calendar pressure toward spring training builds.",
-        "confidence": "high",
-        "source": {
-          "publisher": "AP via KSAT",
-          "url": "https://www.ksat.com/sports/2026/12/17/mlb-union-dont-discuss-key-salary-cap-proposal-in-final-bargaining-of-2026/"
+          "publisher": "AP via ABC News",
+          "url": "https://abcnews.com/Sports/wireStory/antetokounmpo-scores-30-heat-ease-past-banged-clippers-139054765"
         }
       }
     ],
@@ -169,72 +155,66 @@
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "The correction blinks: S&P 500 jumps 3.2%",
-        "importance": 0.9,
-        "thesis": "Thursday's surge was the second-best day of the year, and it rested on relief about Nvidia rather than on any new fundamental.",
-        "synthesis": "The S&P 500 rose 222.52 points to 7,196.60, the Dow 1,057 to 48,973.79 and the Nasdaq 4.1% to 24,420.18. Nvidia gained about 12% after Lutnick's testimony, the semiconductor index roughly 8.6%, and a report that Anthropic wants to borrow $17 billion for Nvidia chips added fuel. The S&P is now about 8% below its October 6 record. Spartan Capital's Peter Cardillo called the move more technical than fundamental, and yields and oil both rose with it.",
-        "new_today": "Two straight up days, the second a 3.2% surge; the index has recovered roughly a third of its drawdown from the October record.",
-        "why_it_matters": "A market this dependent on one stock's legal weather can give it back as fast. For your book the more durable signal is the one that moved against the cheer: long yields rose, not fell.",
+        "title": "Three days, half a correction: the S&P 500 reaches 7,301",
+        "importance": 0.86,
+        "thesis": "The rebound extended into Friday, but a record options expiration did some of the lifting.",
+        "synthesis": "The S&P 500 rose 1.5% to 7,301.33 and the Nasdaq 1.9% to 24,888.18 on December 18, capping what one recap called the best three-day rally since April 2025. The index is now about 6.6% below its October 6 record and up 6.7% for the year. Friday was the year's last quarterly expiration, estimated at a record $7.6 trillion of options, and analysts credited expiry mechanics with part of the move. Nvidia slipped early before recovering, while Micron fell about 9%.",
+        "new_today": "A third straight gain and a 1.5% Friday, on a record expiration.",
+        "why_it_matters": "The equity tape has repaired faster than the rate tape: stocks are near where they were before the correction while the 10-year sits near 4.98%. For real estate, the second number matters more.",
         "thread_id": "thread-ai-regulation-selloff",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "AP via WPTF",
-            "headline": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
-            "url": "https://www.wptf.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/"
+            "publisher": "AP via Yahoo Finance",
+            "headline": "How major US stock indexes fared Friday 12/18/2026",
+            "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html"
+          },
+          {
+            "role": "analysis",
+            "publisher": "Investing.com",
+            "headline": "Wall Street faces record $7.6T options expiration on 'triple witching' Friday",
+            "url": "https://za.investing.com/news/stock-market-news/wall-street-faces-record-76t-options-expiration-on-triple-witching-friday-4636074"
           },
           {
             "role": "background",
-            "publisher": "AP via Yahoo Finance",
-            "headline": "How major US stock indexes fared Thursday 12/17/2026",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "AP via Local 10",
-            "headline": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying",
-            "url": "https://www.local10.com/news/2026/12/17/sp-500-leaps-3-toward-one-of-wall-streets-best-days-of-the-year-as-nvidia-other-ai-stocks-jump/"
+            "publisher": "The Closing Look (Frank Cappelleri)",
+            "headline": "Friday, December 18, 2026",
+            "url": "https://closinglook.substack.com/p/friday-december-18-2026"
           }
         ]
       },
       {
-        "id": "theme-lutnick-nvidia-relief",
+        "id": "theme-micron-anthropic-index",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Lutnick clears Huang, and Nvidia adds about $300 billion",
-        "importance": 0.88,
-        "thesis": "The Commerce Secretary's testimony removed the worst case for Nvidia's chief executive without closing any of the investigations.",
-        "synthesis": "Over three hours before the Senate Banking Committee, Howard Lutnick said smuggled chips were unlikely to have gone 'directly from Nvidia to Megaspeed', that he did not believe Jensen Huang knew of the smuggling, and that he expects former Megaspeed executive Alice Huang to be indicted. He blamed Biden-era rules and, pointedly, Treasury's Bessent and USTR's Greer for delays on restrictions. Senators were openly frustrated; investors were not, and Nvidia rose about 12%. One later report says Deputy Attorney General Todd Blanche knows of no imminent charges against Alice Huang.",
-        "new_today": "The first sworn account from the administration on Megaspeed; it exonerates Huang personally in Lutnick's view and exposes a public rift inside the cabinet over export controls.",
-        "why_it_matters": "Nvidia is the market's single largest weight, so the legal path of one executive now moves index funds, 401(k)s and the cost of AI capital. Relief is not resolution: SEC, DOJ and Commerce probes remain.",
-        "thread_id": "thread-nvidia-huang-board",
+        "title": "Micron is punished for a record; Anthropic is rewarded for a calendar date",
+        "importance": 0.78,
+        "thesis": "In the same session, the market sold the AI boom's best fundamentals and bought its most mechanical catalyst.",
+        "synthesis": "Micron fell about 9% on December 18 after guiding fiscal second-quarter revenue to $66.5-$69.5 billion; Bernstein called parts of the outlook underwhelming and Wells Fargo downgraded the shares, citing peaking memory margins. After the close, Nasdaq confirmed Anthropic joins the Nasdaq-100 before Monday's open under fast-entry rules. J.P. Morgan estimates index funds must buy about $12.7 billion of the stock; other estimates run near $18.7 billion, and Barron's argues the bump will not last.",
+        "new_today": "Micron's post-earnings drop deepened to about 9%; Anthropic's Nasdaq-100 entry was formally announced.",
+        "why_it_matters": "When record earnings fall and index inclusion rises, flows are steering prices more than fundamentals. That is worth remembering when the same flows reach REITs and rate-sensitive names.",
+        "thread_id": "thread-ai-credit-stress",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "CNBC",
-            "headline": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-            "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html"
+            "publisher": "Yahoo Finance",
+            "headline": "Micron stock slumps as Wall Street says some guidance was 'underwhelming'",
+            "url": "https://finance.yahoo.com/markets/stocks/article/micron-stock-slumps-as-wall-street-says-some-guidance-was-underwhelming-171536827.html"
           },
           {
             "role": "analysis",
-            "publisher": "Yahoo Finance",
-            "headline": "Nvidia Adds $300 Billion After Lutnick Hearing Clears Key China Chip Fear",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-adds-300-billion-lutnick-151619598.html"
-          },
-          {
-            "role": "background",
-            "publisher": "Reuters via StreetInsider",
-            "headline": "Nvidia shares jump as Lutnick defends China chip controls",
-            "url": "https://www.streetinsider.com/Reuters/Nvidia+shares+jump+as%C2%A0Lutnick+defends+China+chip+controls/27489539.html"
+            "publisher": "CNBC",
+            "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+            "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html"
           },
           {
             "role": "counterpoint",
-            "publisher": "Tech Times",
-            "headline": "Nvidia Stock Jumps 12% on Lutnick Hearing Day; Blanche Knows of No Imminent Alice Huang Charges",
-            "url": "https://www.techtimes.com/articles/332740/20261218/nvidia-stock-jumps-12-lutnick-hearing-day-blanche-knows-no-imminent-alice-huang-charges.htm"
+            "publisher": "The Motley Fool",
+            "headline": "Anthropic Will Join the Nasdaq-100 on Dec. 21. History Says This Is What Happens to Stocks Before Index Inclusion.",
+            "url": "https://www.fool.com/investing/2026/12/09/anthropic-will-join-the-nasdaq-100-on-dec-21-history-says-this-is-what-happens-to-stocks-before-index-inclusion/"
           }
         ]
       },
@@ -243,32 +223,26 @@
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Claims at a 57-year low, and the 10-year closes in on 5%",
-        "importance": 0.86,
-        "thesis": "The labor data and the oil price both argue for the January hike the market already expects, and long yields moved accordingly.",
-        "synthesis": "Initial jobless claims fell 14,000 to 181,000 for the week ended December 12, against about 195,000 expected; the four-week average of 187,000 is the lowest since June 1969. Continuing claims rose 30,000 to 1.683 million, and a Citi economist noted that cyberattacks shut some state unemployment websites, which may have suppressed filings. The 10-year rose roughly 8 to 10 basis points to about 4.98% and the 30-year to about 5.37%, alongside higher oil.",
-        "new_today": "A very low claims print, with an asterisk, and the 10-year's biggest one-day rise in weeks.",
-        "why_it_matters": "Cap rates and refinancing math key off the 10-year, and it is back near 5% even on a day equities celebrated. The January 27 hike looks more, not less, likely.",
+        "title": "The 10-year holds at 4.98% and waits for January",
+        "importance": 0.8,
+        "thesis": "Bonds did not join the equity rally; they simply stopped falling.",
+        "synthesis": "The 10-year Treasury finished December 18 at about 4.98%, roughly a basis point lower after two up days, with the 2-year near 4.81% and the 30-year near 5.37%. Secondary reports of CME FedWatch put the odds of a January 27 hike at roughly 80%-87%, and CNBC notes markets expect two more hikes in 2027. No new data moved the curve Friday; oil above $90 and a 57-year-low claims average do the arguing.",
+        "new_today": "A flat close just under 5%, with hike odds holding around 80% or higher.",
+        "why_it_matters": "A 10-year parked near 5% with a hike in view resets every refinancing model on your desk; the equity rebound does nothing for debt service.",
         "thread_id": "thread-fed-rate-path",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Reuters via Investing.com",
-            "headline": "US weekly jobless claims lowest in more than 57 years",
-            "url": "https://www.investing.com/news/economic-indicators/us-weekly-jobless-claims-lowest-in-more-than-57-years-5092711"
-          },
-          {
-            "role": "analysis",
-            "publisher": "Stock Analysis",
-            "headline": "US jobless claims fall from 195,000 to 181,000 as four-week average hits 57-year low",
-            "url": "https://stockanalysis.com/news/jobless-claims-december-17-2026/"
+            "publisher": "CNBC",
+            "headline": "Treasury yields are little changed as 10-year hovers under 5%",
+            "url": "https://www.cnbc.com/2026/12/18/treasury-yields-bonds-fed.html"
           },
           {
             "role": "background",
-            "publisher": "Longbridge",
-            "headline": "Morning Brief: Nasdaq surged 4.14%, Philadelphia Semiconductor Index spiked 8.65%, NVIDIA rose 11.75%",
-            "url": "https://longbridge.com/en/topics/45881130"
+            "publisher": "Morningstar",
+            "headline": "Interest Rate Hikes, Cuts, or a Pause? What to Expect from the Fed in 2027",
+            "url": "https://www.morningstar.com/economy/interest-rate-hikes-cuts-or-pause-what-expect-fed-2027"
           }
         ]
       },
@@ -277,66 +251,66 @@
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Eight tankers in a day, and Brent nears $90",
-        "importance": 0.84,
-        "thesis": "The tanker war has reached its worst single day, and the oil market is now pricing it.",
-        "synthesis": "Maritime security sources told Reuters at least eight tankers were hit in 24 hours, six of them carrying crude, the largest daily count since the war began, with incidents near Fujairah in the UAE and off Iraq's Basra. Iran's Revolutionary Guards said four tankers were on fire in the strait, which Reuters could not verify. Brent settled up $3.48, or 4%, at $89.66 and WTI at $81.51, putting Brent on course for a weekly gain near 5%, even as the IEA forecasts a 2.5 million barrel-a-day surplus next year.",
-        "new_today": "A second straight 3%-plus day for crude on the highest attack count of the war.",
-        "why_it_matters": "Oil is the bridge between a Gulf war and the Fed: another leg up feeds the inflation case behind January's expected hike and the yields your deals are priced off.",
+        "title": "Oil's best week in two months, and claims of mines east of Hormuz",
+        "importance": 0.79,
+        "thesis": "The tanker war ended the week worse than it began, and Brent priced it at $90.",
+        "synthesis": "Brent settled near $90.01 on December 18 and WTI at $81.25, weekly gains of about 6% and 5%, the largest in two months. After a record eight tankers were struck on December 17, Iran's navy said two more tankers caught fire after hitting mines east of the strait, claims not independently verified. An AFP tally counts at least 200 attacks on commercial ships since the war began February 28; the IMO says at least 27 seafarers have been killed.",
+        "new_today": "Iranian claims of new mine strikes and a weekly close above $90.",
+        "why_it_matters": "Oil is the input the Fed watches most closely right now; a second $90 week makes a January hike harder to avoid.",
         "thread_id": "thread-iran-hormuz-crisis",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "Reuters via Business Recorder",
-            "headline": "Oil settles 3pc higher on ME tanker attacks",
-            "url": "https://www.brecorder.com/news/40454008/oil-settles-3pc-higher-on-me-tanker-attacks"
-          },
-          {
-            "role": "analysis",
-            "publisher": "investingLive",
-            "headline": "Oil recap: crude jumps circa 4% after at least 8 tanker attacks in 24 hours",
-            "url": "https://investinglive.com/commodities/oil-recap-crude-jumps-circa-4-after-at-least-8-tanker-attacks-in-24-hours/"
-          },
-          {
-            "role": "background",
-            "publisher": "FXEmpire",
-            "headline": "Natural Gas and Oil Forecast: Eight Tankers Hit in a Day, Can Brent Clear $89.56?",
-            "url": "https://www.fxempire.com/forecasts/article/natural-gas-and-oil-forecast-eight-tankers-hit-in-a-day-can-brent-clear-89-56-1653406"
-          }
-        ]
-      },
-      {
-        "id": "theme-ai-bill-micron-anthropic",
-        "affinity": "morning",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "A record Micron quarter and a $17 billion chip loan",
-        "importance": 0.8,
-        "thesis": "The AI build-out is now being financed with debt as well as belief, and even record results no longer guarantee a higher stock.",
-        "synthesis": "Micron reported fiscal first-quarter revenue of $63.61 billion, above the top of its guidance, with an 87% gross margin and non-GAAP EPS of $39.93, guided to $68 billion plus or minus $1.5 billion, and added $36 billion to its buyback. The shares still slipped after hours, roughly 2.5% to 4.3% depending on the source, on startup costs and a modest capex cut. Separately, Bloomberg reported that Anthropic is in early talks to raise about $17 billion of debt through Goldman Sachs, Apollo and Blackstone to buy Nvidia chips, the first deal under Nvidia's $500 billion financing framework; terms may change.",
-        "new_today": "Micron's numbers are out, and the first borrower under Nvidia's financing program has a name.",
-        "why_it_matters": "Private credit (Apollo, Blackstone) is underwriting chip purchases the way it underwrites buildings. Watch whether data-center debt starts competing with real estate for the same lenders' balance sheets.",
-        "thread_id": "thread-ai-credit-stress",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Quartz",
-            "headline": "Micron fiscal Q1 2027 earnings: record revenue tops guidance",
-            "url": "https://qz.com/micron-record-revenue-guidance-ai-memory-demand-121726"
+            "publisher": "The National",
+            "headline": "Oil prices post 5 per cent weekly gain as Iran escalates Hormuz attacks",
+            "url": "https://thenationalnews.com/business/energy/2026/12/19/oil-prices-post-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks"
           },
           {
             "role": "analysis",
-            "publisher": "Stock Analysis",
-            "headline": "Micron revenue grows 366% to $63.6B and guides to $68B, shares fall after hours",
-            "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+            "publisher": "EnergyNow",
+            "headline": "Oil prices rebound more than 5% this week as Middle East tanker attacks renew supply concerns",
+            "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+          },
+          {
+            "role": "counterpoint",
+            "publisher": "Gulf News",
+            "headline": "Strait of Hormuz tensions rise as tanker attacks fuel regional concerns",
+            "url": "https://gulfnews.com/world/mena/us-iran-tensions-strait-of-hormuz-tensions-rise-as-tanker-attacks-fuel-regional-concerns-1.500788071"
+          }
+        ]
+      },
+      {
+        "id": "theme-canes-castellanos",
+        "affinity": "morning",
+        "topic": "sports",
+        "topic_label": "Miami Sports",
+        "title": "A courtroom decides who Miami faces tonight",
+        "importance": 0.84,
+        "thesis": "Texas Tech's quarterback is cleared to play the Canes' home playoff game, by a judge rather than the NCAA.",
+        "synthesis": "Thomas Castellanos was left ineligible this week when a Kentucky appeals court dissolved the injunction granting his extra season. He then won a temporary restraining order in Lubbock on December 17, and on December 18 Texas's Seventh Court of Appeals denied the NCAA's emergency stay. The NCAA's petition for mandamus is still pending, and the CFP had warned that Tech could forfeit if he played while ineligible; how a TRO interacts with that warning is not settled. No. 7 Miami is about a 7.5-point favorite tonight at 7:30 at Hard Rock Stadium; the winner plays No. 2 Utah in the Fiesta Bowl.",
+        "new_today": "The appeals court refused the NCAA's stay; Castellanos plays.",
+        "why_it_matters": "It is your home playoff game, and Cristobal's staff spent the week preparing for two quarterbacks. A Miami loss would be final; a Miami win is safe either way.",
+        "thread_id": "thread-hurricanes-fall-camp",
+        "confidence": "high",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "ESPN",
+            "headline": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
+            "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing"
+          },
+          {
+            "role": "local_perspective",
+            "publisher": "KCBD (Lubbock)",
+            "headline": "Appeals court rejects NCAA's request, Castellanos remains eligible for Saturday game",
+            "url": "https://www.kcbd.com/2026/12/18/ncaa-asks-appeals-court-stop-order-that-granted-castellanos-eligibility/"
           },
           {
             "role": "background",
-            "publisher": "The Next Web",
-            "headline": "Anthropic in talks to borrow $17B to buy Nvidia chips, Bloomberg says",
-            "url": "https://thenextweb.com/news/anthropic-17b-debt-nvidia-chips-goldman-apollo-blackstone"
+            "publisher": "NBC News",
+            "headline": "Texas Tech's star quarterback will play vs. Miami even if CFP rules team must forfeit, board chair says",
+            "url": "https://www.nbcnews.com/sports/college-football/texas-tech-thomas-castellanos-miami-college-football-playoff-rcna614969"
           }
         ]
       },
@@ -345,135 +319,135 @@
         "affinity": "morning",
         "topic": "sports",
         "topic_label": "Miami Sports",
-        "title": "Canes Saturday, Dolphins Sunday, baseball not until January",
-        "importance": 0.74,
-        "thesis": "A full playoff-and-pride weekend, while baseball's lockout talks went home for the holidays without touching the cap.",
-        "synthesis": "Miami hosts Texas Tech in the CFP first round Saturday at 7:30 p.m. at Hard Rock Stadium; Darian Mensah has 3,970 passing yards and 36 touchdowns. The Panthers host Calgary Saturday with Matthew Tkachuk a possible return. The 1-12 Dolphins visit Green Bay Sunday at 1 p.m. as roughly 13.5-point underdogs, Jeff Hafley's homecoming. MLB and the union held their final session of 2026 on December 17 and did not discuss the salary cap; the next meeting is expected in January.",
-        "new_today": "MLB's last 2026 session avoided the core dispute; the league dropped an escrow provision but rejected a union proposal on sportsbook endorsements.",
-        "why_it_matters": "Saturday is a home playoff game in your stadium; the lockout keeps the Marlins' bullpen rebuild frozen into the new year.",
-        "thread_id": "thread-mlb-lockout",
+        "title": "Giannis answers Memphis; Panthers tonight, Dolphins at Lambeau",
+        "importance": 0.7,
+        "thesis": "A good Friday for the Heat sets up a crowded weekend for everyone else.",
+        "synthesis": "The Heat beat the depleted Clippers 117-106 on December 18, with Antetokounmpo at 30 points and 14 rebounds and Adebayo at 18 and 10, recovering from an early double-digit deficit to reach 18-9. The Panthers host Calgary tonight, with Matthew Tkachuk's return unconfirmed. The 1-12 Dolphins visit Green Bay Sunday at 1 p.m. as roughly 10.5-point underdogs in Jeff Hafley's return to his old team. Sacramento visits the Heat Sunday.",
+        "new_today": "Heat 117, Clippers 106; Dolphins line moved to about 10.5.",
+        "why_it_matters": "Three of your teams play inside 24 hours of the Canes' kickoff; only one of the four games tonight and tomorrow carries real stakes.",
+        "thread_id": "thread-heat-giannis-era",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "AP via KSAT",
-            "headline": "MLB, union don't discuss key salary cap proposal in final bargaining of 2026",
-            "url": "https://www.ksat.com/sports/2026/12/17/mlb-union-dont-discuss-key-salary-cap-proposal-in-final-bargaining-of-2026/"
-          },
-          {
-            "role": "background",
             "publisher": "AP via ABC News",
-            "headline": "No. 6 Miami (FL) and No. 9 Texas Tech meet for College Football Playoff first round",
-            "url": "https://abcnews.com/Sports/wireStory/6-miami-fl-9-texas-tech-meet-college-138723020"
+            "headline": "Antetokounmpo scores 30, Heat ease past banged-up Clippers 117-106",
+            "url": "https://abcnews.com/Sports/wireStory/antetokounmpo-scores-30-heat-ease-past-banged-clippers-139054765"
           },
           {
             "role": "background",
-            "publisher": "Fox 11",
-            "headline": "Week 15 preview of Green Bay and Dolphins",
-            "url": "https://fox11online.com/sports/packers-and-nfl/week-15-preview-of-green-bay-and-dolphins"
+            "publisher": "AP via La Nación",
+            "headline": "Plenty of familiar faces returning to Lambeau Field as the Packers host the Dolphins",
+            "url": "https://www.lanacion.com.ar/usa/plenty-of-familiar-faces-returning-to-lambeau-field-as-the-packers-host-the-dolphins-nid17122026/"
           }
         ]
       },
       {
-        "id": "theme-seaquarium-ruling",
+        "id": "theme-cre-refi-healthy-buildings",
         "affinity": "evening",
-        "topic": "miami",
-        "topic_label": "Miami Life & Culture",
-        "title": "No vote on the bay: a judge clears the Seaquarium marina",
-        "importance": 0.72,
-        "thesis": "The voters who wrote Miami-Dade's waterfront protections also wrote the Seaquarium's exemption, and the court held them to both.",
-        "synthesis": "Circuit Judge Peter Lopez ruled December 17 that David Martin's marina plan does not need a referendum because the Seaquarium's charter exemption covers it; voters approving Amendment 7, he wrote, deliberately excluded the site. He denied the temporary injunction but declined to dismiss the suit, expecting an appeal. Plaintiffs' lawyers Gregory Frankel and Aaron Stauber said they disagree; Martin still needs permits for the marina in bay waters.",
-        "new_today": "The ruling Lopez promised last week: injunction denied, case alive, appeal likely.",
-        "why_it_matters": "It is a clean example of how Miami's waterfront actually gets decided: not by the latest vote but by the fine print of an older one. Worth a slow read if you care about Virginia Key's future.",
-        "thread_id": "thread-seaquarium-marina-redevelopment",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "WLRN",
-            "headline": "No voter approval needed for Seaquarium makeover, judge rules",
-            "url": "https://www.wlrn.org/environment/2026-12-17/seaquarium-marina-ruling-lawsuit-vote"
-          },
-          {
-            "role": "background",
-            "publisher": "Axios Miami",
-            "headline": "Judge will rule on future of former Miami Seaquarium site",
-            "url": "https://www.axios.com/local/miami/2026/12/14/judge-to-rule-on-future-of-former-miami-seaquarium-site"
-          }
-        ]
-      },
-      {
-        "id": "theme-states-sue-ai-labs",
-        "affinity": "evening",
-        "topic": "living",
-        "topic_label": "Art of Living",
-        "title": "The oldest idea in the newest lawsuit",
-        "importance": 0.68,
-        "thesis": "The four states are suing frontier AI under the same doctrine courts use for blasting and storing explosives: activity so dangerous that care is not a defense.",
-        "synthesis": "The case, Rhode Island v. OpenAI Found. (No. 1:26-cv-00944), pleads abnormally dangerous activity, public nuisance, negligence and children's privacy violations against OpenAI, Anthropic, Meta, Google, SpaceX and Chinese firms including DeepSeek and Alibaba. Abnormally dangerous activity is a strict-liability idea: if the risk cannot be eliminated by reasonable care, the one who chooses to run it pays for the harm. Anthropic says it agrees AI needs strong oversight and independent evaluation but disputes the claims; OpenAI points to its proposal for a federal regulator able to halt development.",
-        "new_today": "Both leading labs have now answered publicly, each endorsing oversight in principle while contesting this suit.",
-        "why_it_matters": "The doctrine asks a question worth carrying beyond the courtroom: when is doing something carefully not enough, because the thing itself is the risk?",
-        "thread_id": "thread-state-ai-safety-lawsuit",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "The refinancing gap stops sorting good buildings from bad",
+        "importance": 0.74,
+        "thesis": "In 2027 the problem is less distress than proceeds: paying loans that simply cannot be replaced at the same size.",
+        "synthesis": "Bisnow reports that lenders are holding loan sizes down even for well-occupied buildings whose owners make every payment, and that Trepp's November estimate of the equity needed to refinance over the next 12 months is about $19 billion. S&P Global expects maturities to peak at $1.26 trillion in 2027, and Trepp found three of four maturing Class A CMBS office loans would need new equity at current rates. The likely fill is preferred equity and mezzanine debt priced well above a first mortgage.",
+        "new_today": "A clearer picture of the 2027 gap reaching performing assets, with Trepp's ~$19B equity estimate.",
+        "why_it_matters": "This is the market your deal work lives in: the binding constraint is the sizing test at a 5% base rate, which means more rescue capital and more negotiated recapitalizations in your inbox next year.",
+        "thread_id": "thread-cre-capital-markets-2026",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "GoLocalProv",
-            "headline": "Small Group of AGs Including Neronha Sue Top AI Firms, Alleging They Are an \"Ultrahazardous Activity\"",
-            "url": "https://www.golocalprov.com/news/small-group-of-ags-including-neronha-sue-top-ai-firms-alleging-they-are-an-ultrahazardous-activity"
+            "publisher": "Bisnow",
+            "headline": "Commercial real estate's 2027 refinancing gap is coming for healthy buildings too",
+            "url": "https://www.bisnow.com/news/national/capital-markets/commercial-real-estate-2027-refinancing-gap-is-coming-for-healthy-buildings-too"
           },
           {
-            "role": "local_perspective",
-            "publisher": "WJAR Turn to 10",
-            "headline": "Rhode Island among 4 states suing AI companies over safety measures",
-            "url": "https://turnto10.com/news/local/rhode-island-among-4-states-suing-ai-companies-over-safety-measures"
+            "role": "analysis",
+            "publisher": "CRE Daily",
+            "headline": "Office Refinancing Gap: 75% of Class A Loans Need Equity",
+            "url": "https://www.credaily.com/briefs/office-refinancing-gap-75-of-class-a-loans-need-equity/"
           },
           {
             "role": "background",
-            "publisher": "Cornell Law School LII",
-            "headline": "Abnormally dangerous activity",
-            "url": "https://www.law.cornell.edu/wex/abnormally_dangerous_activity"
+            "publisher": "Bisnow",
+            "headline": "2027 brings a test for private credit: whether to keep buying riskier CRE debt",
+            "url": "https://www.bisnow.com/news/national/capital-markets/2027-brings-a-test-for-private-credit-whether-to-keep-buying-riskier-cre-debt"
+          }
+        ]
+      },
+      {
+        "id": "theme-longest-night",
+        "affinity": "evening",
+        "topic": "living",
+        "topic_label": "Art of Living",
+        "title": "Before the longest night: an argument for the dark",
+        "importance": 0.62,
+        "thesis": "Monday's solstice is a good occasion to ask what a city that never gets dark has traded away.",
+        "synthesis": "The winter solstice falls Monday, December 21, the longest night of the year in the Northern Hemisphere, though in Miami the difference from June is only about three hours of daylight. An Aeon essay argues that we have justified lighting the night mostly on grounds of safety, and asks whether that gain is worth what is lost in sleep, ecology and our sense of the sky. Nina MacLaughlin's Paris Review solstice columns take the gentler view that darkness is a season to inhabit rather than wait out.",
+        "new_today": "Evergreen; timed to Monday's solstice.",
+        "why_it_matters": "You live in one of the brightest skylines in the country and spend the week inside screens; an evening with the lights low is the cheapest experiment in attention available.",
+        "thread_id": null,
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Aeon",
+            "headline": "We can't thrive in a world without darkness",
+            "url": "https://aeon.co/essays/we-can-t-thrive-in-a-world-without-darkness"
+          },
+          {
+            "role": "background",
+            "publisher": "The Paris Review",
+            "headline": "Inhale the Darkness",
+            "url": "https://www.theparisreview.org/blog/2020/11/30/inhale-the-darkness/"
+          },
+          {
+            "role": "background",
+            "publisher": "The Paris Review",
+            "headline": "Burn Something Today",
+            "url": "https://www.theparisreview.org/blog/2020/12/21/burn-something-today/"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-12-18",
-      "title": "Economic Possibilities for our Grandchildren",
-      "creator": "John Maynard Keynes (1930)",
+      "id": "rh-2026-12-19",
+      "title": "We can't thrive in a world without darkness",
+      "creator": "Aeon (essay; byline on the page)",
       "format": "essay",
-      "minutes": 30,
-      "why": "Written in the slump of 1930, it predicts that compounding productivity would solve 'the economic problem' within a century and leave people facing the harder question of how to live well with leisure. With markets now pricing an AI productivity boom and the Fed calling that boom inflationary, read it slowly for the part Keynes got wrong, which is about us rather than about technology.",
-      "url": "https://www.marxists.org/reference/subject/economics/keynes/1930/our-grandchildren.htm",
+      "minutes": 25,
+      "why": "It opens with a group of astronomy writers stumbling around without flashlights and works outward to a real question: whether the safety case for lighting the night has quietly crowded out everything darkness gave us. Read it this weekend, before Monday's solstice, and ideally after dark with one lamp on.",
+      "url": "https://aeon.co/essays/we-can-t-thrive-in-a-world-without-darkness",
       "related_interest": "living"
     },
     "beautiful_thing": {
-      "id": "bt-2026-12-18",
-      "title": "The additive-color floor at Maiquetía (Cromointerferencia de color aditivo)",
-      "creator": "Carlos Cruz-Diez",
-      "era": "1974-1978, Simón Bolívar International Airport, Maiquetía, Venezuela",
-      "body": "Cruz-Diez, the Venezuelan artist who spent his career separating color from form, laid this field of thin, parallel colored bands across the floor of the international terminal that serves Caracas. Up close it reads as stripes; as you walk, adjacent colors mix in the eye and the floor seems to shift under you, which is the point of his 'additive color' work: the color happens in the viewer, not on the surface. Over the following decades it became something he never designed it to be, a symbol of the Venezuelan diaspora, photographed underfoot by people leaving the country. Notice that a work about perception became, through use, a work about departure; many of those feet ended up in Doral.",
-      "url": "https://cruz-diez.com/archive/product/pisos-y-muros-de-color-aditivo-en-el-hall-central-del-aeropuerto/",
+      "id": "bt-2026-12-19",
+      "title": "The winter-solstice light at Newgrange",
+      "creator": "Neolithic farming communities of the Boyne Valley",
+      "era": "c. 3200 BC, Brú na Bóinne, County Meath, Ireland",
+      "body": "Newgrange is a passage tomb older than Stonehenge and the Giza pyramids, a great mound of earth and stone with a long passage leading to an inner chamber. Above its entrance its builders left a small opening, the roof-box, aligned so that on the mornings around the winter solstice the rising sun sends a narrow beam up the passage and across the chamber floor for about 17 minutes. The rest of the year the chamber is dark. Notice the economy of it: a whole structure built to hold darkness for 365 days so that it could receive light for a quarter of an hour on the year's shortest days. The site is part of the Brú na Bóinne UNESCO World Heritage Site.",
+      "url": "https://whc.unesco.org/en/list/659/",
       "image": null,
-      "alt": "A terminal floor of narrow parallel stripes in many colors, by Carlos Cruz-Diez."
+      "alt": "A low circular stone-faced mound with a dark entrance and a small rectangular opening above it, at Newgrange, Ireland."
     },
-    "noticing_prompt": "Today, notice when something is described as fixed that has only been postponed: a hearing without bad news, a lawsuit not dismissed, a lockout with a January date. Count them before lunch.",
+    "noticing_prompt": "Tonight, notice how much of what you see after sunset is lit on purpose: the stadium, the towers across the bay, the screen in your hand. Pick one light you could turn off and see what the room becomes.",
     "daily_puzzle": {
-      "id": "dp-2026-12-18",
-      "type": "riddle",
-      "prompt": "I am taken from a mine and shut up in a wooden case, from which I am never released, and yet I am used by almost everybody. What am I?",
-      "hint": "You have probably held one this week without thinking of it as mined.",
-      "solution": "Pencil lead (graphite).",
-      "explanation": "Graphite is mined, sealed inside a wooden pencil, never removed from it, and used by nearly everyone."
+      "id": "dp-2026-12-19",
+      "type": "lateral",
+      "prompt": "On Monday, the winter solstice, three friends talk on a video call. The first, in Miami, says: 'From tomorrow, my days get longer.' The second, in Buenos Aires, says: 'From tomorrow, mine get shorter.' The third says: 'Mine barely change, tomorrow or any other day of the year,' and nobody on the call doubts her. Where, roughly, does she live?",
+      "hint": "The first two are on opposite sides of something. She is on it.",
+      "solution": "On or very near the equator (for example, Quito or Singapore).",
+      "explanation": "At the equator day length stays close to 12 hours all year, because the tilt that lengthens days in one hemisphere and shortens them in the other has almost no effect there."
     },
     "evening_unwind": {
-      "id": "eu-2026-12-18",
+      "id": "eu-2026-12-19",
       "evening_quote": {
-        "text": "It is not that we have a short space of time, but that we waste much of it.",
-        "attribution": "Seneca",
-        "source": "On the Shortness of Life, 1.3 (John W. Basore translation)"
+        "text": "Asia, Europe are corners of the universe: all the sea a drop in the universe; Athos a little clod of the universe: all the present time is a point in eternity. All things are little, changeable, perishable.",
+        "attribution": "Marcus Aurelius",
+        "source": "Meditations, 6.36 (George Long translation)"
       },
-      "evening_prompt": "Nvidia gained about $300 billion today because a feared thing did not happen; what did you change your mind about today, and was it on evidence or on relief?"
+      "evening_prompt": "Tonight's game was decided partly by a courtroom you had no say in; what part of today was yours to decide, and did you spend it there?"
     },
     "reading_queue": [
       {
@@ -483,8 +457,8 @@
       }
     ],
     "quote": {
-      "text": "It's unlikely they went directly from Nvidia to Megaspeed.",
-      "attribution": "Howard Lutnick, Commerce Secretary, before the Senate Banking Committee, December 17, 2026"
+      "text": "Once Castellanos plays in the College Football Playoff game against Miami on December 19, 2026, that participation cannot be undone.",
+      "attribution": "The NCAA, in its emergency motion to the Texas Seventh Court of Appeals, December 2026"
     }
   },
   "threads": [
@@ -493,9 +467,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-18",
-      "updates": 140,
-      "current_state": "Escalating: at least eight tankers struck on December 17, the largest daily count of the war per Reuters, across the Gulf from Fujairah to Basra. Brent $89.66 (+4%), WTI $81.51; Brent ~$89.5 early December 18. Iran's own claims (four tankers ablaze in the strait) unverified. The IEA still projects a 2.5 mb/d surplus in 2027.",
+      "last_updated": "2026-12-19",
+      "updates": 141,
+      "current_state": "Escalating: record eight tankers struck December 17; Iran claims further mine strikes on tankers east of the strait (unverified; CENTCOM has disputed past Iranian fire claims). Brent ~$90.01, WTI $81.25 on December 18, both up 5-6% on the week. AFP tally: 200+ attacks since February 28; IMO: 27+ seafarers killed. The IEA still projects a 2.5 mb/d surplus in 2027.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1196,6 +1170,11 @@
           "date": "2026-12-18",
           "summary": "At least eight tankers hit in 24 hours, six carrying crude, the largest daily count since the war began (Reuters), including near Fujairah and off Basra; IRGC claims four tankers on fire in the strait (unverified). Brent settled $89.66 (+$3.48, +4%), WTI $81.51; Brent on track for ~5% weekly gain despite IEA's 2.5 mb/d 2027 surplus forecast.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-19",
+          "summary": "Brent settled at about $90.01 on December 18 (+0.4%), up about 6% for the week, oil's biggest weekly gain in two months; WTI $81.25. Iran's navy claimed two more tankers caught fire after hitting mines east of the strait (unverified). AFP counts at least 200 attacks on commercial vessels since February 28; the IMO says at least 27 seafarers killed.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -1204,9 +1183,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-18",
+      "last_updated": "2026-12-19",
       "updates": 134,
-      "current_state": "Range 4.00%-4.25% after the December 9 hike; next decision January 27, 2027. Williams calls AI-driven pricing a persistent inflation driver. Claims at 181,000 with a four-week average at a 57-year low (caveat: cyberattacks on state UI sites). 10-year about 4.98% on December 17, 30-year about 5.37%. January hike priced roughly 80%+ (last well-sourced reading ~80-82% on December 16).",
+      "current_state": "Range 4.00%-4.25% after the December 9 hike; next decision January 27, 2027. The 10-year finished December 18 at about 4.98% (2-year 4.81%, 30-year 5.37%), flat after two up days. Secondary reports put January hike odds around 80%-87% on CME FedWatch. Claims at 181,000 with a four-week average at a 57-year low.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2216,9 +2195,9 @@
       "title": "Heat: the Giannis era begins",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-17",
-      "updates": 47,
-      "current_state": "17-9 after a 113-106 loss at Memphis on December 16; Adebayo carrying the scoring (30) on a night Antetokounmpo managed 12. Christmas Day vs. Boston.",
+      "last_updated": "2026-12-19",
+      "updates": 48,
+      "current_state": "18-9 after a 117-106 home win over the injury-depleted Clippers on December 18 (Antetokounmpo 30 and 14). Sacramento visits Sunday, December 20; Christmas Day vs. Boston.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2449,6 +2428,11 @@
           "date": "2026-12-17",
           "summary": "Lost 113-106 at Memphis on December 16, ending a three-game win streak against a shorthanded Grizzlies team; Adebayo 30 points (8 of 8 FT), Antetokounmpo 12 points and 20 rebounds (0 of 4 FT), ending a 20-game run of 20+ points. Cedric Coward scored 27 for Memphis, 17 in the fourth.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-19",
+          "summary": "Beat the Clippers 117-106 at home on December 18 behind Antetokounmpo's 30 points and 14 rebounds; Adebayo had 18 and 10 after an early double-digit deficit. 18-9.",
+          "change_type": "improved"
         }
       ]
     },
@@ -2457,9 +2441,9 @@
       "title": "Dolphins rebuild under Hafley",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-14",
+      "last_updated": "2026-12-19",
       "updates": 94,
-      "current_state": "1-12 after a 29-23 home loss to Chicago on December 13, seven straight losses, but a competitive one: McCord threw for a career-high 315 yards. Week 15 at Green Bay, December 20.",
+      "current_state": "1-12 after a 29-23 home loss to Chicago on December 13, seven straight losses. At Green Bay Sunday, December 20, 1 p.m. ET (FOX), about 10.5-point underdogs; Jeff Hafley's return to his former team.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2938,9 +2922,9 @@
       "title": "Miami Hurricanes: the Mensah era and a second playoff run",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-15",
-      "updates": 54,
-      "current_state": "Hosts Texas Tech in the CFP first round at Hard Rock Stadium, Saturday, December 19, 7:30 p.m. ET (TNT/truTV/HBO Max); Miami opened about a 6.5-point favorite, total 64.5; seeding listed variously as No. 6 or No. 7. Malachi Toney is reported back from his ankle issue; previews flag Miami's pass defense (97th in EPA per pass) against Texas Tech's air attack. Winner meets No. 2 Utah in the Fiesta Bowl.",
+      "last_updated": "2026-12-19",
+      "updates": 55,
+      "current_state": "Hosts No. 10 Texas Tech in the CFP first round tonight, Saturday, December 19, 7:30 p.m. ET at Hard Rock Stadium (TNT/truTV/HBO Max), about a 7.5-point favorite. Castellanos is cleared to play by a Texas TRO after an appeals court denied the NCAA's stay; an NCAA mandamus petition is pending, and whether the CFP could later act against Tech is unclear. Winner meets No. 2 Utah in the Fiesta Bowl.",
       "timeline": [
         {
           "date": "2026-08-14",
@@ -3211,6 +3195,11 @@
           "date": "2026-12-08",
           "summary": "Miami opened as about a 6.5-point favorite over Texas Tech. Cristobal says the defensive fixes (communication, tackling, mobile quarterbacks) will come from the current roster; the threat is Red Raiders QB Thomas Castellanos. Malachi Toney came out of the Wake Forest game with soreness only.",
           "change_type": "watch"
+        },
+        {
+          "date": "2026-12-19",
+          "summary": "Texas Tech QB Thomas Castellanos will be eligible tonight: a Lubbock judge granted a TRO December 17 after a Kentucky appeals court ruling had left him ineligible, and on December 18 Texas's Seventh Court of Appeals denied the NCAA's emergency stay. The NCAA's mandamus petition remains pending; the CFP had warned Tech could forfeit if he played while ineligible. Miami about a 7.5-point favorite.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -3376,9 +3365,9 @@
       "title": "2026 CRE capital markets under pressure",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-15",
-      "updates": 68,
-      "current_state": "Trepp November: CMBS delinquency 7.73%, office 11.87%, improving on resolutions; special servicing flat at $71.35B (11.65%). December's $4.88B hard-maturity cohort shows 58.7% of balance unable to refinance at current size (about $829M equity gap). Rates are the constraint: a January hike is now priced near 85% by one reading.",
+      "last_updated": "2026-12-19",
+      "updates": 69,
+      "current_state": "The constraint has shifted from distress to proceeds: Trepp estimates ~$19B of equity needed to refinance over the next 12 months, now including healthy, current loans. November CMBS delinquency 7.73% (office 11.87%); special servicing $71.35B. 10-year ~4.98% and a January hike priced around 80%+.",
       "timeline": [
         {
           "date": "2026-07-24",
@@ -3724,6 +3713,11 @@
           "date": "2026-12-15",
           "summary": "Trepp (via CRE Direct, December 11): CMBS special servicing edged up 0.23% in November to $71.35B, about 11.65% of the $612.24B tracked universe. Mall special servicing was 17.16% in October, with distress spreading to well-occupied malls that cannot refinance at current rates.",
           "change_type": "unchanged"
+        },
+        {
+          "date": "2026-12-19",
+          "summary": "Bisnow reports the 2027 refinancing gap reaching well-performing, fully paying buildings: Trepp's November estimate puts the equity owners must bring to refinance over the next 12 months near $19B, as lenders hold proceeds down with the 10-year near 5%. S&P Global sees maturities peaking at $1.26T in 2027.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -4001,9 +3995,9 @@
       "title": "Panthers' 2026-27 season takes shape",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-17",
+      "last_updated": "2026-12-19",
       "updates": 53,
-      "current_state": "20-10-5 after back-to-back late losses (SO at PHI December 14, OT at BOS December 15), both without Matthew Tkachuk (upper body), who could return Saturday vs. Calgary.",
+      "current_state": "20-10-5 after back-to-back late losses (SO at PHI December 14, OT at BOS December 15), both without Matthew Tkachuk (upper body). Host Calgary tonight, December 19; Tkachuk's status for the game was not confirmed in this morning's searches.",
       "timeline": [
         {
           "date": "2026-08-22",
@@ -4756,9 +4750,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-18",
-      "updates": 35,
-      "current_state": "S&P 500 at 7,196.60 after a 3.2% surge on December 17, about 8% below its October 6 record of 7,818.93, two straight up days after the correction low. The rally was again chip-led (semiconductor index +8.6%) and came with rising yields and oil. Next tests: quarterly options expiration today, Nasdaq-100 reconstitution before the open December 21.",
+      "last_updated": "2026-12-19",
+      "updates": 36,
+      "current_state": "S&P 500 at 7,301.33 after three straight gains (+1.2%, +3.2%, +1.5%), about 6.6% below its October 6 record of 7,818.93 and up 6.7% for 2026. Friday's gain came on a record options expiration, so part of it is mechanics. Next tests: the Nasdaq-100 reconstitution (Anthropic in) before the open December 21 and a holiday-thinned week.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -4934,6 +4928,11 @@
           "date": "2026-12-18",
           "summary": "S&P 500 jumped 3.2% (+222.52) on December 17 to 7,196.60, its second-best day of 2026 per AP; Dow +1,057 to 48,973.79, Nasdaq +4.1% to 24,420.18. Nvidia (+~12%) led after Lutnick's Senate testimony; the index is now about 8% below the October 6 record of 7,818.93.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-19",
+          "summary": "S&P 500 rose 1.5% to 7,301.33 on December 18 (Nasdaq +1.9% to 24,888.18, Dow +1.2%), the third straight gain and, per one recap, the best three-day run since April 2025, on a record quarterly options expiration (about $7.6 trillion by Investing.com's estimate). Index about 6.6% below its October 6 record.",
+          "change_type": "improved"
         }
       ]
     },
@@ -5068,9 +5067,9 @@
       "title": "Anthropic's IPO",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-17",
-      "updates": 22,
-      "current_state": "About $131.40 at the December 16 close per one source (record, fourth straight gain), well clear of the unlock. Named in a four-state AI safety suit filed December 16. Nasdaq-100 entry before the open December 21; next lockup tranche January 5, 2027.",
+      "last_updated": "2026-12-19",
+      "updates": 23,
+      "current_state": "Joins the Nasdaq-100 before the open Monday, December 21; estimated index-fund buying about $12.7B (J.P. Morgan), with other estimates near $18.7B. Shares at records into inclusion, though Barron's argues the event will not sustain a rally. Named in the four-state AI safety suit; next lockup tranche January 5, 2027.",
       "timeline": [
         {
           "date": "2026-11-14",
@@ -5181,6 +5180,11 @@
           "date": "2026-12-17",
           "summary": "Rose for a fourth straight session on December 16 to what one source reports as a record close of about $131.40 (intraday high reported near $135; single-source close). Same day, four states named Anthropic among defendants in a federal suit seeking court-ordered AI safety oversight; Anthropic said it disagrees with the claims but supports strong government oversight. Next lockup tranche January 5, 2027.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-19",
+          "summary": "Nasdaq confirmed after the December 18 close that Anthropic joins the Nasdaq-100 before the open December 21 under fast-entry rules; J.P. Morgan estimates index funds must buy about $12.7B of stock (other estimates run higher). Shares have set records into the event.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -5189,9 +5193,9 @@
       "title": "AI borrowing and the credit market",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-18",
-      "updates": 5,
-      "current_state": "Demand and the bill both keep growing: Micron posted a record $63.61B quarter and guided to $68B; Anthropic is reportedly arranging ~$17B of chip debt, the first draw on Nvidia's $500B financing framework; Oracle burned ~$24.4B of free cash flow last quarter. Nscale's West Virginia campus still awaits Q1 2027 financing; CoreWeave leaves the Nasdaq-100 December 21.",
+      "last_updated": "2026-12-19",
+      "updates": 6,
+      "current_state": "Demand is real but the market has started grading on the slope: Micron's record $63.61B quarter was met with a ~9% drop on December 18 over guidance and a Wells Fargo downgrade. Anthropic is reportedly arranging ~$17B of chip debt via Nvidia's financing framework; Oracle burned ~$24.4B of free cash flow last quarter.",
       "timeline": [
         {
           "date": "2026-11-26",
@@ -5217,6 +5221,11 @@
           "date": "2026-12-18",
           "summary": "Bloomberg (December 16) reports Anthropic is in early talks to borrow about $17B via Goldman Sachs, Apollo and Blackstone to buy Nvidia chips, the first deal under Nvidia's $500B financing framework (unconfirmed; terms may change). Micron's fiscal Q1 (December 17): record $63.61B revenue, 87% gross margin, Q2 guide $68B +/- $1.5B, buyback +$36B; shares fell after hours on startup costs and capex.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-19",
+          "summary": "Micron fell about 9% on December 18 (one report: -9.38% to $779.15) despite its record quarter, as analysts called fiscal Q2 guidance of $66.5B-$69.5B underwhelming and Wells Fargo downgraded to Equal Weight citing peaking memory margins.",
+          "change_type": "reversed"
         }
       ]
     },
@@ -5386,7 +5395,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-12-18T09:30:00-05:00",
+    "content_freshness": "2026-12-19T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
