@@ -1,239 +1,279 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-12-24",
-    "date": "2026-12-24",
+    "id": "2026-12-25",
+    "date": "2026-12-25",
     "type": "weekday",
-    "generated_at": "2026-12-24T09:30:00-05:00",
+    "generated_at": "2026-12-25T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
-      "greeting": "Good morning",
+      "greeting": "Merry Christmas",
       "body_paragraphs": [
-        "Good morning. Thursday, December 24. Nochebuena.",
-        "The number arrived, and it was hot. Core inflation reached 3.4% in November, the highest in three years. Stocks rose 0.8% regardless, and the 10-year yield hardly stirred from 5.02%. Investors seem to have made up their minds about January's rate hike some time ago.",
-        "The larger news came after the close. Washington says its trade truce with China will last until July 10. Beijing had not confirmed it by early reports, and Trump still has to act on a chip bill that he says could start the very war the truce is meant to prevent. That decision is due around January 1.",
-        "Oil handed back nearly all of Tuesday's jump. The Heat handed back rather more, losing by 33 at home and ending a 13-game streak there. Both were reminders that a run is only a description of the past.",
-        "What deserves your attention today is the clock, for a better reason than usual. Markets close at 1 p.m. The worst of the storms is forecast near midnight. Between those two hours there is a table, and nothing in this edition is more important than who is sitting at it."
+        "Merry Christmas. Friday, December 25.",
+        "Most of what we follow has gone quiet. Stocks closed a second winning week yesterday, with the S&P 500 at 7,430.93. Oil barely moved. Neither trades in New York again until Monday, and you are allowed the same schedule.",
+        "One thing did move. Trump said on Christmas Eve that he will sign the chip export bill, a day after warning it could start a trade war. China confirmed the six-month truce the same day and promised countermeasures if the bill becomes law. The peace and the provocation came in one package.",
+        "In Rome this morning, the pope blamed the world's violence on a failure to recognize the human face. William James said something close to it in 1899, without the vestments, and he is tonight's rabbit hole. Between the two sits Boston at 2:30, where Erik Spoelstra brings a perfect Christmas record and a defense that just gave up 143.",
+        "What deserves attention today is whoever is in the room. The front was due overnight, so it should be cool enough to open a window, and cool enough to ask someone to walk with you."
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-nochebuena-front",
-          "label": "Dinner first, then the storm"
+          "target_id": "theme-chip-export-bill",
+          "label": "He says he'll sign it"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-chip-export-bill",
-          "label": "Truce until July"
+          "target_id": "theme-pope-human-face",
+          "label": "The human face"
         },
         {
           "target_type": "rabbit_hole",
-          "target_id": "rh-2026-12-24",
-          "label": "Tolstoy for tonight"
+          "target_id": "rh-2026-12-25",
+          "label": "William James on seeing other people"
         }
       ]
     },
     "market_context": [
       {
         "label": "S&P 500",
-        "value": "7,378.44",
-        "change": "+0.82% Wednesday",
-        "observed": "Close, Wednesday, December 23, 2026 (AP)",
-        "note": "About 5.6% below the October 6 record. Stocks close at 1 p.m. ET today and stay closed Friday."
+        "value": "7,430.93",
+        "change": "+0.71% Thursday",
+        "observed": "Close, Thursday, December 24, 2026 (AP)",
+        "note": "About 5% below the October 6 record. Markets are closed today and reopen Monday, December 28."
       },
       {
         "label": "Nasdaq Composite",
-        "value": "25,028.96",
-        "change": "+1.14% Wednesday",
-        "observed": "Close, Wednesday, December 23, 2026 (AP)",
-        "note": "Chip stocks led the rebound."
+        "value": "25,187.15",
+        "change": "+0.63% Thursday",
+        "observed": "Close, Thursday, December 24, 2026 (AP)",
+        "note": "Shortened session, 1 p.m. close."
       },
       {
         "label": "10-year Treasury",
-        "value": "about 5.02%",
-        "change": "Little changed Wednesday",
-        "observed": "Wednesday, December 23, 2026 (market recaps list 5.02% to 5.03%)",
-        "note": "Barely moved on the PCE report. Bonds close at 2 p.m. ET today."
+        "value": "about 5.03%",
+        "change": "Little changed Thursday",
+        "observed": "Thursday, December 24, 2026 (reports list 5.02% to 5.03%)",
+        "note": "Freddie Mac's 30-year mortgage average rose to 7.21% from 7.15%."
       },
       {
         "label": "FOMC",
         "value": "4.00%-4.25%",
-        "change": "Next decision Wednesday, January 27, 2027 (34 days); 25 bp hike priced at roughly 85%",
-        "observed": "CME FedWatch as cited in reports, December 23, 2026",
-        "note": "After November core PCE of 3.4%."
+        "change": "Next decision Wednesday, January 27, 2027 (33 days); 25 bp hike priced at roughly 85%",
+        "observed": "CME FedWatch as cited in reports this week",
+        "note": "Reports range from 83% to 88%."
       },
       {
         "label": "Brent crude",
-        "value": "$90.65",
-        "change": "-3.5% Wednesday; one report has it near $88 early Thursday",
-        "observed": "February settlement, Wednesday, December 23, 2026",
-        "note": "Tuesday's settlement was $93.90."
+        "value": "$90.80",
+        "change": "+$0.15 Thursday",
+        "observed": "February settlement, Thursday, December 24, 2026",
+        "note": "The March contract was near $88, so a quote may appear to drop when the front month changes."
       }
     ],
     "public_day_context": {
-      "date_label": "Thursday, December 24, 2026",
-      "weather": "Very warm, with a high near 85 against a record of 86 (NBC 6). Showers and storms build later, strongest around midnight (CBS Miami). Christmas Day turns windy and much cooler, in the upper 60s.",
-      "public_event": "Nochebuena. Stock markets close at 1 p.m. ET and are shut Friday. Heat at Celtics on Christmas Day, 2:30 p.m., ABC/ESPN."
+      "date_label": "Friday, December 25, 2026",
+      "weather": "Windy and much cooler. High near 64 downtown and 68 on the beach, with north gusts to about 26 to 31 mph (National Weather Service). Any rain is most likely early.",
+      "public_event": "Christmas Day. US markets closed. Heat at Celtics, 2:30 p.m., ABC/ESPN. Panthers host Tampa Bay Saturday at 6 p.m."
     },
     "what_changed": [
       {
-        "id": "wc-2026-12-24-truce",
+        "id": "wc-2026-12-25-chip-bill",
+        "thread_id": "thread-chip-export-bill",
+        "change_type": "reversed",
+        "title": "Trump commits to signing the chip bill",
+        "previous_state": "He warned it could cause a trade war and would not say whether he would sign.",
+        "current_state": "He told NBC News on Thursday that he will sign it; no signing had been reported by early today.",
+        "why_it_matters": "The question moves from whether the bill becomes law to how China answers.",
+        "confidence": "high",
+        "source": {
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+        }
+      },
+      {
+        "id": "wc-2026-12-25-truce",
         "thread_id": "thread-tariffs-section-301",
         "change_type": "advanced",
-        "title": "The China truce gets six more months",
-        "previous_state": "It was due to expire on January 10 with no extension announced.",
-        "current_state": "US officials say it now runs to July 10, 2027; Beijing had yet to confirm, according to Al Jazeera.",
-        "why_it_matters": "It removes one January deadline, though not the dispute over chips.",
-        "confidence": "medium",
+        "title": "Beijing confirms the truce",
+        "previous_state": "Only Washington had announced the extension to July 10.",
+        "current_state": "China's commerce ministry confirmed it on Thursday while repeating its warnings over chip curbs.",
+        "why_it_matters": "The January 10 tariff deadline is now off the calendar for both sides.",
+        "confidence": "high",
         "source": {
-          "publisher": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+          "publisher": "Yahoo Finance (AFP)",
+          "url": "https://uk.finance.yahoo.com/news/china-says-keep-talking-trade-063546041.html"
         }
       },
       {
-        "id": "wc-2026-12-24-pce",
+        "id": "wc-2026-12-25-mortgage",
         "thread_id": "thread-fed-rate-path",
         "change_type": "worsened",
-        "title": "Core inflation reaches 3.4%",
-        "previous_state": "Forecasts were split between 3.3% and 3.4%, against 3.3% in October.",
-        "current_state": "It came in at 3.4%, the highest since November 2023, with the headline rate at 3.8%.",
-        "why_it_matters": "It supports a January hike, which futures were already pricing at about 85%.",
+        "title": "Mortgage rates tick back up",
+        "previous_state": "Freddie Mac's 30-year average was 7.15% on December 17.",
+        "current_state": "It rose to 7.21% on December 24, against 6.18% a year ago.",
+        "why_it_matters": "Home borrowing is still following a 10-year Treasury that will not leave 5%.",
         "confidence": "high",
         "source": {
-          "publisher": "Fox Business",
-          "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+          "publisher": "Freddie Mac",
+          "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
         }
       },
       {
-        "id": "wc-2026-12-24-oil",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "change_type": "improved",
-        "title": "Brent falls back to $90.65",
-        "previous_state": "It had jumped 3.6% to $93.90 on Tuesday.",
-        "current_state": "It settled down 3.5% on Wednesday after Trump played down a strike on Iran.",
-        "why_it_matters": "The scare premium came out as fast as it went in.",
-        "confidence": "high",
-        "source": {
-          "publisher": "The Nation Thailand",
-          "url": "https://www.nationthailand.com/news/world/40075000"
-        }
-      },
-      {
-        "id": "wc-2026-12-24-anthropic",
+        "id": "wc-2026-12-25-anthropic",
         "thread_id": "thread-anthropic-ipo",
-        "change_type": "reversed",
-        "title": "Anthropic recovers most of its slide",
-        "previous_state": "Shares had closed at $137.85, about 11% below their record.",
-        "current_state": "They rose about 10.9% to $152.91 on Wednesday, close to the $155.07 record. (Disclosure: this edition is written with Claude, which Anthropic makes.)",
-        "why_it_matters": "A two-day story became a three-day round trip, with the January 5 lockup date still ahead.",
+        "change_type": "advanced",
+        "title": "Anthropic closes at a record",
+        "previous_state": "It ended Wednesday at $152.91, just short of its $155.07 record.",
+        "current_state": "It closed Thursday at $157.05, up 2.7%, after trading above $160. (Disclosure: this edition is written with Claude, which Anthropic makes.)",
+        "why_it_matters": "This week's slide is fully erased, with more locked-up shares due for release on January 5.",
         "confidence": "high",
         "source": {
-          "publisher": "The Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
-        }
-      },
-      {
-        "id": "wc-2026-12-24-heat",
-        "thread_id": "thread-heat-giannis-era",
-        "change_type": "reversed",
-        "title": "The Heat lose at home",
-        "previous_state": "They had won 13 straight at Kaseya Center.",
-        "current_state": "Chicago won 143-110, Miami's worst margin of the season.",
-        "why_it_matters": "They have one day to fix the defense before Boston.",
-        "confidence": "high",
-        "source": {
-          "publisher": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/heat-humbled-home-143-110-025600119.html"
-        }
-      },
-      {
-        "id": "wc-2026-12-24-willis",
-        "thread_id": "thread-dolphins-hafley-rebuild",
-        "change_type": "resolved",
-        "title": "Willis is the starter",
-        "previous_state": "Hafley would not commit to him on Monday.",
-        "current_state": "He took all the first-team work on Wednesday and will start Sunday.",
-        "why_it_matters": "Miami gets another real look at him.",
-        "confidence": "high",
-        "source": {
-          "publisher": "Athlon Sports",
-          "url": "https://athlonsports.com/nfl/miami-dolphins/dolphins-end-qb-shuffle-as-malik-willis-gets-full-practice-reps-ahead-of-game-vs-chargers"
+          "publisher": "FinanceFeeds",
+          "url": "https://financefeeds.com/why-anthropic-stock-hit-new-closing-high/"
         }
       }
     ],
     "themes": [
       {
-        "id": "theme-pce-holiday-week",
+        "id": "theme-chip-export-bill",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Inflation came in hot, and stocks went up anyway",
+        "title": "Trump says he will sign the chip bill he warned about",
         "importance": 0.9,
-        "thesis": "Core PCE reached 3.4% in November, its highest since late 2023, and the S&P 500 answered with a gain of 0.8%.",
-        "synthesis": "Headline PCE was 3.8% against a 3.7% forecast. Core landed a tenth above most forecasts, though its monthly pace cooled to about 0.25% from 0.31%. Third-quarter GDP growth was put at a 4.3% annual rate. The S&P closed at 7,378.44, the Nasdaq Composite rose 1.1% to 25,028.96, and the Dow finished above 50,000. The 10-year barely moved, near 5.02%.",
-        "new_today": "November PCE and final third-quarter GDP, both released Wednesday; a rebound led by chip stocks.",
-        "why_it_matters": "The bond market's shrug is the part to use. A hot number that leaves the 10-year where it was suggests a January hike is largely priced in, so a loan quote from Tuesday should still look familiar. Stocks close at 1 p.m. today and bonds at 2.",
+        "thesis": "A day after saying the export bill could start a large-scale trade war, Trump told NBC News he will sign it.",
+        "synthesis": "\"A bill that can cause lots of problems but I'm going to sign it\" is how he put it. The Export Controls Modernization Act keeps Nvidia's Blackwell-class chips out of China for at least 18 months and tightens rules on chipmaking equipment. No signing had been reported by early this morning. Beijing has promised \"resolute countermeasures,\" and Reuters reported on Wednesday that it is weighing new rare earth curbs, up to an outright ban.",
+        "new_today": "Trump's commitment to sign, made on Christmas Eve; China's confirmation of the truce extension, on the same day.",
+        "why_it_matters": "The two governments have now agreed to a truce through July 10 and lined up the first test of it. A US official told Reuters the truce does not cover export controls, so both can be true at once. Rare earths go into motors and electronics, which makes any ban a cost and delivery question for building equipment too.",
+        "thread_id": "thread-chip-export-bill",
+        "confidence": "high",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "PBS NewsHour",
+            "headline": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+            "url": "https://www.pbs.org/newshour/politics/trump-says-hell-sign-chips-export-bill-after-announcing-extension-of-trade-truce-with-china"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "Al Jazeera",
+            "headline": "China accuses US of 'weaponising' trade as Trump to sign chip export bill",
+            "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+          },
+          {
+            "role": "background",
+            "publisher": "Al Jazeera",
+            "headline": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+            "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+          },
+          {
+            "role": "analysis",
+            "publisher": "OilPrice.com",
+            "headline": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+            "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html"
+          }
+        ]
+      },
+      {
+        "id": "theme-christmas-eve-close",
+        "affinity": "morning",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "A second winning week, and a 7.21% mortgage",
+        "importance": 0.82,
+        "thesis": "The S&P 500 rose 0.7% in Thursday's half session to 7,430.93, while the average 30-year mortgage went back up to 7.21%.",
+        "synthesis": "The Nasdaq Composite added 0.6% to 25,187.15 and the Dow 0.9% to 50,539.15. The S&P is now about 5% below its October 6 record. The 10-year Treasury finished near 5.03%. Freddie Mac's weekly mortgage average rose from 7.15%; a year ago it was 6.18%.",
+        "new_today": "Thursday's shortened session and Freddie Mac's weekly survey.",
+        "why_it_matters": "Stocks have recovered in two weeks what bonds have not. The 10-year has sat near 5% through a hot inflation report and a rally, and that is the number your deals are priced from. US stock trading resumes Monday.",
         "thread_id": "thread-fed-rate-path",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Fox Business",
-            "headline": "November PCE: Fed's preferred inflation gauge remained elevated",
-            "url": "https://www.foxbusiness.com/economy/november-2026-pce-inflation-report"
+            "publisher": "Local 10 (AP)",
+            "headline": "US stocks rise to the finish of a second straight winning week",
+            "url": "https://www.local10.com/business/2026/12/24/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week/"
           },
           {
             "role": "primary_reporting",
-            "publisher": "The Seattle Times (AP)",
-            "headline": "How major US stock indexes fared Wednesday 12/23/2026",
-            "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-wednesday-12-23-2026/"
+            "publisher": "Freddie Mac",
+            "headline": "Mortgage Rates Average 7.21%",
+            "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
           },
           {
-            "role": "background",
-            "publisher": "FinanceFeeds",
-            "headline": "Stock Market Hours Christmas Eve 2026: NYSE Closes 1 p.m.",
-            "url": "https://financefeeds.com/stock-market-hours-christmas-eve-2026/"
+            "role": "analysis",
+            "publisher": "The Motley Fool",
+            "headline": "Stock Market Today, Dec. 24: Stocks Keep Climbing as Easing Trade Tensions Fuel a Santa Claus Rally",
+            "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
           }
         ]
       },
       {
-        "id": "theme-chip-export-bill",
+        "id": "theme-heat-celtics-christmas",
         "affinity": "morning",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "Six more months of truce with China, and a chip bill that could test it",
-        "importance": 0.87,
-        "thesis": "Washington says the US-China trade truce now runs to July 10, 2027, while Trump warns that the chip bill on his desk could start a trade war.",
-        "synthesis": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension on Wednesday. It keeps scheduled tariffs from taking effect; no new Chinese concessions were specified, and Al Jazeera reported that Beijing had yet to confirm it. Trump said the export bill would \"likely cause a large-scale trade war, and worse.\" Reports put his deadline at January 1. If he does nothing, it is expected to become law without his signature, since the Senate plans brief holiday sessions to block a pocket veto.",
-        "new_today": "The truce extension; a reported January 1 deadline; Trump's sharpest criticism of the bill so far.",
-        "why_it_matters": "One of January's two China deadlines has moved to the summer. That takes some near-term tariff risk out of construction materials and equipment, but the other decision is now eight days away.",
-        "thread_id": "thread-chip-export-bill",
+        "topic": "sports",
+        "topic_label": "Miami Sports",
+        "title": "Boston at 2:30, and Spoelstra has never lost on Christmas",
+        "importance": 0.8,
+        "thesis": "The 20-10 Heat visit the 22-8 Celtics, who have won 10 straight, two days after giving up 143 points at home.",
+        "synthesis": "Chicago made 21 of 41 threes on Wednesday, and Spoelstra expects other teams to copy its double teams on Miami's big men. Boston allows about 104.5 points a game and most books favor it by 6.5. Bam Adebayo, held to four points against the Bulls, needs a better afternoon. In Miami's favor: Spoelstra is 9-0 on Christmas as a head coach, and the franchise is 12-2.",
+        "new_today": "The spread, the scouting problem Chicago exposed, and a Boston streak now at 10.",
+        "why_it_matters": "Watch the first pass out of the double team. If it comes early, Miami gets open shots; if Giannis or Bam holds the ball, it will look like Wednesday. Tipoff is on ABC and ESPN, an hour that suits leftovers.",
+        "thread_id": "thread-heat-giannis-era",
+        "confidence": "high",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Yahoo Sports",
+            "headline": "Burned from deep by Bulls, Heat next poised for a Christmas 3-for-all from Celtics",
+            "url": "https://sports.yahoo.com/nba/articles/burned-deep-bulls-heat-next-151900437.html"
+          },
+          {
+            "role": "analysis",
+            "publisher": "Last Word On Sports",
+            "headline": "Heat vs. Celtics: Christmas Day Preview",
+            "url": "https://lastwordonsports.com/basketball/2026/12/24/heat-vs-celtics-xmas/"
+          },
+          {
+            "role": "analysis",
+            "publisher": "Heat Nation",
+            "headline": "Erik Spoelstra expects more teams to copy Bulls' strategy against Heat",
+            "url": "https://heatnation.com/videos/erik-spoelstra-expects-more-double-teams-on-heat-post-ups/"
+          }
+        ]
+      },
+      {
+        "id": "theme-christmas-cold-front",
+        "affinity": "morning",
+        "topic": "miami",
+        "topic_label": "Miami Life & Culture",
+        "title": "Sweater weather, delivered overnight",
+        "importance": 0.68,
+        "thesis": "The front was due to cross Miami overnight, and today's forecast high is some 20 degrees below yesterday's.",
+        "synthesis": "National Weather Service forecasts put today's high near 64 downtown and near 68 on Miami Beach, with north winds gusting to around 26 to 31 mph. CBS Miami expected lows in the low to mid 50s across parts of Miami-Dade and Broward. Rain should be mostly an early-morning matter, though forecasts differ on how quickly it clears. The same system flooded parts of the Panhandle and snarled Christmas Eve travel along the East Coast.",
+        "new_today": "Forecast highs have come down a little since yesterday.",
+        "why_it_matters": "If anyone is flying in or out, check the flight before the drive. Otherwise this is walking weather, and the bay will be rougher and emptier than usual.",
+        "thread_id": null,
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Al Jazeera",
-            "headline": "US and China extend trade truce by 6 months, Trump administration says",
-            "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says"
+            "publisher": "CBS Miami",
+            "headline": "South Florida goes from flip-flops to sweaters as Christmas cold front brings a 20-degree drop",
+            "url": "https://www.cbsnews.com/miami/news/south-florida-christmas-eve-heat-storms-christmas-day-cold-front/"
           },
           {
             "role": "primary_reporting",
-            "publisher": "Yahoo Finance",
-            "headline": "US, China agree to extend trade truce for another 6 months, Treasury Sec. Bessent says",
-            "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+            "publisher": "National Weather Service",
+            "headline": "Miami point forecast",
+            "url": "https://forecast.weather.gov/MapClick.php?lat=25.7613&lon=-80.1984&FcstType=text&unit=1&lg=en"
           },
           {
-            "role": "analysis",
-            "publisher": "U.S. News (Reuters)",
-            "headline": "Explainer: After Nvidia Scandal, Trump Must Sign, Veto or Ignore AI Chip Export Restrictions",
-            "url": "https://www.usnews.com/news/politics/articles/2026-12-23/explainer-after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "MS NOW",
-            "headline": "Trump: Tighter AI chip export controls on China will cause 'trade war' or 'worse'",
-            "url": "https://www.ms.now/news/trump-ai-chip-export-law-veto"
+            "role": "background",
+            "publisher": "ABC News",
+            "headline": "Hundreds of flights cancelled, thousands delayed as Christmas Eve storm batters the East Coast",
+            "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805"
           }
         ]
       },
@@ -242,283 +282,215 @@
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Oil gives back nearly all of Tuesday's jump",
-        "importance": 0.8,
-        "thesis": "Brent settled at $90.65 on Wednesday, down 3.5%, even though ships are still being attacked.",
-        "synthesis": "The fall of $3.25 almost erased Tuesday's $3.29 gain. Reports credit Trump's remark that he has no immediate plan to strike Iran, along with a stronger dollar and a surprise rise in US crude stocks. Iran's navy said another tanker had hit a mine east of the Strait of Hormuz, a claim this edition could not confirm independently. One market report had Brent near $88 early today, in thin holiday trading.",
-        "new_today": "A 3.5% drop to $90.65, with a further slip reported this morning.",
-        "why_it_matters": "Two days, two moves of more than 3%, and the price ended about where it started. With markets half-empty until Monday, distrust any dramatic oil headline that arrives over the weekend.",
+        "title": "Oil closes for the holiday at $90.80",
+        "importance": 0.62,
+        "thesis": "Brent rose 15 cents on Thursday even as two more tankers were reported attacked off Oman.",
+        "synthesis": "US crude slipped to $80.93. Iran's Revolutionary Guard said mines had set three tankers alight in the Strait of Hormuz; Treasury Secretary Scott Bessent rejected Tehran's mine claims and said the strait is open. Trump repeated that he plans no immediate action. The accounts conflict, and this page cannot settle them.",
+        "new_today": "A quiet settlement, two attacks reported by the British maritime agency UKMTO, and a fresh round of claims.",
+        "why_it_matters": "Traders are treating the attacks as a cost of doing business. Prices will not move again until trading resumes, so weekend headlines will arrive without a market to grade them.",
         "thread_id": "thread-iran-hormuz-crisis",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
+            "publisher": "CNBC",
+            "headline": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+            "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"
+          },
+          {
+            "role": "primary_reporting",
             "publisher": "The Nation Thailand",
-            "headline": "Oil falls over 3% on Dec 23 as fears of strikes on Iran ease",
-            "url": "https://www.nationthailand.com/news/world/40075000"
+            "headline": "Brent steadies at US$90.80 a barrel on Christmas Eve",
+            "url": "https://www.nationthailand.com/news/world/40075037"
           },
           {
-            "role": "analysis",
-            "publisher": "Invezz",
-            "headline": "Oil price today: Trump's Iran remarks pushes brent towards $90",
-            "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
-          },
-          {
-            "role": "background",
+            "role": "primary_reporting",
             "publisher": "Gulf News",
-            "headline": "Gulf oil exports recover despite tanker attacks, but Hormuz shipping comes at a price",
-            "url": "https://gulfnews.com/business/energy/gulf-oil-exports-recover-despite-tanker-attacks-but-hormuz-shipping-comes-at-a-price-1.500793699"
+            "headline": "Middle East war December 25: Trump claims control of Hormuz as Iran reports US drone losses",
+            "url": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685"
           }
         ]
       },
       {
-        "id": "theme-heat-home-streak",
+        "id": "theme-dolphins-chargers-week16",
         "affinity": "morning",
         "topic": "sports",
         "topic_label": "Miami Sports",
-        "title": "The home streak dies at 13, by 33 points",
-        "importance": 0.74,
-        "thesis": "Chicago beat the Heat 143-110 at Kaseya Center, the most points Miami has allowed this season and its widest loss.",
-        "synthesis": "The Bulls led by two after a quarter, then outscored Miami 51-17 over about eleven and a half minutes to go up 34. Buddy Hield came off the bench for 25 points and seven threes. Giannis Antetokounmpo had 28 points and nine rebounds; Bam Adebayo had four points on 2-of-8 shooting. Miami is 20-10.",
-        "new_today": "First home loss after 13 straight wins; Chicago split the two-game set.",
-        "why_it_matters": "The warning was in Monday's win, when an 18-point lead vanished. Boston, 21-8 going into this week's previews, hosts Miami tomorrow at 2:30 p.m. on ABC and ESPN, with the Heat as underdogs. They are 12-2 all time on Christmas Day.",
-        "thread_id": "thread-heat-giannis-era",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "Yahoo Sports",
-            "headline": "Heat humbled at home 143-110 by Bulls, getting little beyond Giannis' 28",
-            "url": "https://sports.yahoo.com/nba/articles/heat-humbled-home-143-110-025600119.html"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "ESPN",
-            "headline": "Bulls 143-110 Heat (Dec 23, 2026) Final Score",
-            "url": "https://www.espn.com/nba/game/_/gameId/401910177/bulls-heat"
-          },
-          {
-            "role": "analysis",
-            "publisher": "BetMGM",
-            "headline": "Heat vs. Celtics Prediction: NBA Christmas Day Odds & Preview",
-            "url": "https://sports.betmgm.com/en/blog/nba/heat-vs-celtics-prediction-dec-25-2026-bm23/"
-          }
-        ]
-      },
-      {
-        "id": "theme-mia-airport-vetoes",
-        "affinity": "morning",
-        "topic": "miami",
-        "topic_label": "Miami Life & Culture",
-        "title": "Two airport vetoes, and a January 20 count to nine",
-        "importance": 0.66,
-        "thesis": "Mayor Daniella Levine Cava has blocked a no-bid hotel push and a second private-jet terminal at MIA, and commissioners are expected to consider overriding her on January 20.",
-        "synthesis": "The commission approved both items on December 8 and she vetoed them on December 16, objecting to waived competition and a rushed process. The jet terminal was a 50-year lease. The hotel item would have opened talks on another airport hotel beside the delayed 451-room Westin backed by Jeffrey Soffer and Steve Ross. An override takes two-thirds of the members present, or nine votes if all 13 attend. The lease passed with seven.",
-        "new_today": "New to this page. The vetoes date from December 16; Miami Today examined the hotel message on December 23.",
-        "why_it_matters": "This is a ground-lease story as much as a political one: long terms on scarce public land, awarded without bids. Whoever wins on the 20th sets the expectation for the next one. The Seaquarium closing, due December 30, belongs in the same file.",
-        "thread_id": "thread-mia-no-bid-vetoes",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "Local 10",
-            "headline": "Miami-Dade mayor vetoes proposals for third hotel, second fixed-base operator at MIA",
-            "url": "https://www.local10.com/news/local/2026/12/16/miami-dade-mayor-vetoes-proposals-for-third-hotel-second-fixed-base-operator-at-mia/"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "Miami Today",
-            "headline": "Third Miami International Airport unneeded, mayor states in veto message",
-            "url": "https://www.miamitodaynews.com/2026/12/23/third-miami-international-airport-unneeded-mayor-states-in-veto-message/"
-          },
-          {
-            "role": "analysis",
-            "publisher": "The Floridian",
-            "headline": "Levine Cava Vetoes No-Bid MIA Deals, Standing on the Principle of Her First Veto",
-            "url": "https://floridianpress.com/2026/12/levine-cava-vetoes-no-bid-mia-deals-standing-on-the-principle-of-her-first-veto/"
-          }
-        ]
-      },
-      {
-        "id": "theme-dolphins-willis-status",
-        "affinity": "morning",
-        "topic": "sports",
-        "topic_label": "Miami Sports",
-        "title": "Willis will start Sunday after all",
-        "importance": 0.5,
-        "thesis": "Two days after declining to commit, Jeff Hafley gave Malik Willis every first-team rep and the start against the Chargers.",
-        "synthesis": "Hafley said on Wednesday that Willis feels good after the game at Green Bay. That ends a two-week practice split with Kyle McCord. Right guard Jonah Savaiinaea is described as unlikely to play because of his ankle.",
-        "new_today": "Willis went from uncertain to confirmed starter.",
-        "why_it_matters": "The 1-13 Dolphins get one more useful look at a quarterback they must decide on for 2027. It will come behind a patched line, so grade the decisions more than the sacks.",
+        "title": "Dolphins update: a guard likely out, a cornerback in doubt",
+        "importance": 0.42,
+        "thesis": "Jeff Hafley gave his injury report a day early so the team could have Christmas off.",
+        "synthesis": "Right guard Jonah Savaiinaea remains unlikely to play Sunday with an ankle injury, and Jarrett Kingston is the likely replacement. Cornerback JuJu Brents is questionable after a setback with his knee. Rookie edge rusher Trey Moore may make his season debut.",
+        "new_today": "Brents is newly in doubt; Moore is newly possible.",
+        "why_it_matters": "At 1-13 the game matters mostly as an audition. Moore's first snaps are a better reason to watch than the score.",
         "thread_id": "thread-dolphins-hafley-rebuild",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "Athlon Sports",
-            "headline": "Dolphins End QB Shuffle As Malik Willis Gets Full Practice Reps Ahead Of Game vs. Chargers",
-            "url": "https://athlonsports.com/nfl/miami-dolphins/dolphins-end-qb-shuffle-as-malik-willis-gets-full-practice-reps-ahead-of-game-vs-chargers"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "Yahoo Sports",
-            "headline": "Dolphins' Malik Willis back to full practice; Jonah Savaiinaea 'unlikely' to play through ankle",
-            "url": "https://sports.yahoo.com/nfl/articles/dolphins-malik-willis-back-full-184900523.html"
-          }
-        ]
-      },
-      {
-        "id": "theme-nochebuena-front",
-        "affinity": "evening",
-        "topic": "miami",
-        "topic_label": "Miami Life & Culture",
-        "title": "Dinner first, then the storm",
-        "importance": 0.78,
-        "thesis": "Nochebuena should be close to record-warm by day, with the strongest storms forecast around midnight.",
-        "synthesis": "NBC 6 expects a high near 85, against a record of 86. Forecasters differ on when rain begins: CBS Miami has showers building from around midday, while others hold them until late. They agree on a wet night. Most totals run from half an inch to 1.5 inches. Behind the front, CBS sees a drop of about 19 degrees, and WSVN expects gusts of 30 to 40 mph on Christmas Day.",
-        "new_today": "The storm peak is now placed near midnight, and Christmas looks windy and in the upper 60s.",
-        "why_it_matters": "An early table looks wise and a covered one wiser. If your family goes to midnight Mass, the drive home is the part to plan. Then open a window tomorrow; Miami gets few mornings like it.",
-        "thread_id": null,
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "CBS Miami",
-            "headline": "South Florida faces a Christmas weather roller coaster with near-record heat, rain and storms",
-            "url": "https://www.cbsnews.com/miami/news/south-florida-weather-christmas-eve-day-rain-storms-record-heat/"
+            "publisher": "Yahoo Sports",
+            "headline": "Dolphins' Offensive Line Takes Another Hit Ahead of Chargers Showdown",
+            "url": "https://sports.yahoo.com/nfl/articles/dolphins-offensive-line-takes-another-171434260.html"
           },
           {
-            "role": "local_perspective",
-            "publisher": "WSVN 7News",
-            "headline": "Santa Claus to Deliver a Chilly Change",
-            "url": "https://wsvn.com/weather-blog/santa-claus-to-deliver-a-chilly-change/"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "NBC 6",
-            "headline": "NBC 6 forecast",
-            "url": "https://www.nbcmiami.com/weather/nbc-6-todays-forecast-first-alert-weather-south-florida/1883450/"
+            "role": "analysis",
+            "publisher": "Phin Phanatic",
+            "headline": "Jeff Hafley's injury update on Jonah Savaiinaea leaves his season in doubt",
+            "url": "https://phinphanatic.com/dolphins-jeff-hafley-s-injury-update-on-jonah-savaiinaea-leaves-his-season-in-doubt-01mahwec43et"
           }
         ]
       },
       {
-        "id": "theme-cap-rate-cushion",
+        "id": "theme-pope-human-face",
+        "affinity": "evening",
+        "topic": "living",
+        "topic_label": "Art of Living",
+        "title": "The pope, the machines and the human face",
+        "importance": 0.8,
+        "thesis": "In his Christmas homily today, Pope Leo XIV traced the world's violence to a failure to recognize the human face.",
+        "synthesis": "The AP reports that he set the helplessness of a newborn against a culture that \"exalts efficiency and individual success.\" He called the challenges posed by artificial intelligence \"increasingly complex and urgent,\" a theme carried over from his May encyclical, Magnifica Humanitas. At last night's Mass he had asked for service to people's humanity, \"especially wherever it is wounded or humiliated.\"",
+        "new_today": "The Christmas Day homily, delivered this morning in Rome.",
+        "why_it_matters": "You need not share the faith to use the test. A model, a rent roll or a feed can describe a person accurately and still miss them. (This page is written by one of the machines in question, so weigh its opinion accordingly.) Tonight's rabbit hole makes the same argument without the theology.",
+        "thread_id": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Local 10 (AP)",
+            "headline": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
+            "url": "https://www.local10.com/tech/2026/12/25/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "USCCB",
+            "headline": "With Jesus' birth, no one is alone to face life's struggles, pope says on Christmas Eve",
+            "url": "https://www.usccb.org/news/2026/jesus-birth-no-one-alone-face-lifes-struggles-pope-says-christmas-eve"
+          },
+          {
+            "role": "analysis",
+            "publisher": "National Catholic Reporter",
+            "headline": "At Christmas, Pope Leo leans into pro-human message",
+            "url": "https://www.ncronline.org/christmas-pope-leo-leans-pro-human-message"
+          }
+        ]
+      },
+      {
+        "id": "theme-pamm-berggruen",
+        "affinity": "evening",
+        "topic": "miami",
+        "topic_label": "Miami Life & Culture",
+        "title": "Berlin's Picassos are spending the winter on Biscayne Bay",
+        "importance": 0.7,
+        "thesis": "About 100 works from Berlin's Museum Berggruen are at the Pérez Art Museum through February 28.",
+        "synthesis": "Heinz Berggruen, a dealer and collector, spent more than four decades gathering Picasso, Klee, Matisse, Giacometti and Cézanne. PAMM calls this the largest showing of the collection on the East Coast. It hangs the loans beside its own Latin American modernists, Wifredo Lam, Diego Rivera and Joaquín Torres-García among them.",
+        "new_today": "Open since October 29, and new to this page. The holiday weekend is a good opening.",
+        "why_it_matters": "Lam and Torres-García have both appeared here this month, one jungle and one upside-down map. This is a chance to see their company. A family Matisse collage session is listed for tomorrow at 11 a.m.; confirm hours on the museum's site before you go.",
+        "thread_id": null,
+        "confidence": "high",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Pérez Art Museum Miami",
+            "headline": "Picasso-Klee-Matisse: Masterpieces from the Museum Berggruen",
+            "url": "https://www.pamm.org/en/exhibition/picasso-klee-matisse-masterpieces-from-the-museum-berggruen/"
+          },
+          {
+            "role": "background",
+            "publisher": "Staatliche Museen zu Berlin",
+            "headline": "Museum Berggruen travels to Miami from October 2026",
+            "url": "https://www.smb.museum/en/whats-new/detail/museum-berggruen-travels-to-miami-from-october-2026/"
+          },
+          {
+            "role": "background",
+            "publisher": "Greater Miami & Miami Beach",
+            "headline": "Picasso-Klee-Matisse: Masterpieces from the Museum Berggruen",
+            "url": "https://www.miamiandbeaches.com/event/picasso-klee-matisse-masterpieces-from-the-museum-berggruen/43433"
+          }
+        ]
+      },
+      {
+        "id": "theme-private-credit-2027",
         "affinity": "evening",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "The thinnest cushion on record",
-        "importance": 0.72,
-        "thesis": "CBRE puts the gap between average commercial cap rates and the 10-year Treasury at about 1.6 percentage points, a record low and half the long-run norm.",
-        "synthesis": "The long-run average is about 3.25 points. In apartments and industrial the gap is under one point. CBRE's brief, dated October 28, expects cap rates to rise by at least 40 to 60 basis points in the near term, which trade coverage translates into values 6% to 10% lower. Cushman & Wakefield's 2027 forecast points the same way, at 25 to 50. CBRE also expects long-term rates to begin drifting down in 2027.",
-        "new_today": "An older brief worth reading now: Wednesday's hot inflation report left the 10-year near 5.02%, so its premise still holds.",
-        "why_it_matters": "A buyer at a 5.5% cap borrowing in the high fives is paying for growth that has to arrive. Two forecasts are folded into every such bid, one about rents and one about rates. Tonight is a good night to ask which one you actually believe.",
+        "title": "The lenders who kept the peace are being paid less for it",
+        "importance": 0.68,
+        "thesis": "Debt funds helped keep commercial real estate out of a wider debt crisis, and competition is now thinning their reward.",
+        "synthesis": "More than $500 billion of commercial mortgages come due in 2027, with banks holding 44% and CMBS 19%, according to CRE Daily's summary of Bisnow reporting. Todd Rosenberg of Pebb Capital says debt funds are \"being forced to bring spreads down.\" Some are also moving to safer positions in the capital stack to win business. A CBRE brief adds a second-order risk: many of these funds borrow from banks, which could tighten.",
+        "new_today": "A year-end piece rather than breaking news. Maturity totals vary widely by source because each counts different loans.",
+        "why_it_matters": "For a borrower this is a good window, since tight spreads offset some of a 5% Treasury. The slow question is who refinances the refinancers. When a fund quotes you, ask how it is financed and when that line comes due.",
         "thread_id": "thread-cre-capital-markets-2026",
         "confidence": "medium",
         "sources": [
           {
-            "role": "primary_reporting",
-            "publisher": "CBRE",
-            "headline": "Higher-for-Longer Rates: Implications for Commercial Real Estate",
-            "url": "https://www.cbre.com/insights/briefs/higher-for-longer-rates-implications-for-commercial-real-estate"
+            "role": "analysis",
+            "publisher": "CRE Daily",
+            "headline": "Private Credit Faces a 2027 Test on Riskier CRE Debt",
+            "url": "https://www.credaily.com/briefs/private-credit-faces-a-2027-test-on-riskier-cre-debt/"
           },
           {
             "role": "analysis",
-            "publisher": "CRE Daily",
-            "headline": "CBRE: Cap Rates Could Rise 40-60 bps as 10-Year Tops 5%",
-            "url": "https://credaily.com/briefs/cbre-cap-rates-could-rise-40-60-bps-as-10-year-tops-5"
+            "publisher": "CBRE",
+            "headline": "Private Credit Stress: Contained or Contagious?",
+            "url": "https://www.cbre.com/insights/briefs/private-credit-stress-contained-or-contagious"
           },
           {
             "role": "background",
             "publisher": "Commercial Property Executive",
-            "headline": "2027 CRE Outlook: Is It Time for Action?",
-            "url": "https://www.commercialsearch.com/news/2027-cre-outlook-is-it-time-for-action/"
-          }
-        ]
-      },
-      {
-        "id": "theme-roman-first-images",
-        "affinity": "evening",
-        "topic": "living",
-        "topic_label": "Art of Living",
-        "title": "Exploration: 300 million stars in ten hours",
-        "importance": 0.62,
-        "thesis": "NASA's new Roman Space Telescope has photographed the crowded center of our galaxy, and the picture is free to wander.",
-        "synthesis": "Roman launched on August 30 and its first images were released on December 7. The largest, a mosaic of the Milky Way's core, joins 28 fields of view gathered in just ten hours. NASA counts 300 million stars in it, crossed by dark lanes of dust. The same set includes the Orion and Carina nebulae and a cluster of galaxies about 800 million light-years away.",
-        "new_today": "Not new this week; it had not appeared here, and tonight suits it.",
-        "why_it_matters": "Clouds will hide the sky over Miami tonight, so this is the available one. Zoom in until a patch of glow becomes separate stars, and notice how long that takes.",
-        "thread_id": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "NASA Science",
-            "headline": "Roman's First Images",
-            "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "NPR",
-            "headline": "First images from NASA's Roman Space Telescope capture the universe like never before",
-            "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
-          },
-          {
-            "role": "analysis",
-            "publisher": "The Planetary Society",
-            "headline": "The first images from the Roman Space Telescope",
-            "url": "https://www.planetary.org/articles/the-first-images-from-the-roman-space-telescope"
+            "headline": "Should CRE Worry About Private Credit?",
+            "url": "https://www.commercialsearch.com/news/should-cre-worry-about-private-credit/"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-12-24",
-      "title": "Where Love Is, God Is",
-      "creator": "Leo Tolstoy (1885)",
-      "format": "short story",
-      "minutes": 20,
-      "why": "A cobbler in a basement room, who knows his neighbors mostly by their boots, is told to watch the street because a visitor is coming. It is a story about who turns up while you wait for someone more important, which makes it the right length and the right subject for tonight.",
-      "url": "https://standardebooks.org/ebooks/leo-tolstoy/short-fiction/various-translators/text/where-love-is-god-is",
+      "id": "rh-2026-12-25",
+      "title": "On a Certain Blindness in Human Beings",
+      "creator": "William James (1899)",
+      "format": "essay",
+      "minutes": 35,
+      "why": "James thought we are nearly blind to what makes other people's lives matter to them, and he quotes at length from Stevenson's 'The Lantern-Bearers,' which ran here ten days ago. On a day spent among relatives, and with a pope preaching on the same failure this morning, it is the most practical thing you could read.",
+      "url": "https://monadnock.net/james/blindness.html",
       "related_interest": "living"
     },
     "beautiful_thing": {
-      "id": "bt-2026-12-24",
-      "title": "Misa Criolla",
-      "creator": "Ariel Ramírez",
-      "era": "1964",
-      "body": "After the Second Vatican Council opened the Mass to living languages, the Argentine composer Ariel Ramírez set it in Spanish, to the folk rhythms of his own region. He traced the idea to Germany, where two sisters told him of carrying food to prisoners in a nearby Nazi camp; accounts vary on the details. Begin with the Kyrie. Notice how little there is at first, voices over a slow drum, and how much room is left around them. Then let the Gloria arrive, quick and bright, with the sound of an Andean carnival.",
-      "url": "https://www.hollywoodbowl.com/musicdb/pieces/2346/misa-criolla",
+      "id": "bt-2026-12-25",
+      "title": "Los Reyes Magos",
+      "creator": "Caban Group, Puerto Rico",
+      "era": "about 1875-1900",
+      "body": "Three small kings in carved and painted wood, with bits of metal and string, made by the Cabans, a celebrated family of Puerto Rican santeros. Notice what they are riding. There were no camels to copy on the island, so the Magi come on horses. The Smithsonian suggests the subject was chosen because Puerto Ricans revered the three kings as unofficial saints. The group is only about a foot across. Their feast is January 6, which means that today, properly speaking, they are still on the road.",
+      "url": "https://americanart.si.edu/artwork/los-reyes-magos-35463",
       "image": null,
-      "alt": "Program page for Ariel Ramírez's Misa Criolla"
+      "alt": "Carved and painted wooden figures of the Three Kings on horseback, from Puerto Rico"
     },
-    "noticing_prompt": "Tonight, notice who sits down last. Then notice whether anyone has saved them a plate.",
+    "noticing_prompt": "Pick the quietest person in the room and watch what they do with their hands. Ask them about it, or don't.",
     "daily_puzzle": {
-      "id": "dp-2026-12-24",
-      "type": "lateral",
-      "prompt": "Two mothers and two daughters spend the afternoon making croquetas for Nochebuena. Each of them makes exactly a dozen. Nobody helps them, nothing is eaten or dropped, and at the end there are 36 croquetas on the tray. How?",
-      "hint": "Count the people, not the titles.",
-      "solution": "There are only three women: a grandmother, her daughter and her granddaughter.",
-      "explanation": "The woman in the middle is both a mother and a daughter. Three people at a dozen each makes 36."
+      "id": "dp-2026-12-25",
+      "type": "logic",
+      "prompt": "Four cousins, Ana, Beto, Carla and Diego, each bring one present to a Christmas exchange, and each goes home with one present brought by somebody else. No two cousins simply swapped with each other. Ana went home with Beto's present. Diego did not go home with Carla's. Whose present did Carla take home?",
+      "hint": "Work out who could have ended up with Ana's present.",
+      "solution": "Diego's.",
+      "explanation": "Beto can't have Ana's present, since that would be a swap. If Carla had it, Beto and Diego would share out Carla's and Diego's, leaving Diego with Carla's or his own, both ruled out. So Diego has Ana's, Beto has Carla's, and Carla has Diego's."
     },
     "evening_unwind": {
-      "id": "eu-2026-12-24",
+      "id": "eu-2026-12-25",
       "evening_quote": {
-        "text": "For one may keep holiday without extravagance.",
-        "attribution": "Seneca",
-        "source": "Letters to Lucilius, 18.4 (Richard Gummere translation)"
+        "text": "Men exist for the sake of one another. Teach them then or bear with them.",
+        "attribution": "Marcus Aurelius",
+        "source": "Meditations, 8.59 (George Long translation)"
       },
-      "evening_prompt": "Who did you expect to matter most tonight, and who actually did?"
+      "evening_prompt": "What did someone care about today that you nearly missed?"
     },
     "reading_queue": [
       {
         "title": "The Radical Reasons Why You Dream of Making Things by Hand",
         "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
-        "verdict": "still_valuable",
-        "reason": "Saved September 3 for a weekend. This is a long one, with a cool, windy Friday in it."
+        "verdict": "weekend",
+        "reason": "You saved it for a weekend in September. A cool, windy three-day one has arrived."
       }
     ],
     "quote": {
-      "text": "It is good to be children sometimes, and never better than at Christmas.",
-      "attribution": "Charles Dickens, A Christmas Carol (1843), Stave Three"
+      "text": "There is no point of view absolutely public and universal.",
+      "attribution": "William James, preface to Talks to Teachers on Psychology (1899)"
     }
   },
   "threads": [
@@ -527,9 +499,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-24",
-      "updates": 144,
-      "current_state": "Brent settled at $90.65 on December 23 (-$3.25, -3.5%), nearly erasing the prior day's jump, after Trump said there was no immediate plan to strike Iran; one report had it near $88 early December 24. Ship attacks continue, with Iran's navy claiming another mine strike east of Hormuz (unverified).",
+      "last_updated": "2026-12-25",
+      "updates": 145,
+      "current_state": "Brent settled at $90.80 on December 24 (+$0.15). UKMTO reported two tankers attacked off Oman; Iran's Revolutionary Guard claims mines set three more alight, which Bessent disputes. Trump says no immediate action is planned.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1250,6 +1222,11 @@
           "date": "2026-12-24",
           "summary": "Brent fell 3.5% to settle at $90.65 on December 23 as strike fears eased and US crude stocks rose unexpectedly, despite another claimed tanker mine strike.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Two tankers were reported attacked off Oman, yet Brent barely moved, settling at $90.80 before the holiday.",
+          "change_type": "unchanged"
         }
       ]
     },
@@ -1258,9 +1235,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-24",
-      "updates": 136,
-      "current_state": "Range 4.00%-4.25%; next decision January 27, 2027 (34 days), with a hike priced near 85%. November core PCE was 3.4%, highest since November 2023; headline 3.8% vs 3.7% forecast; third-quarter GDP 4.3% annualized. 10-year little changed near 5.02% on December 23.",
+      "last_updated": "2026-12-25",
+      "updates": 137,
+      "current_state": "Range 4.00%-4.25%; next decision January 27, 2027 (33 days), with a hike priced near 85%. November core PCE was 3.4%. 10-year near 5.03% on December 24; Freddie Mac 30-year mortgage average 7.21%.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -1936,6 +1913,11 @@
           "date": "2026-12-24",
           "summary": "November PCE ran hot: headline 3.8% (3.7% forecast) and core 3.4%, highest since November 2023, though core's monthly pace cooled to about 0.25%. Third-quarter GDP was 4.3%. The 10-year held near 5.02% and January hike odds stayed near 85%.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Freddie Mac's 30-year mortgage average rose to 7.21% from 7.15%; the 10-year held near 5.03%.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -2275,9 +2257,9 @@
       "title": "Heat: the Giannis era begins",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "updates": 52,
-      "current_state": "20-10 after a 143-110 home loss to Chicago on December 23 ended a 13-game home winning streak. At Boston on Christmas Day, 2:30 p.m., ABC/ESPN.",
+      "current_state": "20-10, at 22-8 Boston on Christmas Day, 2:30 p.m., ABC/ESPN, as roughly 6.5-point underdogs. Boston has won 10 straight; Spoelstra is 9-0 on Christmas as head coach.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2536,9 +2518,9 @@
       "title": "Dolphins rebuild under Hafley",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-24",
-      "updates": 97,
-      "current_state": "1-13 and currently in line for the No. 1 pick in 2027. Malik Willis is confirmed to start against the 2-12 Chargers on December 27 after taking all first-team reps; right guard Jonah Savaiinaea is unlikely to play (ankle).",
+      "last_updated": "2026-12-25",
+      "updates": 98,
+      "current_state": "1-13 and currently in line for the No. 1 pick in 2027. Malik Willis starts against the 2-12 Chargers on December 27. Right guard Jonah Savaiinaea is unlikely to play (ankle), cornerback JuJu Brents is questionable (knee), and rookie edge Trey Moore may debut.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -3024,6 +3006,11 @@
           "date": "2026-12-24",
           "summary": "Hafley ended the practice split with McCord on December 23 and named Willis the starter for the Chargers game.",
           "change_type": "resolved"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Brents became questionable after a knee setback; Moore may make his season debut on December 27.",
+          "change_type": "watch"
         }
       ]
     },
@@ -3032,9 +3019,9 @@
       "title": "Miami Hurricanes: the Mensah era and a second playoff run",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-22",
-      "updates": 57,
-      "current_state": "12-2 and No. 7, facing No. 2 Utah (13-0) in the Fiesta Bowl quarterfinal December 30 in Glendale. Cristobal said December 21 that running backs Mark Fletcher Jr. and Javian Mallory are both expected to play. Transfer portal opens January 4.",
+      "last_updated": "2026-12-25",
+      "updates": 58,
+      "current_state": "12-2, facing No. 2 Utah (13-0) in the Fiesta Bowl quarterfinal December 30 in Glendale. Running backs Fletcher and Mallory are expected to play; cornerback OJ Frederique Jr. and Josh Moore are practicing and close to returning. Running back Girard Pringle is entering the portal, which opens January 4.",
       "timeline": [
         {
           "date": "2026-08-14",
@@ -3320,6 +3307,11 @@
           "date": "2026-12-22",
           "summary": "Cristobal said December 21 that Fletcher and Mallory, both hurt against Texas Tech, should be ready for Utah; Mallory's injury is 'nothing serious'.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Frederique and Moore are close to returning, per Cristobal; running back Girard Pringle is entering the transfer portal.",
+          "change_type": "improved"
         }
       ]
     },
@@ -3485,9 +3477,9 @@
       "title": "2026 CRE capital markets under pressure",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-24",
+      "last_updated": "2026-12-25",
       "updates": 72,
-      "current_state": "Trepp's November multifamily CMBS delinquency rate rose to 8.25% from 8.09% even as the overall rate fell to 7.73%. Marcus & Millichap puts 2027 CRE maturities above $640B, with apartments about $224B (35%). Large trophy loans remain financeable: four of Commercial Observer's 10 largest CMBS financings of 2026 are Manhattan offices. CBRE (October 28) puts the average cap-rate spread to the 10-year at a record-low ~160 bps versus ~325 long run, and expects cap rates to rise at least 40-60 bps.",
+      "current_state": "Trepp's November multifamily CMBS delinquency rate rose to 8.25% from 8.09% even as the overall rate fell to 7.73%. Marcus & Millichap puts 2027 CRE maturities above $640B, with apartments about $224B (35%). Large trophy loans remain financeable: four of Commercial Observer's 10 largest CMBS financings of 2026 are Manhattan offices. CBRE (October 28) puts the average cap-rate spread to the 10-year at a record-low ~160 bps versus ~325 long run, and expects cap rates to rise at least 40-60 bps. Year-end reporting has debt funds cutting spreads to compete for 2027 refinancings.",
       "timeline": [
         {
           "date": "2026-07-24",
@@ -4135,9 +4127,9 @@
       "title": "Panthers' 2026-27 season takes shape",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-22",
+      "last_updated": "2026-12-25",
       "updates": 55,
-      "current_state": "21-11-5 after a 7-5 home loss to St. Louis on December 21 that ended a six-game point streak. Florida led 5-4 early in the third before penalties let the Blues back in. Tkachuk has two goals and two assists in two games since returning.",
+      "current_state": "21-11-5 at the holiday break after a 7-5 home loss to St. Louis on December 21. Tampa Bay visits Saturday, December 26, at 6 p.m.",
       "timeline": [
         {
           "date": "2026-08-22",
@@ -4910,9 +4902,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-24",
-      "updates": 38,
-      "current_state": "S&P 500 closed at 7,378.44 on December 23 (+0.82%), about 5.6% below the October 6 record; Nasdaq Composite 25,028.96 (+1.14%). Chip stocks led the rebound from the December 22 export-bill selloff.",
+      "last_updated": "2026-12-25",
+      "updates": 39,
+      "current_state": "S&P 500 closed at 7,430.93 on December 24 (+0.71%), about 5% below the October 6 record; Nasdaq Composite 25,187.15 (+0.63%). Second straight winning week.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -5103,6 +5095,11 @@
           "date": "2026-12-24",
           "summary": "Stocks rebounded on December 23 despite hot PCE: S&P 500 +0.82% to 7,378.44, Nasdaq +1.14%, Dow above 50,000, with chipmakers leading.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "The S&P 500 rose 0.71% to 7,430.93 in the half session, completing a second straight weekly gain.",
+          "change_type": "improved"
         }
       ]
     },
@@ -5242,9 +5239,9 @@
       "title": "Anthropic's IPO",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-24",
-      "updates": 26,
-      "current_state": "Closed at $152.91 on December 23 (+10.9%), recovering most of a two-day slide and near the December 18 record close of $155.07. Next lockup tranche January 5, 2027.",
+      "last_updated": "2026-12-25",
+      "updates": 27,
+      "current_state": "Closed at a record $157.05 on December 24 (+2.7%), above the previous $155.07 record, after trading above $160. Next lockup tranche January 5, 2027.",
       "timeline": [
         {
           "date": "2026-11-14",
@@ -5375,6 +5372,11 @@
           "date": "2026-12-24",
           "summary": "Rose about 10.9% to $152.91 on December 23, recovering most of the two-day, 11% slide.",
           "change_type": "reversed"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Record close of $157.05 on December 24, fully erasing the week's slide.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -5424,9 +5426,9 @@
       "title": "Section 301 overcapacity tariffs",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-24",
-      "updates": 4,
-      "current_state": "US-China truce extended six months to July 10, 2027, announced by Bessent and Greer on December 23; Beijing had not confirmed as of early reports and no new concessions were specified. Section 301 overcapacity tariffs proposed November 25 remain pending, with hearings in January 2027.",
+      "last_updated": "2026-12-25",
+      "updates": 5,
+      "current_state": "US-China truce extended to July 10, 2027, announced by Washington December 23 and confirmed by China's commerce ministry December 24. A US official says it does not cover export controls. Section 301 overcapacity tariffs proposed November 25 remain pending, with hearings in January 2027.",
       "timeline": [
         {
           "date": "2026-11-27",
@@ -5446,6 +5448,11 @@
         {
           "date": "2026-12-24",
           "summary": "Bessent and Greer announced a six-month extension of the US-China truce, from January 10 to July 10, 2027. Al Jazeera reported China had yet to confirm.",
+          "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "China's commerce ministry confirmed the truce extension on December 24.",
           "change_type": "advanced"
         }
       ]
@@ -5575,9 +5582,9 @@
       "title": "Chip export control bill and US-China technology limits",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-24",
-      "updates": 2,
-      "current_state": "Passed the Senate by unanimous consent and the House 331-0 on December 21. Trump says it would 'likely cause a large-scale trade war, and worse' but has not said he will veto it; reports put his deadline at January 1. The Senate plans pro forma sessions to prevent a pocket veto, so inaction would make it law.",
+      "last_updated": "2026-12-25",
+      "updates": 3,
+      "current_state": "Trump told NBC News on December 24 that he will sign the Export Controls Modernization Act, despite warning of a trade war; no signing reported as of early December 25. China threatens 'resolute countermeasures' and is reportedly weighing rare earth curbs up to a full ban.",
       "timeline": [
         {
           "date": "2026-12-23",
@@ -5588,6 +5595,11 @@
           "date": "2026-12-24",
           "summary": "Trump warned the bill could cause a large-scale trade war. Reports put the deadline to sign or veto at January 1; the Senate plans brief sessions to block a pocket veto.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-25",
+          "summary": "Trump committed to signing the bill on December 24. Beijing repeated its threat of countermeasures.",
+          "change_type": "reversed"
         }
       ]
     },
@@ -5627,7 +5639,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-12-24T09:30:00-05:00",
+    "content_freshness": "2026-12-25T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
