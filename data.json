@@ -1,39 +1,36 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-12-27",
-    "date": "2026-12-27",
-    "type": "weekly",
-    "generated_at": "2026-12-27T09:30:00-05:00",
+    "id": "2026-12-28",
+    "date": "2026-12-28",
+    "type": "weekday",
+    "generated_at": "2026-12-28T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
       "greeting": "Good morning, Alex",
       "body_paragraphs": [
-        "Sunday, December 27, and the weekly edition. Most of the week's news came before Christmas, and most of next week's is booked for Wednesday.",
-        "Stocks finished up about 1.8%, a second straight gain, even as the chipmakers lost more than 4%. The bond market kept its own counsel. Core inflation came in at 3.4%, the 10-year stayed above 5%, and the 30-year mortgage reached 7.21%. The House cleared a chip export bill 331 to nothing, the president said he would sign it, Beijing promised chaos, and as far as we can tell the pen has not moved.",
-        "The Gulf did not take the holiday. A tanker was hit off Saudi Arabia today. Iran talks about mines; what outside evidence there is points to missiles and drones.",
-        "In Miami the Heat lost twice by a combined 79 points, and the Panthers restored order last night, 4-1 over Tampa Bay. The Dolphins play at 1 and the Heat at 6.",
-        "Then comes Wednesday: Fed minutes at 2, the Seaquarium closing by day's end, the Canes and Utah at 7:30.",
-        "For the evening, scale. The tallest building in Florida has reached its full height on Biscayne Boulevard, and two ivory birds the size of a thumbnail have turned up after 40,000 years. The long read explains why the year has a number at all.",
-        "On our side, the app sent no stars or dismissals this week, so your interests are weighted as they were. One tap on anything here would change that.",
-        "What deserves attention is the set of three downtown loans. They show who can still borrow, which is most of what 2027 will be about."
+        "The United States bombed Havana overnight. American F-35s hit a naval shipyard in the port at about 2:30 a.m., and before sunrise there were pots and pans outside Versailles. No casualty count has been published that we could find, and the damage has not been independently assessed. Trump says he plans no further strikes unless Cuba answers.",
+        "A correction of emphasis is due. The buildup had been reported for days, and this page did not mention it. It should have.",
+        "The other reversal came from the same man's phone. Trump will not sign the chip export bill he had promised to sign, and it will become law without him. Stock futures are lower, tech most of all, which suggests traders are more worried about Beijing than Havana. In the Gulf, a US offer of direct talks with Iran is now public and so far refused.",
+        "The teams offered no relief. The Heat led by 22 and lost. The Dolphins led late, lost, and all but secured the first pick. The Panthers host Nashville at 7.",
+        "What deserves attention today is the gap between what has been announced and what has been shown. Tonight's pages take it slowly: what was known about the drones, what Cuban Miami was already carrying, and José Martí, who wrote about both countries from New York."
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-wednesday-december-30",
-          "label": "Why Wednesday is crowded"
+          "target_id": "theme-us-strikes-cuba",
+          "label": "What happened in Havana"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-downtown-miami-loans",
-          "label": "Three downtown loans, read together"
+          "target_id": "theme-miami-after-the-strike",
+          "label": "What it means in Miami today"
         },
         {
-          "target_type": "rabbit_hole",
-          "target_id": "rh-2026-12-27",
-          "label": "Who decided to number the years"
+          "target_type": "theme",
+          "target_id": "theme-cuba-drone-evidence",
+          "label": "What is claimed, and what is shown"
         }
       ]
     },
@@ -41,447 +38,510 @@
       {
         "label": "S&P 500",
         "value": "7,430.93",
-        "change": "+0.71% Thursday; about +1.8% on the week",
-        "observed": "Close, Thursday, December 24, 2026 (AP)",
-        "note": "Highest close since November 13, about 5% below the October 6 record. Trading resumes tomorrow."
+        "change": "+0.71% Thursday; futures down roughly 0.3% to 0.5% early today",
+        "observed": "Close, Thursday, December 24, 2026",
+        "note": "Last close. Futures figures are from before the open."
       },
       {
         "label": "Nasdaq Composite",
         "value": "25,187.15",
-        "change": "+0.63% Thursday; about +1.2% on the week",
+        "change": "+0.63% Thursday; Nasdaq-100 futures lower, by 0.4% to 1.2% in various reports",
         "observed": "Close, Thursday, December 24, 2026 (AP)",
-        "note": "Last close, after a shortened session. Trading resumes tomorrow."
+        "note": "Last close. Chip stocks are the likely pressure point today."
       },
       {
         "label": "10-year Treasury",
         "value": "about 5.03%",
         "change": "Little changed Thursday",
-        "observed": "Thursday, December 24, 2026 (reports list 5.02% to 5.03%)",
-        "note": "Last trading day. Freddie Mac's 30-year mortgage average is 7.21%."
+        "observed": "Thursday, December 24, 2026 (reports list 5.02% to 5.04%)",
+        "note": "No firm Monday quote at press time."
       },
       {
         "label": "FOMC",
         "value": "4.00%-4.25%",
-        "change": "Next decision Wednesday, January 27, 2027 (31 days); 25 bp hike priced at roughly 85%",
-        "observed": "CME FedWatch as cited in week-end reports; no trading since Thursday",
-        "note": "December 8-9 meeting minutes are due Wednesday, December 30, at 2 p.m."
+        "change": "Next decision Wednesday, January 27, 2027 (30 days); 25 bp hike priced at roughly 85%",
+        "observed": "Market pricing as cited in reports, December 28, 2026",
+        "note": "December minutes are due Wednesday, December 30, at 2 p.m."
       },
       {
         "label": "Brent crude",
-        "value": "$90.80",
-        "change": "+$0.15 Thursday",
-        "observed": "February settlement, Thursday, December 24, 2026",
-        "note": "Last settlement. Futures reopen this evening, after further reports of attacks on tankers."
+        "value": "about $90.25",
+        "change": "-0.6% from Thursday's $90.80 settlement",
+        "observed": "Early trading (0139 GMT), Monday, December 28, 2026 (Reuters)",
+        "note": "Quoted before the Havana strike. Later reports range from about $88 to $92."
       }
     ],
     "public_day_context": {
-      "date_label": "Sunday, December 27, 2026",
-      "weather": "Mostly cloudy with a high in the mid-to-upper 70s and roughly a one-in-four chance of rain (The Weather Channel).",
-      "public_event": "Dolphins host the Chargers, 1 p.m.; Heat host Charlotte, 6 p.m. Last day of the Miccosukee Indian Arts & Crafts Festival, 10 a.m. to 5 p.m. Thursday: The Countdown at Bayfront Park from 5 p.m., with the Big Orange going up the InterContinental at midnight."
+      "date_label": "Monday, December 28, 2026",
+      "weather": "Sunny and dry, with a high around 70 and a low near 59 (South Florida Reporter).",
+      "public_event": "Panthers host Nashville, 7 p.m., Amerant Bank Arena. Cuban airspace is closed to US airlines until at least 2 p.m.; expect crowds around Versailles. Wednesday: Fed minutes at 2, the Seaquarium closing, Canes-Utah at 7:30."
     },
     "what_changed": [
       {
-        "id": "wc-2026-12-27-panthers",
-        "thread_id": "thread-panthers-2026-27-season",
-        "change_type": "improved",
-        "title": "The gap on Tampa Bay doubles",
-        "previous_state": "Florida led the Lightning by two points going into the game.",
-        "current_state": "Florida won 4-1 and leads by four.",
-        "why_it_matters": "A loss would have left the two level.",
-        "confidence": "high",
-        "source": {
-          "publisher": "NHL.com",
-          "url": "https://www.nhl.com/news/tampa-bay-lightning-florida-panthers-game-recap-december-26-2026"
-        }
-      },
-      {
-        "id": "wc-2026-12-27-hormuz",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "change_type": "worsened",
-        "title": "A tanker is hit off Jubail",
-        "previous_state": "Iran claimed 14 vessels had struck mines, with nothing independently verified.",
-        "current_state": "UKMTO reports a tanker hit by an unknown projectile 69 nautical miles off Jubail, crew safe; Iran claims two more mine strikes.",
-        "why_it_matters": "The confirmed incident is a projectile, not a mine, and it is on the Saudi side of the Gulf.",
-        "confidence": "high",
-        "source": {
-          "publisher": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-unknown-projectile-off-saudi-arabia-says-monitor/"
-        }
-      },
-      {
-        "id": "wc-2026-12-27-heat-hornets",
-        "thread_id": "thread-heat-giannis-era",
+        "id": "wc-2026-12-28-cuba",
+        "thread_id": "thread-us-cuba-strike",
         "change_type": "new",
-        "title": "Charlotte arrives short-handed",
-        "previous_state": "The Heat were due to host the Hornets after two routs, with no injury news.",
-        "current_state": "Knueppel, White and Diabate are listed out for Charlotte, and Allen in the latest reports.",
-        "why_it_matters": "It is a gentler game than the last two, so a third bad night would be harder to explain.",
+        "title": "The US strikes Havana",
+        "previous_state": "As of Saturday, Trump was saying he would decide on Cuba within a couple of weeks.",
+        "current_state": "F-35s hit a naval shipyard in Havana's port overnight; Trump says no further strikes are planned unless Cuba retaliates.",
+        "why_it_matters": "It is the largest story in Miami, and it is hours old.",
+        "confidence": "high",
+        "source": {
+          "publisher": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
+        }
+      },
+      {
+        "id": "wc-2026-12-28-chip-bill",
+        "thread_id": "thread-chip-export-bill",
+        "change_type": "reversed",
+        "title": "The signature is withdrawn, the law is not",
+        "previous_state": "Trump had said on December 24 that he would sign the chip export bill.",
+        "current_state": "He now says he will not sign and will let it become law in early January.",
+        "why_it_matters": "The limits on China sales arrive either way.",
+        "confidence": "high",
+        "source": {
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
+        }
+      },
+      {
+        "id": "wc-2026-12-28-iran-talks",
+        "thread_id": "thread-iran-hormuz-crisis",
+        "change_type": "advanced",
+        "title": "A US offer to Iran becomes public",
+        "previous_state": "No direct talks were known to be on offer.",
+        "current_state": "Reuters reports that Vance proposed them this month; Iran refuses unless sanctions and the blockade end.",
+        "why_it_matters": "Oil slipped on the report even as another tanker was hit.",
         "confidence": "medium",
         "source": {
-          "publisher": "Fox Sports 940 Miami",
-          "url": "https://foxsports940.iheart.com/content/2026-12-27-hornets-vs-heat-injury-report-dec-27/"
+          "publisher": "CNBC (Reuters)",
+          "url": "https://www.cnbc.com/2026/12/28/oil-price-today-wti-brent-hormuz.html"
+        }
+      },
+      {
+        "id": "wc-2026-12-28-heat",
+        "thread_id": "thread-heat-giannis-era",
+        "change_type": "worsened",
+        "title": "Three losses in a row for the Heat",
+        "previous_state": "20-11, with a short-handed Charlotte coming in.",
+        "current_state": "Lost 129-123 after leading by 22.",
+        "why_it_matters": "The three-point defense is now the coach's stated problem.",
+        "confidence": "high",
+        "source": {
+          "publisher": "Hot Hot Hoops",
+          "url": "https://hothothoops.com/2026/12/27/heat-lose-to-hornets-129-123-drop-their-third-straight-game/"
+        }
+      },
+      {
+        "id": "wc-2026-12-28-dolphins",
+        "thread_id": "thread-dolphins-hafley-rebuild",
+        "change_type": "advanced",
+        "title": "The first pick is nearly Miami's",
+        "previous_state": "ESPN gave the 1-13 Dolphins a 68% chance at No. 1.",
+        "current_state": "1-14 after a 22-20 loss, and about 98%.",
+        "why_it_matters": "One more loss, to Buffalo, would settle it.",
+        "confidence": "high",
+        "source": {
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/chargers-win-means-98-no-174022357.html"
         }
       }
     ],
     "themes": [
       {
-        "id": "theme-week-in-markets",
+        "id": "theme-us-strikes-cuba",
         "affinity": "morning",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "Stocks gained 1.8% in a week when chips lost 4.4%",
-        "importance": 0.86,
-        "thesis": "The S&P 500 put together a second straight winning week without any help from the chipmakers.",
-        "synthesis": "The index closed Thursday at 7,430.93, up about 1.8% on the week and its highest finish since November 13. The Philadelphia semiconductor index fell about 4.4% over the same four sessions, after Congress sent new China export limits to the president. Rates offered no help: November core PCE came in at 3.4%, the 10-year ended near 5.03%, and Freddie Mac's 30-year mortgage average rose to 7.21%.",
-        "new_today": "The full-week tally. Nothing has traded since Thursday.",
-        "why_it_matters": "A rally that broadens while the chipmakers fall is sturdier than one carried by five names, at least for a week. The part that touches your desk did not improve: base rates finished higher than they began, and a January hike is still priced near 85%.",
-        "thread_id": "thread-fed-rate-path",
-        "confidence": "medium",
+        "topic": "miami",
+        "topic_label": "Miami Life & Culture",
+        "title": "The United States bombs a shipyard in Havana",
+        "importance": 0.99,
+        "thesis": "American F-35s struck a naval shipyard in Havana's port overnight, in what AP calls the most direct confrontation between the two countries since the Bay of Pigs.",
+        "synthesis": "Residents reported about six explosions around 2:30 a.m., with smoke over the Casablanca district across the harbor. Trump said the strike destroyed a site where Cuba was building and testing attack drones, and warned of a far more severe attack if Havana retaliates. He has told the Wall Street Journal that he is not seeking further strikes for now. Cuba's foreign ministry called it an unjustified act of aggression. President Díaz-Canel said Cuba does not want war but does not fear it.",
+        "new_today": "All of it. We found no casualty count and no independent assessment of the damage as this went out.",
+        "why_it_matters": "This is 230 miles from your desk, and many people you work and eat with have family there. The next fact that matters is whether Havana answers. Trump says it wants to talk; Cuba had not publicly confirmed that.",
+        "thread_id": "thread-us-cuba-strike",
+        "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "AP via WTOP",
-            "headline": "How major US stock indexes fared Wednesday 12/23/2026",
-            "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-wednesday-12-23-2026/"
+            "publisher": "PBS NewsHour",
+            "headline": "Trump says U.S. has launched strikes on Cuba after months of rising tensions",
+            "url": "https://www.pbs.org/newshour/politics/trump-says-u-s-has-launched-strikes-on-cuba-after-months-of-rising-tensions"
           },
           {
-            "role": "analysis",
-            "publisher": "Swingfolio",
-            "headline": "US Weekend Wrap 26 Dec 2026: S&P 500 +1.78%",
-            "url": "https://swingfolio.com/daily/us/2026-12-26/weekend"
+            "role": "primary_reporting",
+            "publisher": "NBC News",
+            "headline": "U.S. launches military strike on Cuba",
+            "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710"
           },
           {
             "role": "background",
-            "publisher": "Yahoo Finance (Reuters)",
-            "headline": "Investors eye Fed minutes to close out volatile US stocks year",
-            "url": "https://finance.yahoo.com/economy/policy/articles/investors-eye-fed-minutes-close-100330836.html"
+            "publisher": "Al Jazeera",
+            "headline": "US strikes Cuba live: Trump announces Havana port attacks",
+            "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba"
+          },
+          {
+            "role": "background",
+            "publisher": "CNBC",
+            "headline": "Trump says U.S. launched a 'precision strike' against Cuba",
+            "url": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html"
           }
         ]
       },
       {
-        "id": "theme-wednesday-december-30",
+        "id": "theme-miami-after-the-strike",
+        "affinity": "morning",
+        "topic": "miami",
+        "topic_label": "Miami Life & Culture",
+        "title": "In Miami: pots and pans at Versailles, and no flights to Havana",
+        "importance": 0.95,
+        "thesis": "Little Havana was in the street before dawn, the airport is open, and Cuban airspace is closed to US airlines.",
+        "synthesis": "Crowds gathered outside Versailles with flags and cookware while police set up a line. American canceled all 24 of its Monday flights to and from Cuba after the FAA barred US carriers from Havana's airspace, a notice reported to run until 2 p.m. Eastern. Miami International was operating normally Monday morning. Rep. Carlos Gimenez backed the strike \"150%\"; the Miami-Dade Democratic Party called it \"unprovoked, illegal and dangerous.\"",
+        "new_today": "The celebration, the cancellations and the airspace notice.",
+        "why_it_matters": "If you are driving, allow for Calle Ocho near 35th Avenue. If you are flying, check first, since some routes into Miami were already being adjusted around military activity last week. And ask before assuming how anyone feels: joy and fear for relatives can sit in the same person.",
+        "thread_id": "thread-us-cuba-strike",
+        "confidence": "high",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "CBS Miami",
+            "headline": "Live updates on U.S. military action in Cuba: What's next and how is South Florida reacting?",
+            "url": "https://www.cbsnews.com/miami/live-updates/cuba-military-strike-updates-south-florida-reactions/"
+          },
+          {
+            "role": "local_perspective",
+            "publisher": "WPLG Local 10",
+            "headline": "Cuban Americans celebrate outside Versailles in Miami after Trump announces military strike on Cuba",
+            "url": "https://www.local10.com/news/local/2026/12/28/cuban-americans-celebrate-outside-versailles-in-miami-after-trump-announces-military-strike-on-cuba/"
+          },
+          {
+            "role": "background",
+            "publisher": "Travelling for Business",
+            "headline": "Cuba airspace closed to US airlines after Trump strike",
+            "url": "https://travellingforbusiness.co.uk/news/cuba-airspace-us-airlines-ban/"
+          }
+        ]
+      },
+      {
+        "id": "theme-chip-bill-unsigned",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Everything is scheduled for Wednesday",
-        "importance": 0.85,
-        "thesis": "The Fed minutes, the Seaquarium closing and the Fiesta Bowl all fall on December 30, with the reported deadline on the chip bill two days behind them.",
-        "synthesis": "At 2 p.m. the Fed publishes the minutes of its December 8-9 meeting; nine officials projected two more hikes in 2027 and eight projected three. By the end of the day Terra's affiliate must close its bankruptcy-court purchase of the Seaquarium, or the 99-year lease the mayor signed does not take effect. At 7:30 p.m. the Canes play unbeaten Utah in Glendale, favored by about a point and a half. Trump has until January 1, by most reports, to act on the chip export bill he says he will sign; we found no report this morning that he has.",
-        "new_today": "The calendar itself. The chip bill was still unsigned in the latest reports we found, dated December 26.",
-        "why_it_matters": "Two of the four are close to your work. In the minutes, look for how the two-hike and three-hike camps argue, since the distance between them is the range on next year's cost of debt. At the Seaquarium, a signed lease is not a closed deal, and you know the difference better than most.",
+        "title": "Trump will not sign the chip bill. It becomes law anyway",
+        "importance": 0.88,
+        "thesis": "Three days after promising his signature, the president called the export bill \"bad and dangerous\" and said he would let it take effect without him.",
+        "synthesis": "Trump posted the reversal on Sunday. A bill the president neither signs nor vetoes within ten days, Sundays excepted, becomes law while Congress is in session, which reports place around January 1 or 2. The Export Controls Modernization Act bars sales of the most advanced AI chips to China and tightens the rules on lesser ones and on chipmaking equipment. Beijing has threatened countermeasures.",
+        "new_today": "The refusal to sign. The legal result, on current reporting, is the same.",
+        "why_it_matters": "For markets the bill was the news and the signature was theater. What remains open is Beijing's reply, with rare earths the lever most often mentioned, and whether a president who disowns a law will enforce it with any energy.",
         "thread_id": "thread-chip-export-bill",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Newsquawk",
-            "headline": "Primer: FOMC Minutes due Wednesday December 30th at 19:00GMT/14:00EST",
-            "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "Islander News",
-            "headline": "Levine Cava signs 99-year Seaquarium lease despite pleas",
-            "url": "https://www.islandernews.com/news/keybiscayne/its-signed-levine-cava-inks-99-year-seaquarium-lease/article_18c7e06e-00ac-4233-ab37-1c4ff820cf72.html"
+            "publisher": "CNBC",
+            "headline": "Trump says he will let export-control bill become law without his signature",
+            "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
           },
           {
             "role": "background",
-            "publisher": "Axios",
-            "headline": "China warns of \"chaos\" if Trump signs chip exports bill",
-            "url": "https://www.axios.com/2026/12/25/china-us-chips-rare-earths"
+            "publisher": "ABC News",
+            "headline": "Trump says he won't sign chip export control bill but will let it become law",
+            "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
           },
           {
-            "role": "background",
-            "publisher": "VSiN",
-            "headline": "Miami vs. Utah CFP Prediction: Fiesta Bowl December 30, 2026",
-            "url": "https://vsin.com/college-football/miami-vs-utah-cfp-prediction-fiesta-bowl-december-30-2026/"
+            "role": "analysis",
+            "publisher": "Al Jazeera",
+            "headline": "Trump refuses to sign US Congress's effort to restrict chip sales to China",
+            "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china"
           }
         ]
       },
       {
-        "id": "theme-hormuz-red-sea-front",
+        "id": "theme-last-trading-week",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "One tanker with a location, and two more without names",
-        "importance": 0.72,
-        "thesis": "A British maritime agency says a tanker was hit by an unknown projectile off Saudi Arabia, while Iran's navy claims two more ships struck its mines.",
-        "synthesis": "UKMTO reported today that the tanker was struck in the engine room 69 nautical miles northeast of Jubail, starting a fire on deck; the crew is safe. A similar strike was reported in roughly the same waters on December 25. Iran's claim of two more burning tankers east of Hormuz came, like the earlier ones, without independent confirmation. An AFP review of some 200 attacks on shipping, published December 19, found no evidence of mines and pointed to missiles and drones.",
-        "new_today": "The Jubail strike, and the latest Iranian mine claim.",
-        "why_it_matters": "The distinction matters to insurers. A mine closes a lane until somebody sweeps it; a missile is a risk you can price by the voyage. Brent last settled at $90.80 on Thursday, so tonight's futures open is the first reaction to a busy holiday weekend.",
+        "title": "Futures slip, and most of the slip is in tech",
+        "importance": 0.84,
+        "thesis": "Markets are treating Havana as contained and the chip bill as the thing to sell.",
+        "synthesis": "In early trading S&P 500 futures were down between 0.3% and 0.5%, and Nasdaq-100 futures by more, with reports ranging from 0.4% to 1.2%. Gold fell about 1%, which is not what it does when investors are frightened. The S&P starts from 7,430.93, and the 10-year from about 5.03%. Four sessions remain in 2026, and volume will be thin in all of them.",
+        "new_today": "The first prices since Thursday, taken before the open and moving.",
+        "why_it_matters": "A thin week exaggerates everything, so be slow to read a verdict into it. For your desk the date is still Wednesday at 2 p.m., when the Fed publishes its December minutes with a January hike priced near 85%.",
+        "thread_id": "thread-ai-regulation-selloff",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "CNBC",
+            "headline": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike",
+            "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
+          },
+          {
+            "role": "background",
+            "publisher": "WAPT",
+            "headline": "World shares are mixed and US futures slip after US launches strikes on Cuba",
+            "url": "https://www.wapt.com/article/stocks-us-cuba-strike/74801357"
+          },
+          {
+            "role": "background",
+            "publisher": "Newsquawk",
+            "headline": "Primer: FOMC Minutes due Wednesday December 30th",
+            "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est"
+          }
+        ]
+      },
+      {
+        "id": "theme-iran-direct-talks",
+        "affinity": "morning",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "Washington offers Iran direct talks, and Tehran names its price",
+        "importance": 0.78,
+        "thesis": "The first sign of a door in the Gulf comes with seven conditions attached.",
+        "synthesis": "A senior Iranian official told Reuters that Vice President Vance proposed direct talks in a message earlier this month. Iran's foreign ministry says there will be none unless sanctions are lifted and the US naval blockade ends, two subjects it says the offer left out. Brent eased about 0.6% overnight, to roughly $90.25. At sea nothing has eased: UKMTO reported another tanker hit by an unknown projectile, this one in the Strait of Hormuz, with the crew safe.",
+        "new_today": "The Vance message and Iran's public answer.",
+        "why_it_matters": "Oil near $90 is one reason core inflation is at 3.4% and your base rate is where it is. A talks headline is worth a dollar or two on the barrel. Reopening the strait would be worth a good deal more.",
         "thread_id": "thread-iran-hormuz-crisis",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "The Times of Israel",
-            "headline": "Tanker struck by unknown projectile off Saudi Arabia, says monitor",
-            "url": "https://www.timesofisrael.com/liveblog_entry/tanker-struck-by-unknown-projectile-off-saudi-arabia-says-monitor/"
-          },
-          {
-            "role": "background",
-            "publisher": "Al Jazeera",
-            "headline": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
-            "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+            "publisher": "CNBC (Reuters)",
+            "headline": "Oil falls as U.S. push for direct talks with Iran reduces Middle East tensions",
+            "url": "https://www.cnbc.com/2026/12/28/oil-price-today-wti-brent-hormuz.html"
           },
           {
             "role": "counterpoint",
-            "publisher": "Iran International",
-            "headline": "Iran says three tankers hit mines near Hormuz",
-            "url": "https://www.iranintl.com/en/202612260274"
+            "publisher": "Investing.com (Reuters)",
+            "headline": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
+            "url": "https://investing.com/news/commodities-news/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-5104322"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "ANI",
+            "headline": "Tanker hit by projectile in Strait of Hormuz, UKMTO reports crew safe",
+            "url": "https://www.aninews.in/news/world/middle-east/tanker-hit-by-projectile-in-strait-of-hormuz-ukmto-reports-crew-safe20261228141531/"
           }
         ]
       },
       {
-        "id": "theme-panthers-lightning",
+        "id": "theme-heat-hornets-collapse",
         "affinity": "morning",
         "topic": "sports",
         "topic_label": "Miami Sports",
-        "title": "Panthers 4, Lightning 1, and 141 penalty minutes",
-        "importance": 0.76,
-        "thesis": "Florida beat Tampa Bay with ease and moved four points clear of it in the Atlantic Division.",
-        "synthesis": "The Panthers scored the first three goals and gave up 16 shots all night. Matthew Tkachuk had three assists, his brother Brady scored for his 500th NHL point, and Reinhart, Verhaeghe and Marchand had the others. Jacob Markstrom is 10-1-1 in his last 12 starts. Tampa Bay took 95 of the 141 penalty minutes; Florida got 12 power plays out of it and scored on three.",
-        "new_today": "The result. By our count Florida is 22-11-5.",
-        "why_it_matters": "They needed a regulation win to make the gap mean something, and got one that was not close. Nashville visits tomorrow at 7 and Buffalo on Wednesday at 7, half an hour before the Canes kick off.",
-        "thread_id": "thread-panthers-2026-27-season",
+        "title": "The Heat lead by 22 and lose by six",
+        "importance": 0.74,
+        "thesis": "Miami's third straight loss came at home, against a Charlotte team missing several of its starters.",
+        "synthesis": "The Hornets won 129-123. Miami was up 22 with 6:20 left in the second quarter and lost the third 38-19. Brandon Miller scored 33 and Grayson Allen, listed out in some reports before the game, had 24. Giannis finished with 27, Adebayo with 26. Spoelstra said the team has not defended the three-point line consistently. Giannis said it was spirit that dropped.",
+        "new_today": "The result. By our count Miami is 20-12.",
+        "why_it_matters": "We said yesterday that a depleted opponent would be a fair test of the mood. The mood failed it. The next two are in Dallas tomorrow at 8 and Oklahoma City on Thursday at 8, and neither is a place to go looking for one.",
+        "thread_id": "thread-heat-giannis-era",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "NHL.com",
-            "headline": "Brady Tkachuk scores for 500th NHL point, Panthers cruise past Lightning",
-            "url": "https://www.nhl.com/news/tampa-bay-lightning-florida-panthers-game-recap-december-26-2026"
+            "publisher": "Hot Hot Hoops",
+            "headline": "Heat lose to Hornets 129-123, drop their third straight game",
+            "url": "https://hothothoops.com/2026/12/27/heat-lose-to-hornets-129-123-drop-their-third-straight-game/"
           },
           {
-            "role": "local_perspective",
-            "publisher": "Florida Hockey Now",
-            "headline": "Boxing Day: Panthers Drop Lightning as Rivalry Gets Back on Track",
-            "url": "https://floridahockeynow.com/florida-panthers-4-tampa-lightning-1-dec-26-2026-sunrise-game-recap-summary/"
+            "role": "primary_reporting",
+            "publisher": "NBA.com",
+            "headline": "Charlotte Hornets vs Miami Heat box score",
+            "url": "https://www.nba.com/game/cha-vs-mia-0022600448/box-score"
           },
+          {
+            "role": "background",
+            "publisher": "ClutchPoints",
+            "headline": "Giannis Antetokounmpo gets real on Heat's 'spirit' in collapse to the Hornets",
+            "url": "https://clutchpoints.com/nba/heat-news-giannis-antetokounmpo-miamis-spirit-collapse-to-hornets"
+          }
+        ]
+      },
+      {
+        "id": "theme-dolphins-first-pick",
+        "affinity": "morning",
+        "topic": "sports",
+        "topic_label": "Miami Sports",
+        "title": "Dolphins 20, Chargers 22, and the first pick all but won",
+        "importance": 0.68,
+        "thesis": "A last-seconds miss from 58 yards left Miami 1-14 and about 98% likely to draft first.",
+        "synthesis": "The Dolphins led late. With 1:51 left a deflected Malik Willis pass was intercepted, and 16 seconds later Cameron Dicker kicked the Chargers ahead. Daniel Carlson's answer from 58 yards missed. Coach Jeff Hafley was described afterward as \"gutted.\" ESPN's model now gives Miami about a 98% chance at the No. 1 pick, against 68% before the game.",
+        "new_today": "The result and the odds. A loss to Buffalo next week would settle it.",
+        "why_it_matters": "The franchise got what it needed and the players got nothing they wanted. It is worth something that they were visibly trying to win.",
+        "thread_id": "thread-dolphins-hafley-rebuild",
+        "confidence": "high",
+        "sources": [
           {
             "role": "primary_reporting",
             "publisher": "ESPN",
-            "headline": "Panthers 4-1 Lightning (Dec 26, 2026) Game Recap",
-            "url": "https://www.espn.com/nhl/recap?gameId=401892994"
-          }
-        ]
-      },
-      {
-        "id": "theme-miami-sports-sunday",
-        "affinity": "morning",
-        "topic": "sports",
-        "topic_label": "Miami Sports",
-        "title": "Dolphins at 1, Heat at 6",
-        "importance": 0.66,
-        "thesis": "One Miami team plays today for a draft pick, whether or not it wants to, and the other for its self-respect.",
-        "synthesis": "The 1-13 Dolphins host the 2-12 Chargers with Malik Willis back at quarterback and guard Jonah Savaiinaea out. Most books favor the Chargers by about four. At 6 the 20-11 Heat host Charlotte, 12-18 and missing Kon Knueppel, Coby White and Moussa Diabate, with Grayson Allen also listed out in the latest reports. Miami's own injury list was empty in most reports, though one projection had Andrew Wiggins questionable.",
-        "new_today": "Charlotte's injury list. Inactives for the 1 p.m. game were not final when this was written.",
-        "why_it_matters": "The Heat gave up 21 threes in each of their last two games and lost them by a combined 79 points. A depleted opponent makes tonight a poor test of the defense but a fair test of the mood.",
-        "thread_id": "thread-heat-giannis-era",
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "Miami Dolphins",
-            "headline": "Injury Report: Week 16 Dolphins vs Chargers",
-            "url": "https://www.miamidolphins.com/news/injury-report-week-16-dolphins-vs-chargers"
+            "headline": "Chargers 22-20 Dolphins (Dec 27, 2026) Game Recap",
+            "url": "https://www.espn.com/nfl/recap?gameId=401873150"
           },
           {
-            "role": "primary_reporting",
-            "publisher": "Fox Sports 940 Miami",
-            "headline": "Hornets vs. Heat Injury Report",
-            "url": "https://foxsports940.iheart.com/content/2026-12-27-hornets-vs-heat-injury-report-dec-27/"
+            "role": "local_perspective",
+            "publisher": "Miami Dolphins",
+            "headline": "Game Recap: Dolphins Fight but Fall to Chargers, 22-20",
+            "url": "https://www.miamidolphins.com/news/game-recap-dolphins-fight-but-fall-to-chargers-22-20"
           },
           {
             "role": "analysis",
-            "publisher": "DraftKings Network",
-            "headline": "Los Angeles Chargers vs. Miami Dolphins prediction, pick for NFL Week 16",
-            "url": "https://dknetwork.draftkings.com/2026/12/26/los-angeles-chargers-vs-miami-dolphins-prediction-pick-for-nfl-week-16-on-sunday-12-27-26/"
+            "publisher": "Yahoo Sports",
+            "headline": "Chargers' win means 98% No. 1 pick odds for Dolphins",
+            "url": "https://sports.yahoo.com/nfl/articles/chargers-win-means-98-no-174022357.html"
           }
         ]
       },
       {
-        "id": "theme-downtown-miami-loans",
+        "id": "theme-cuba-drone-evidence",
         "affinity": "evening",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "Three downtown loans, read together",
-        "importance": 0.8,
-        "thesis": "In about six weeks lenders put roughly $280 million into two Miami office towers and a development site, and each loan says something different about what they believe.",
-        "synthesis": "In November RFR refinanced 100 Biscayne for $101 million, nine months after listing it at $130 million; the owner says occupancy has gone from under 60% to about 90%. On December 1 BHI announced a $100 million loan on Gatsby's 800 Brickell, which one report says cost $125.5 million in 2019. Then last week Northwind lent RFR $77.5 million on 146 Biscayne, a 25,000-square-foot lot planned for a 75-story Foster + Partners condo and hotel tower. That one retires the existing debt and pays for predevelopment. It does not announce a construction start.",
-        "new_today": "Not breaking news. The Northwind loan was reported December 21 to 23, and it and 800 Brickell are new to this page.",
-        "why_it_matters": "Set this beside Trepp's estimate that 58.7% of the CMBS balance facing hard maturity in December could not be refinanced at its current size. Credit is available to the leased building and to the well-sponsored story, and scarce in between. Notice, too, that an owner who tried to sell at $130 million borrowed $101 million instead. Prices here come from press reports, not appraisals.",
-        "thread_id": "thread-cre-capital-markets-2026",
+        "topic": "miami",
+        "topic_label": "Miami Life & Culture",
+        "title": "What was known about Cuba's drones a week ago",
+        "importance": 0.86,
+        "thesis": "The case for the strike moved from \"we don't know\" to destroyed in six days, and the public evidence has not kept pace.",
+        "synthesis": "On December 22 Trump told Politico the US would probably act if Cuba had weapons, adding, \"We don't know that for a fact yet.\" Early this morning he said a drone site was gone. The two claims in between are different. Axios reported in May, citing classified intelligence, that Cuba had acquired more than 300 drones from Russia and Iran. That Cuba was building its own is the administration's assertion, repeated today by Defense Secretary Hegseth, and we found no independent confirmation of it.",
+        "new_today": "Hegseth's statement that Cuba was covertly assembling and testing attack drones. Evidence may yet be published.",
+        "why_it_matters": "Buying, storing and building are three separate facts, and today's coverage will blur them. The exercise is the same one a sponsor's pro forma deserves: mark which sentences have a source and which have an adjective.",
+        "thread_id": "thread-us-cuba-strike",
         "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Commercial Observer",
-            "headline": "Aby Rosen's RFR Holding Lands $78M Pre-Dev Loan for Miami Tower",
-            "url": "https://commercialobserver.com/2026/12/aby-rosen-rfr-holding-146-biscayne-miami/"
+            "publisher": "Yahoo News",
+            "headline": "Trump downplays immediate Cuba operation",
+            "url": "https://www.yahoo.com/news/politics/articles/trump-downplays-immediate-cuba-operation-235055145.html"
           },
           {
-            "role": "local_perspective",
-            "publisher": "Florida YIMBY",
-            "headline": "$77.5 Million in Predevelopment Financing Secured for Planned 1,008-Foot Supertall in Downtown Miami",
-            "url": "https://floridayimby.com/2026/12/77-5-million-in-predevelopment-financing-secured-for-planned-1008-foot-supertall-in-downtown-miami.html"
-          },
-          {
-            "role": "background",
-            "publisher": "CommercialCafe",
-            "headline": "Gatsby Florida Secures Loan for Miami Office",
-            "url": "https://www.commercialcafe.com/blog/gatsby-secures-loan-800-brickell/"
+            "role": "analysis",
+            "publisher": "Nacionale",
+            "headline": "Does Cuba have missiles and drones? What US intelligence has said about Trump's claim",
+            "url": "https://www.nacionale.com/en/articles/does-cuba-have-missiles-and-drones-what-us-intelligence-says-trump-claim"
           },
           {
             "role": "background",
-            "publisher": "Connect CRE",
-            "headline": "Biscayne Bay Office Building Investors Lands $101M Refi",
-            "url": "https://www.connectcre.com/stories/biscayne-bay-office-building-investors-lands-101m-refi/"
+            "publisher": "TIME",
+            "headline": "Cuba Warns Against U.S. Invasion as Trump Weighs Military Action",
+            "url": "https://time.com/article/2026/12/26/cuba-warns-against-u-s-invasion-as-trump-weighs-military-action/"
           }
         ]
       },
       {
-        "id": "theme-waldorf-topping-out",
+        "id": "theme-cuban-miami-limbo",
         "affinity": "evening",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "The stack of boxes is finished going up",
-        "importance": 0.72,
-        "thesis": "The Waldorf Astoria on Biscayne Boulevard has topped out at 1,049 feet, making it the tallest building in Florida and the state's first supertall.",
-        "synthesis": "Carlos Ott, the Uruguayan-born architect, drew it as nine glass cubes set slightly off one another, with Sieger Suarez as architect of record. Dezeen reports that seven of the nine are glazed and the structure of the last two is complete. It will hold 387 residences and a 205-room hotel, with completion expected in 2028. Two neighbors may follow it up: Ott's proposed 985-foot Delano next door, and the 1,008-foot tower planned at 146 Biscayne.",
-        "new_today": "It topped out on December 16; new to this page.",
-        "why_it_matters": "You will be looking at this building for as long as you live in Miami, so it is worth deciding what you think of it. The offsets are the whole idea. From some angles it is a tower, and from others it looks like something a child has not quite finished.",
-        "thread_id": null,
-        "confidence": "high",
+        "title": "The other thing Cuban Miami has been carrying this year",
+        "importance": 0.76,
+        "thesis": "Before the strike, the subject at many kitchen tables here was whether a cousin would be deported.",
+        "synthesis": "In the New York Review of Books this summer the historians Ada Ferrer and Miriam Pensack described tens of thousands of Cubans in Miami waiting in \"anxious suspension,\" unsure both of what might happen on the island and of their own right to stay here. They open with the death in June 2025 of a Cuban man held at the Krome detention center, who had lived in the United States for 59 years. In July WLRN found exiles split on whether Washington's talk of Cuba as a threat meant action or was meant for their ears.",
+        "new_today": "Nothing here is new. It was written in June and July and reads differently today.",
+        "why_it_matters": "The pictures from Versailles are real, and they are one part of the city. This is the slower part, and it will still be here when the cameras leave.",
+        "thread_id": "thread-us-cuba-strike",
+        "confidence": "medium",
         "sources": [
           {
-            "role": "primary_reporting",
-            "publisher": "Dezeen",
-            "headline": "Waldorf Astoria supertall skyscraper tops out in Miami",
-            "url": "https://www.dezeen.com/2026/12/17/waldorf-astoria-miami-supertall-tops-out/"
+            "role": "analysis",
+            "publisher": "The New York Review of Books (newsletter)",
+            "headline": "Fear & Dread in Cuban Miami",
+            "url": "https://substack.nybooks.com/p/fear-and-dread-in-cuban-miami"
           },
           {
             "role": "local_perspective",
-            "publisher": "Florida YIMBY",
-            "headline": "Waldorf Astoria Hotel & Residences Miami Tops Out At 1,049 Feet In Downtown Miami",
-            "url": "https://floridayimby.com/2026/12/waldorf-astoria-hotel-residences-miami-tops-out-at-1049-feet-in-downtown-miami.html"
+            "publisher": "WLRN",
+            "headline": "The U.S. labels Cuba a major subversive threat. Is it rationale for invasion or rhetoric for exiles?",
+            "url": "https://www.wlrn.org/americas/2026-07-22/cuba-us-state-department-report-subversive-threat-exiles-miami"
           }
         ]
       },
       {
-        "id": "theme-hohle-fels-birds",
+        "id": "theme-idlib-mosaic",
         "affinity": "evening",
         "topic": "living",
         "topic_label": "Art of Living",
-        "title": "Exploration: two birds, each the size of a thumbnail",
+        "title": "Exploration: a church floor under a fallen building",
         "importance": 0.66,
-        "thesis": "About 40,000 years ago someone in a German cave carved two tiny birds out of mammoth ivory, and they are now on display near where they were found.",
-        "synthesis": "A University of Tübingen team led by Nicholas Conard recovered them from Hohle Fels, the cave that also gave us one of the oldest known figures of a human being. They are the smallest figurines known from the Aurignacian, the culture of early modern humans in Europe. One is probably a ptarmigan. The museum in Blaubeuren has them on show through April 4.",
-        "new_today": "Announced in July and back in circulation this month; new to this page.",
-        "why_it_matters": "Nobody carves a bird that small to be seen across a room. It was made for a hand, or for a person sitting very close, in a climate where an hour of daylight had other uses. That is worth holding beside a 1,049-foot tower on the same page.",
+        "thesis": "In a village in Syria's Idlib province, a mosaic from about the fifth century has come up from beneath the rubble of a recent war.",
+        "synthesis": "Archaeologists found it in al-Ghassaniyah, under a building that had collapsed. There are two panels, one older than the other, and despite damp and tree roots they are largely intact. Officials think the floor belonged to a Byzantine church, though that is preliminary, and put it in the early fifth century. A former local priest had reportedly pointed to the spot years ago, and earlier inspections had come to nothing.",
+        "new_today": "Reported December 24 to 27; new to this page.",
+        "why_it_matters": "On a morning about what can be destroyed in a few seconds, here is a floor that lasted some 1,600 years by being underneath. Somebody also remembered where it was, and kept saying so.",
         "thread_id": null,
-        "confidence": "high",
+        "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Phys.org",
-            "headline": "Ice Age artists carved thumbnail-size bird figurines from mammoth ivory 40,000 years ago",
-            "url": "https://phys.org/news/2026-07-ice-age-artists-thumbnail-size.html"
+            "publisher": "SANA",
+            "headline": "Byzantine mosaic floor unearthed beneath rubble in Syria's Idlib province",
+            "url": "https://sana.sy/en/culture-and-arts/2371504/"
           },
           {
             "role": "background",
-            "publisher": "ScienceDaily",
-            "headline": "Archaeologists discover 40,000-year-old masterpieces named \"find of the year\"",
-            "url": "https://www.sciencedaily.com/releases/2026/12/261201010146.htm"
+            "publisher": "Greek Reporter",
+            "headline": "Well-Preserved Byzantine Church Mosaic Emerges Beneath War Debris in Syria",
+            "url": "https://greekreporter.com/2026/12/25/byzantine-church-mosaic-emerges-war-debris-syria/"
+          },
+          {
+            "role": "background",
+            "publisher": "Arkeonews",
+            "headline": "Byzantine Mosaic Found Beneath War Rubble in Syria May Have Belonged to an Early Christian Church",
+            "url": "https://arkeonews.net/byzantine-mosaic-found-beneath-war-rubble-in-syria-may-have-belonged-to-an-early-christian-church/"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-12-27",
-      "title": "When time became regular and universal, it changed history",
-      "creator": "Paul J. Kosmin, Aeon (2019)",
+      "id": "rh-2026-12-28",
+      "title": "Our America (Nuestra América)",
+      "creator": "José Martí (1891), translated by Esther Allen",
       "format": "essay",
       "minutes": 20,
-      "why": "Before 311 BCE people mostly dated years by kings, officials and events; then the Seleucid empire began a count that never restarted, and Kosmin argues that an endless future made people start imagining its end, the Book of Daniel included. You will write a new number at the top of the page on Friday, which makes this the week to find out whose idea that was.",
-      "url": "https://aeon.co/essays/when-time-became-regular-and-universal-it-changed-history",
+      "why": "Martí wrote this as a Cuban exile in New York, four years before he died fighting Spain, and it warns Latin America about two dangers at once: governing itself with borrowed ideas, and a powerful northern neighbor that does not know it. Both Havana and Miami claim him, so today is a good day to read him for yourself.",
+      "url": "https://cuny.manifoldapp.org/read/our-america-by-jose-marti",
       "related_interest": "living"
     },
     "beautiful_thing": {
-      "id": "bt-2026-12-27",
-      "title": "Central Library, National Autonomous University of Mexico",
-      "creator": "Juan O'Gorman, with Gustavo Saavedra and Juan Martínez de Velasco",
-      "era": "Mosaics 1951-1953; opened 1956, Mexico City",
-      "body": "A library with its books stacked in a nearly windowless block, and all four sides of the block covered in mosaic, about 4,000 square meters of it. Notice the color first. None of it is paint: O'Gorman used stones in their natural colors, gathered from different regions of Mexico, so that the sun would not fade them. Then notice how the subject suits the building. The work is called Historical Representation of Culture, and it wraps the country's history around the place where the written record of it is kept. The campus was named a UNESCO World Heritage Site in 2007.",
-      "url": "https://en.wikipedia.org/wiki/Central_Library_(UNAM)",
+      "id": "bt-2026-12-28",
+      "title": "La Ermita de la Caridad",
+      "creator": "Built with donations from Cuban exiles",
+      "era": "1966-1973, Coconut Grove, Miami",
+      "body": "A small shrine at the edge of Biscayne Bay, raised by people who had recently lost nearly everything and gave to it anyway. It holds a replica of Our Lady of Charity that was smuggled out of Cuba and reached Miami on September 8, 1961, her feast day. Behind her runs a mural by Teok Carrasco that carries Cuban history from the arrival of Columbus to a family coming ashore. Then notice the siting. The building looks out over the water that connects this city to the island, so that anyone who goes there to pray is standing at the shore.",
+      "url": "https://www.wlrn.org/news/2013-12-03/cuban-shrine-in-miami-celebrates-40th-anniversary",
       "image": null,
-      "alt": "A tall rectangular library tower whose walls are entirely covered in dense, multicolored stone mosaic"
+      "alt": "A small lighthouse-like shrine at the edge of Biscayne Bay in Coconut Grove"
     },
     "noticing_prompt": {
-      "id": "np-2026-12-27",
-      "text": "Find the Waldorf on the skyline today, from wherever you happen to be, and count how many of the nine boxes you can make out. The number depends on where you stand."
+      "id": "np-2026-12-28",
+      "text": "Listen today for which word people use for what happened: strike, attack, liberation, war. Notice which one you reach for first."
     },
     "daily_puzzle": {
-      "id": "dp-2026-12-27",
-      "type": "riddle",
-      "prompt": "A woman says, truthfully: \"The day before yesterday I was 25. Next year I will turn 28.\" On what date is she speaking, and when is her birthday?",
-      "hint": "She can only say it on one day of the year, and it is coming up on Friday.",
-      "solution": "She is speaking on January 1, and her birthday is December 31.",
-      "explanation": "On December 30 she was still 25. She turned 26 on December 31, will turn 27 this coming December 31, and 28 at the end of next year."
+      "id": "dp-2026-12-28",
+      "type": "math",
+      "prompt": "On New Year's Eve you eat twelve grapes, one at each stroke of midnight. The strokes are evenly spaced and take no time themselves. From the first grape to the sixth is exactly 10 seconds. How long is it from the first grape to the twelfth?",
+      "hint": "It is not 20 seconds. Count the silences, not the strokes.",
+      "solution": "22 seconds.",
+      "explanation": "Six strokes have five gaps between them, so each gap is 2 seconds. Twelve strokes have eleven gaps, and 11 times 2 is 22."
     },
     "evening_unwind": {
-      "id": "eu-2026-12-27",
+      "id": "eu-2026-12-28",
       "evening_quote": {
-        "text": "No longer talk at all about the kind of man that a good man ought to be, but be such.",
+        "text": "Say nothing more to thyself than what the first appearances report.",
         "attribution": "Marcus Aurelius",
-        "source": "Meditations, 10.16 (George Long translation)"
+        "source": "Meditations, 8.49 (George Long translation)"
       },
-      "evening_prompt": "With four days left in the year, what is one thing you have been describing for months that you could simply have done today?"
+      "evening_prompt": "Of everything you heard about Cuba today, what do you actually know, and what did you add?"
     },
     "reading_queue": [
       {
         "title": "The Radical Reasons Why You Dream of Making Things by Hand",
         "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
         "verdict": "still_valuable",
-        "reason": "Saved September 3 and offered on many weekends since. Read it before the year turns, or mark it done with a clear conscience."
+        "reason": "Saved September 3 and unrelated to anything in the news, which may be the best argument for it tonight."
       }
     ],
     "quote": {
-      "text": "For last year's words belong to last year's language / And next year's words await another voice.",
-      "attribution": "T.S. Eliot, \"Little Gidding\" (1942)"
-    },
-    "weekly_review": {
-      "what_mattered": "Inflation ran hot and stocks rose anyway. The House cleared the chip export bill 331-0, Trump said he would sign it, and China confirmed a truce extension to July 10, 2027 while threatening countermeasures. At home, two of the mayor's decisions from the days before reached this page: a signed Seaquarium lease and vetoes of two no-bid airport deals. The Heat's 13-game home streak ended in the first of two routs.",
-      "three_developments": [
-        {
-          "title": "Core inflation at 3.4%",
-          "detail": "November core PCE was the highest since November 2023, though its monthly pace cooled. January hike odds held near 85% and the 10-year ended near 5.03%."
-        },
-        {
-          "title": "The chip bill reaches the president",
-          "detail": "Trump said on December 24 that he would sign it. Beijing is reportedly weighing rare earth curbs. Reports put the deadline at January 1."
-        },
-        {
-          "title": "The Seaquarium lease is signed",
-          "detail": "Mayor Levine Cava signed on December 19. It takes effect only if Terra's affiliate closes its bankruptcy-court purchase by December 30."
-        }
-      ],
-      "starred": "No stars, saves or dismisses came through the app this week.",
-      "momentum": "All four interests are level, because no feedback moved them. Markets and sports filled most mornings. Miami Life picked up with the airport vetoes, the festival and the Waldorf. Art of Living held the evenings, mostly on gifts, company and other people.",
-      "threads_to_carry_forward": [
-        "thread-fed-rate-path",
-        "thread-chip-export-bill",
-        "thread-iran-hormuz-crisis",
-        "thread-cre-capital-markets-2026",
-        "thread-seaquarium-marina-redevelopment",
-        "thread-hurricanes-fall-camp",
-        "thread-heat-giannis-era",
-        "thread-mia-no-bid-vetoes"
-      ],
-      "reading_list_triage": "One saved item, the Aeon essay on making things by hand. Still good, but offered often. Read it or let it go.",
-      "weekend_rabbit_hole_id": "rh-2026-12-27",
-      "reflection_question": "Which worry from the first week of December turned out not to need you?",
-      "learning_summary": "Nothing arrived from the app, so nothing was learned from taps and every interest keeps its weight. No stories were opened or closed today. News sites cannot be opened directly from the cloud run, so facts rest on search summaries and are hedged where sources disagree."
+      "text": "Trincheras de ideas valen más que trincheras de piedra.",
+      "attribution": "José Martí, \"Nuestra América\" (1891)"
     }
   },
   "threads": [
@@ -490,9 +550,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-27",
-      "updates": 147,
-      "current_state": "UKMTO reported a tanker hit by an unknown projectile 69 nautical miles northeast of Jubail on December 27, crew safe. Iran's mine-strike claims continue without independent confirmation; the US denies them. Brent last settled at $90.80 on December 24.",
+      "last_updated": "2026-12-28",
+      "updates": 148,
+      "current_state": "A US offer of direct talks, sent by Vance earlier in December, is now public; Iran refuses unless sanctions are lifted and the naval blockade ends. UKMTO reported another tanker hit by a projectile, in the Strait of Hormuz, crew safe. Brent about $90.25 in early trading December 28.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1228,6 +1288,11 @@
           "date": "2026-12-27",
           "summary": "UKMTO: tanker struck in the engine room by an unknown projectile 69 nm northeast of Jubail, Saudi Arabia, crew safe; similar strike reported nearby December 25. Iran claimed two more tankers hit mines east of Hormuz.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Reuters reported Vance proposed direct talks earlier in December; Iran's foreign ministry said none unless sanctions and the US blockade are lifted. UKMTO reported another tanker struck, in the Strait of Hormuz, crew safe. Brent eased to about $90.25.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -1236,9 +1301,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-27",
+      "last_updated": "2026-12-28",
       "updates": 137,
-      "current_state": "Range 4.00%-4.25%; next decision January 27, 2027 (31 days), with a hike priced near 85%. Minutes of the December 8-9 meeting are due December 30. November core PCE was 3.4%. 10-year near 5.03% on December 24; Freddie Mac 30-year mortgage average 7.21%.",
+      "current_state": "Range 4.00%-4.25%; next decision January 27, 2027 (30 days), with a hike priced near 85%. Minutes of the December 8-9 meeting are due December 30 at 2 p.m. November core PCE was 3.4%. 10-year near 5.03% on December 24.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2258,9 +2323,9 @@
       "title": "Heat: the Giannis era begins",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-27",
-      "updates": 53,
-      "current_state": "20-11 after two routs by a combined 79 points. Hosts 12-18 Charlotte on December 27 at 6 p.m.; Knueppel, White and Diabate listed out for the Hornets.",
+      "last_updated": "2026-12-28",
+      "updates": 54,
+      "current_state": "20-12 by our count after a third straight loss, 129-123 to a short-handed Charlotte on December 27, having led by 22. At Dallas December 29 and at Oklahoma City December 31, both 8 p.m.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2516,6 +2581,11 @@
           "date": "2026-12-26",
           "summary": "Lost 131-85 at Boston on Christmas Day; the Celtics made 21 threes and Tatum scored 30. Antetokounmpo 21 points. Spoelstra's first Christmas loss as head coach (9-1). 20-11.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Lost 129-123 at home to a depleted Charlotte after leading by 22; outscored 38-19 in the third. Miller 33; Giannis 27, Adebayo 26. Third straight loss; Spoelstra cited three-point defense.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -2524,9 +2594,9 @@
       "title": "Dolphins rebuild under Hafley",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-27",
-      "updates": 99,
-      "current_state": "1-13, hosting the 2-12 Chargers December 27 at 1 p.m. with Malik Willis starting. ESPN gives Miami a 68% chance at the No. 1 pick, the Chargers 30%. Out: Savaiinaea, Zayne Anderson, Jalen Reagor. Questionable: Brents, Trey Moore.",
+      "last_updated": "2026-12-28",
+      "updates": 100,
+      "current_state": "1-14 after a 22-20 home loss to the Chargers on December 27. ESPN puts the chance of the No. 1 pick at about 98%; a loss to Buffalo in Week 17 would clinch it. Season ends at New England.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -3022,6 +3092,11 @@
           "date": "2026-12-26",
           "summary": "Final injury report rules out Savaiinaea, Anderson and Reagor; Brents and Trey Moore questionable.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Lost 22-20 to the Chargers: late Willis interception, Dicker's winning field goal, Carlson missed from 58. 1-14, and about 98% for the No. 1 pick.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -3030,9 +3105,9 @@
       "title": "Miami Hurricanes: the Mensah era and a second playoff run",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-28",
       "updates": 58,
-      "current_state": "12-2, facing No. 2 Utah (13-0) in the Fiesta Bowl quarterfinal December 30 in Glendale. Running backs Fletcher and Mallory are expected to play; cornerback OJ Frederique Jr. and Josh Moore are practicing and close to returning. Running back Girard Pringle is entering the portal, which opens January 4.",
+      "current_state": "12-2, facing No. 2 Utah (13-0) in the Fiesta Bowl quarterfinal December 30 at 7:30 p.m. in Glendale. The team landed in Phoenix December 27. Mensah says he has not weighed his NFL decision.",
       "timeline": [
         {
           "date": "2026-08-14",
@@ -4928,9 +5003,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-25",
+      "last_updated": "2026-12-28",
       "updates": 39,
-      "current_state": "S&P 500 closed at 7,430.93 on December 24 (+0.71%), about 5% below the October 6 record; Nasdaq Composite 25,187.15 (+0.63%). Second straight winning week.",
+      "current_state": "S&P 500 last closed at 7,430.93 on December 24. Futures were down about 0.3% to 0.5% early December 28, Nasdaq-100 futures by more, after the chip bill news and the US strike on Cuba.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -5608,9 +5683,9 @@
       "title": "Chip export control bill and US-China technology limits",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-27",
-      "updates": 4,
-      "current_state": "Still unsigned in the latest reports found (December 26), though Trump has said he will sign the Export Controls Modernization Act; reports put the deadline at January 1. China warned December 25 of 'chaos' and is reportedly weighing rare earth curbs up to a full ban.",
+      "last_updated": "2026-12-28",
+      "updates": 5,
+      "current_state": "Trump said December 27 he will not sign the Export Controls Modernization Act but will let it become law without his signature, expected around January 1-2. Beijing has threatened countermeasures, with rare earth curbs reported as an option.",
       "timeline": [
         {
           "date": "2026-12-23",
@@ -5631,6 +5706,11 @@
           "date": "2026-12-26",
           "summary": "China warned of 'chaos' if the bill is signed and said the US would bear full responsibility. Trump had not signed as of Christmas evening.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Trump reversed again: on December 27 he called the bill 'bad and dangerous', said he will not sign it, and will let it become law without his signature in early January.",
+          "change_type": "reversed"
         }
       ]
     },
@@ -5646,6 +5726,22 @@
         {
           "date": "2026-12-24",
           "summary": "Opened: the commission approved both items on December 8, the mayor vetoed them on December 16 over waived competition and a rushed process, and an override vote is expected January 20.",
+          "change_type": "new"
+        }
+      ]
+    },
+    {
+      "id": "thread-us-cuba-strike",
+      "title": "The US strike on Cuba",
+      "topic": "miami",
+      "status": "active",
+      "last_updated": "2026-12-28",
+      "updates": 1,
+      "current_state": "US F-35s struck a naval shipyard in Havana's port around 2:30 a.m. December 28; the administration says it destroyed a drone site. No casualty figures or independent damage assessment found. Trump says no further strikes are planned unless Cuba retaliates and that Havana wants to talk, which Cuba had not confirmed. Cuban airspace closed to US airlines; American canceled its Monday Cuba flights.",
+      "timeline": [
+        {
+          "date": "2026-12-28",
+          "summary": "Opened: US strikes a naval shipyard in Havana overnight after months of pressure and an oil embargo. Cuba calls it an unjustified act of aggression; crowds celebrate at Versailles in Miami while others object. The claim that Cuba was building drones is not independently confirmed.",
           "change_type": "new"
         }
       ]
@@ -5670,7 +5766,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-12-27T09:30:00-05:00",
+    "content_freshness": "2026-12-28T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
