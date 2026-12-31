@@ -1,279 +1,314 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-12-30",
-    "date": "2026-12-30",
+    "id": "2026-12-31",
+    "date": "2026-12-31",
     "type": "weekday",
-    "generated_at": "2026-12-30T09:30:00-05:00",
+    "generated_at": "2026-12-31T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
       "greeting": "Good morning, Alex",
       "body_paragraphs": [
-        "Two governments are describing the same week and cannot agree on whether they have spoken. The president says talks with Cuba are \"extremely good\" and that terms have been delivered. Havana says there are no talks. The New York Times reports a short phone call to Raúl Castro's grandson. At the UN there were hours of speeches and no action. The airspace over Havana, at least, is open again.",
-        "The day's appointment is at 2, when the Fed publishes its December minutes. It arrives after three poor Treasury auctions in two days and a 10-year that keeps testing 5.1%. The December vote was unanimous. The projections for 2027 were not.",
-        "Then football. Miami plays unbeaten Utah at 7:30 for a place in the semifinals, with its running backs healthy. The Panthers and Sabres start at 7. The Heat lost again, after nearly erasing a 28-point deficit.",
-        "The thread through all of it is reported speech: who said it, how many said it, and who denies it. Tonight there is a short guide to what the Fed means by \"several,\" and the story of a doctor who set out for Cuba in 1896 and whose last words left prison in a stove.",
-        "What deserves attention is the sentence, not the headline. Ask who is speaking."
+        "The year is not going quietly. Last night The New York Times reported that the president is seriously weighing major new strikes on Iran. By dawn Brent was up nearly 6% and the 10-year was above 5.1%, a level at which no year has closed since 2000. No decision has been made, and he has stepped back from this one before.",
+        "The Fed supplied the other half. Its minutes say \"almost all\" officials expect to keep raising rates. Put the two together and the cost of money in 2027 looks much like the cost of money this morning, which matters most to anyone with a loan coming due.",
+        "Havana, meanwhile, moved an inch. It still denies negotiating, but now concedes there is communication.",
+        "The Canes led at the half and lost by 17. The Panthers trailed by two and won. Draw no lesson from this.",
+        "Tonight is for the bay: gates at 5, Biscayne closed from 10, low 60s at midnight. Before you go, there is the story of another New Year's Eve, in Havana in 1958, and an essay by Charles Lamb, who loved the old year too much to cheer for the new one.",
+        "What deserves attention is what you would keep. The markets will do their own accounting by 4."
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-us-strikes-cuba",
-          "label": "Are Washington and Havana talking?"
+          "target_id": "theme-iran-strikes-weighed",
+          "label": "Iran, oil, and a 5.1% year-end"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-fed-minutes-day",
-          "label": "Before the minutes at 2"
+          "target_id": "theme-miami-new-years-eve",
+          "label": "Tonight on the bay"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-rizal-and-cuba",
-          "label": "Tonight: the doctor on his way to Cuba"
+          "target_id": "theme-havana-new-years-1958",
+          "label": "This evening: Havana, New Year's Eve 1958"
         }
       ]
     },
     "market_context": [
       {
         "label": "S&P 500",
-        "value": "7,393.40",
-        "change": "-0.3% Tuesday; futures up about 0.1% early today",
-        "observed": "Close, Tuesday, December 29, 2026",
-        "note": "Up about 8% for 2026, and roughly 5.4% below the October 6 record."
+        "value": "7,331.44",
+        "change": "-0.84% Wednesday; futures down 0.3% to 0.5% early today",
+        "observed": "Close, Wednesday, December 30, 2026",
+        "note": "Third straight loss. Up 7.1% for 2026 with one session left."
       },
       {
         "label": "Nasdaq Composite",
-        "value": "24,936.33",
-        "change": "-0.6% Tuesday; Nasdaq-100 futures up 0.2% to 0.4% early today",
-        "observed": "Close, Tuesday, December 29, 2026",
-        "note": "Micron fell 4.5%; Nvidia lost 1.2% to $140.11."
+        "value": "24,729.82",
+        "change": "-0.83% Wednesday",
+        "observed": "Close, Wednesday, December 30, 2026",
+        "note": "Nvidia fell 2.5% and Micron 2%."
       },
       {
         "label": "10-year Treasury",
-        "value": "about 5.08%",
-        "change": "Little changed from Tuesday's close near 5.07%; Monday's was near 5.04%",
-        "observed": "Early trading, Wednesday, December 30, 2026",
-        "note": "Touched 5.1% on Tuesday, the highest since December 4."
+        "value": "about 5.14%",
+        "change": "Up from Wednesday's close near 5.09%",
+        "observed": "Early trading, Thursday, December 31, 2026",
+        "note": "Early readings ranged from 5.13% to 5.15%. Bonds close early, at 2 p.m."
       },
       {
         "label": "FOMC",
         "value": "4.00%-4.25%",
-        "change": "Next decision Wednesday, January 27, 2027 (28 days); 25 bp hike priced at roughly 85%",
-        "observed": "Market pricing as cited in reports, December 29-30, 2026",
-        "note": "Minutes of the December 8-9 meeting are due today at 2 p.m."
+        "change": "Next decision Wednesday, January 27, 2027 (27 days); 25 bp hike priced at roughly 85%",
+        "observed": "CME FedWatch as cited in reports after the minutes, December 30-31, 2026",
+        "note": "Almost all officials expect further increases, per the December minutes."
       },
       {
         "label": "Brent crude",
-        "value": "$89.37",
-        "change": "-0.9% Tuesday",
-        "observed": "Settlement, Tuesday, December 29, 2026 (February contract)",
-        "note": "That contract expires today; the March contract settled at $87.18."
+        "value": "$89.31",
+        "change": "+5.9% early today",
+        "observed": "About 5:30 a.m. ET, Thursday, December 31, 2026 (March contract)",
+        "note": "The expired February contract last settled at $87.03 on Wednesday, so the two prices are not directly comparable."
       }
     ],
     "public_day_context": {
-      "date_label": "Wednesday, December 30, 2026",
-      "weather": "Cool and partly cloudy. Mid-50s early, a high around 70, about a 10% chance of rain (NBC 6 and National Weather Service; forecasts range from 68 to 73).",
-      "public_event": "Fed minutes at 2 p.m., the same hour the FAA's eastern Cuba restriction is due to end. The Seaquarium sale is due to close. Panthers-Sabres at 7 in Sunrise; Canes-Utah at 7:30 on TNT. Tomorrow: the Bayfront Park Countdown, gates at 5."
+      "date_label": "Thursday, December 31, 2026",
+      "weather": "Partly cloudy, with a high near 72 and low 60s at midnight. A stray shower is possible, mostly offshore (NBC 6, WSVN).",
+      "public_event": "Stocks trade until 4 p.m.; bonds close at 2. Heat at Oklahoma City, 8 p.m. The Bayfront Park Countdown opens at 5, with fireworks at midnight. Markets are closed tomorrow and reopen Monday, January 4."
     },
     "what_changed": [
       {
-        "id": "wc-2026-12-30-cuba-call",
-        "thread_id": "thread-us-cuba-strike",
-        "change_type": "advanced",
-        "title": "A reported call, and a denial",
-        "previous_state": "Rubio was said to be in touch with unnamed Cuban officials.",
-        "current_state": "The New York Times names Raúl Castro's grandson as the man he phoned; Havana denies any talks.",
-        "why_it_matters": "If there is a channel, it runs through the family and not the foreign ministry.",
+        "id": "wc-2026-12-31-iran",
+        "thread_id": "thread-iran-hormuz-crisis",
+        "change_type": "worsened",
+        "title": "Strikes on Iran are back under discussion",
+        "previous_state": "Washington had proposed direct talks and the president had no immediate plans to strike.",
+        "current_state": "The New York Times reports he is seriously weighing a major new round, with no decision made.",
+        "why_it_matters": "Oil and Treasury yields both jumped on it this morning.",
         "confidence": "medium",
-        "source": {
-          "publisher": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/rubio-signals-cuba-deal-still-002352867.html"
-        }
-      },
-      {
-        "id": "wc-2026-12-30-cuba-air",
-        "thread_id": "thread-us-cuba-strike",
-        "change_type": "improved",
-        "title": "Havana's airspace reopens",
-        "previous_state": "US airlines were barred from all Cuban airspace.",
-        "current_state": "Only eastern Cuba stays closed, until 2 p.m. today; American is still out through January 1.",
-        "why_it_matters": "Caribbean routings from MIA should begin to untangle.",
-        "confidence": "high",
         "source": {
           "publisher": "The Hill",
-          "url": "https://thehill.com/policy/transportation/6306956-faa-eases-cuba-flight-restrictions/"
+          "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
         }
       },
       {
-        "id": "wc-2026-12-30-seven-year",
+        "id": "wc-2026-12-31-minutes",
         "thread_id": "thread-fed-rate-path",
-        "change_type": "worsened",
-        "title": "The seven-year sale was weak too",
-        "previous_state": "Two of this week's three note auctions had gone poorly, with one to come.",
-        "current_state": "The third drew bids of 2.30 times the amount offered, reported as the weakest in about five years.",
-        "why_it_matters": "Buyers are asking to be paid more for time, and your lenders will notice.",
+        "change_type": "advanced",
+        "title": "The minutes had a number, more or less",
+        "previous_state": "The open question was how many officials wanted to keep hiking in 2027.",
+        "current_state": "Almost all expect further increases, and a couple could support a larger step.",
+        "why_it_matters": "January was already priced at 85%, and it stayed there.",
         "confidence": "high",
         "source": {
-          "publisher": "Crypto Briefing",
-          "url": "https://cryptobriefing.com/treasury-7-year-note-auction-weak-demand/"
+          "publisher": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
         }
       },
       {
-        "id": "wc-2026-12-30-heat",
-        "thread_id": "thread-heat-giannis-era",
-        "change_type": "worsened",
-        "title": "Four straight losses for the Heat",
-        "previous_state": "20-12, with three losses in a row.",
-        "current_state": "20-13 after a 115-99 loss in Dallas.",
-        "why_it_matters": "Oklahoma City is next, tomorrow.",
-        "confidence": "high",
+        "id": "wc-2026-12-31-cuba",
+        "thread_id": "thread-us-cuba-strike",
+        "change_type": "advanced",
+        "title": "From \"no talks\" to \"communication\"",
+        "previous_state": "Havana denied any talks before, during or since the strike.",
+        "current_state": "Its deputy foreign minister still denies negotiations but acknowledges that the two sides communicate.",
+        "why_it_matters": "It is the first point on which the two accounts overlap.",
+        "confidence": "medium",
         "source": {
-          "publisher": "KSAT (AP)",
-          "url": "https://www.ksat.com/sports/2026/12/30/cooper-flagg-scores-39-in-2nd-triple-double-as-mavs-beat-heat-115-99-after-nearly-losing-big-lead/"
+          "publisher": "CiberCuba",
+          "url": "https://en.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349714-regimen-cubano-niega-negociaciones-eeuu-reconoce"
         }
       },
       {
-        "id": "wc-2026-12-30-dolphins",
+        "id": "wc-2026-12-31-canes",
+        "thread_id": "thread-hurricanes-fall-camp",
+        "change_type": "resolved",
+        "title": "The Canes' season is over",
+        "previous_state": "12-2, and a slight favorite over unbeaten Utah.",
+        "current_state": "12-3, after a 35-18 loss in the Fiesta Bowl.",
+        "why_it_matters": "The Sugar Bowl semifinal will be played without them.",
+        "confidence": "high",
+        "source": {
+          "publisher": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50926819/utah-overcomes-slow-start-tops-miami-cfp-quarterfinals"
+        }
+      },
+      {
+        "id": "wc-2026-12-31-dolphins",
         "thread_id": "thread-dolphins-hafley-rebuild",
         "change_type": "advanced",
-        "title": "Willis is reported done for the year",
-        "previous_state": "The Dolphins were still discussing whether to sit him.",
-        "current_state": "Reports citing sources say he will have core surgery and miss the rest of the season, leaving the job to Kyle McCord.",
-        "why_it_matters": "McCord would face Buffalo on Sunday, with the first pick close to settled. We found no team announcement.",
-        "confidence": "medium",
+        "title": "Willis to injured reserve",
+        "previous_state": "Reports citing sources said he was done for the season.",
+        "current_state": "The Dolphins have placed him on injured reserve, and Kyle McCord starts Sunday against Buffalo.",
+        "why_it_matters": "McCord gets two games to make a case. In Week 11 the Bills held him to 12 of 33.",
+        "confidence": "high",
         "source": {
-          "publisher": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/dolphins-malik-willis-done-for-2026/"
+          "publisher": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/dolphins-qb-malik-willis-added-to-ir-will-miss-remainder-of-season-and-have-surgery-202733467.html"
         }
       },
       {
-        "id": "wc-2026-12-30-seaquarium",
+        "id": "wc-2026-12-31-seaquarium",
         "thread_id": "thread-seaquarium-marina-redevelopment",
         "change_type": "watch",
-        "title": "Deadline day at the Seaquarium",
-        "previous_state": "The county's 99-year lease was signed December 19, to take effect when Terra's affiliate closes its purchase.",
-        "current_state": "The closing is due today; we found no report that it has happened.",
-        "why_it_matters": "Until it closes, the lease on 38 acres of Virginia Key does not begin.",
-        "confidence": "medium",
+        "title": "No word on the Seaquarium closing",
+        "previous_state": "Terra's purchase was due to close on December 30.",
+        "current_state": "The date has passed, and we found no report either way.",
+        "why_it_matters": "The 99-year lease takes effect only when the sale closes. Silence over a holiday week may mean nothing.",
+        "confidence": "low",
         "source": {
-          "publisher": "Islander News",
-          "url": "https://www.islandernews.com/news/keybiscayne/its-signed-levine-cava-inks-99-year-seaquarium-lease/article_18c7e06e-00ac-4233-ab37-1c4ff820cf72.html"
+          "publisher": "Haute Residence",
+          "url": "https://www.hauteresidence.com/news/miami-dade-mayor-signs-99-year-seaquarium-lease/"
         }
       }
     ],
     "themes": [
       {
-        "id": "theme-us-strikes-cuba",
+        "id": "theme-iran-strikes-weighed",
         "affinity": "morning",
-        "topic": "miami",
-        "topic_label": "Miami Life & Culture",
-        "title": "Washington says the talks are going well. Havana says there are none",
-        "importance": 0.98,
-        "thesis": "Two days after the strike, the two governments disagree about whether they are speaking at all.",
-        "synthesis": "Trump calls the conversations \"extremely good\" and says Marco Rubio has delivered American terms, which he did not describe. Cuba's foreign minister and its UN ambassador deny any talks. The New York Times reported that Rubio did phone Raúl Guillermo Rodríguez Castro, grandson of Raúl, on Monday: a brief call, a renewed offer of a deal, a renewed threat. Neither man had confirmed it in the reports we found. At the Security Council on Tuesday the US was widely criticized, Britain's prime minister said his government \"can't support\" the strike, and the meeting ended without action.",
-        "new_today": "The reported call, the undisclosed terms, and a Council session that changed nothing. Cuba had still set no deadline for American diplomats to leave, and both embassies were still staffed on Tuesday.",
-        "why_it_matters": "Havana also detained the opposition leader Manuel Cuesta Morúa on Monday, hours after the strike. For families here, that may say more about the coming weeks than anything at the UN. Mexico and the Caribbean bloc CARICOM have offered to mediate; watch whether either is accepted.",
-        "thread_id": "thread-us-cuba-strike",
-        "confidence": "high",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "A report on Iran moves oil and bonds before breakfast",
+        "importance": 0.97,
+        "thesis": "The New York Times says the president is seriously weighing a new round of major strikes on Iran, and the last trading day of the year opened around that sentence.",
+        "synthesis": "The report, published late Wednesday, says no final decision has been made and that advisers are divided, some of them worried about retaliation and energy prices. Officials met at Mar-a-Lago on Wednesday to go over options. By 5:30 this morning Brent was up 5.9% at $89.31, and the 10-year Treasury yield had reached roughly 5.14%. S&P 500 futures were lower.",
+        "new_today": "The report itself. As recently as last week the president said there were \"no immediate plans\" to resume strikes. Yemen's Houthis also claimed four attacks on Saudi targets, three of them energy sites, which Riyadh had not confirmed.",
+        "why_it_matters": "If the 10-year holds above 5.1% through the bond market's early close at 2 p.m., it will be the first year to end above that level since 2000, according to CNBC. It ended 2025 at 4.18%. Trading is thin and the president has pulled back from this decision before, so treat today's levels as provisional.",
+        "thread_id": "thread-iran-hormuz-crisis",
+        "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "CBS News",
-            "headline": "Cuba Live Updates: Trump says U.S. is having \"extremely good talks\" with Cuba after airstrikes",
-            "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/"
+            "publisher": "CNBC",
+            "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+            "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
           },
           {
             "role": "primary_reporting",
-            "publisher": "NPR",
-            "headline": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
-            "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+            "publisher": "The Hill",
+            "headline": "Donald Trump weighs renewed Iran strikes as advisers clash over military action",
+            "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
           },
           {
             "role": "primary_reporting",
-            "publisher": "Yahoo News",
-            "headline": "Rubio Signals Cuba Deal Still Possible in Call With Castro Kin",
-            "url": "https://www.yahoo.com/news/politics/articles/rubio-signals-cuba-deal-still-002352867.html"
+            "publisher": "CNBC",
+            "headline": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+            "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
           },
           {
-            "role": "local_perspective",
-            "publisher": "CubaNet (in Spanish)",
-            "headline": "Régimen detiene arbitrariamente al opositor cubano Manuel Cuesta Morúa",
-            "url": "https://www.cubanet.org/regimen-detiene-arbitrariamente-al-opositor-cubano-manuel-cuesta-morua/"
+            "role": "background",
+            "publisher": "Al Jazeera",
+            "headline": "Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+            "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
           }
         ]
       },
       {
-        "id": "theme-fed-minutes-day",
+        "id": "theme-fed-minutes-almost-all",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "Three weak auctions, and the Fed's minutes at 2",
-        "importance": 0.93,
-        "thesis": "The 10-year touched 5.1% again on Tuesday and settled just under it, after the last of the week's three note sales also went badly.",
-        "synthesis": "The Treasury sold $44 billion of seven-year notes at 4.985%, about 1.5 basis points above where they had been trading. Bids covered the sale 2.30 times, reported as the weakest in about five years. The 10-year peaked between 5.105% and 5.118%, depending on the source, closed around 5.07%, and was near 5.08% early today. The S&P 500 slipped 0.3% to 7,393.40. Micron fell 4.5% after the Pentagon took a Chinese memory rival, CXMT, off its military-company list.",
-        "new_today": "The auction result, a second straight down day for stocks, and the minutes of the December 8-9 meeting at 2 p.m.",
-        "why_it_matters": "The December hike passed 12-0, and the median projection has two more in 2027, so the open question is how many officials want three. November core PCE inflation, at 3.4%, came out after that meeting and will not be in the minutes. Trading is thin. If you have a rate to lock, Tuesday's close is a fairer guide than whatever the screen does at 2:05.",
+        "title": "The counting word was \"almost all\"",
+        "importance": 0.92,
+        "thesis": "The December minutes say almost all Fed officials expect to raise rates further, and a couple could see a move larger than a quarter point.",
+        "synthesis": "The key line: \"Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks.\" A majority called inflation broad based. Many observed that financial conditions, though tighter, were not restraining demand. The odds of a January hike stayed at 85%. Stocks fell for a third day, the S&P 500 by 0.84% to 7,331.44, with all 11 sectors down and most of the loss in place before the minutes appeared.",
+        "new_today": "The text of the minutes, and a third straight decline.",
+        "why_it_matters": "Last night's guide to the Fed's vocabulary put \"almost all\" one step below unanimity, so the direction is settled and only the count is open. The median projection has two more hikes in 2027. For anything you need to finance next year, waiting for the Fed to change its mind is not a plan these minutes support.",
         "thread_id": "thread-fed-rate-path",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "WTOP (AP)",
-            "headline": "How major US stock indexes fared Tuesday 12/29/2026",
-            "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-29-2026/"
+            "publisher": "CNBC",
+            "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+            "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
           },
           {
             "role": "primary_reporting",
-            "publisher": "Crypto Briefing",
-            "headline": "US Treasury's $44 billion 7-year note auction draws weak demand",
-            "url": "https://cryptobriefing.com/treasury-7-year-note-auction-weak-demand/"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "Seoul Economic Daily",
-            "headline": "U.S. 10-Year Treasury Yield Tops 5.1% Intraday as Dollar Strength Persists",
-            "url": "https://en.sedaily.com/world/2026/12/30/us-10-year-treasury-yield-tops-51-percent-intraday-as"
+            "publisher": "Federal Reserve",
+            "headline": "FOMC Minutes, December 8-9, 2026",
+            "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
           },
           {
             "role": "analysis",
-            "publisher": "The Motley Fool",
-            "headline": "Wednesday's Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027",
-            "url": "https://www.fool.com/investing/2026/12/29/wednesdays-fed-minutes-could-set-the-tone-for-the-stock-market-heading-into-2027/"
+            "publisher": "Finance in Time",
+            "headline": "Wall Street's third straight loss was mostly in place before the Fed minutes arrived",
+            "url": "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
           }
         ]
       },
       {
-        "id": "theme-miami-flights-and-countdown",
+        "id": "theme-us-strikes-cuba",
         "affinity": "morning",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "Most of Cuba's sky reopens, and downtown gets ready for midnight",
-        "importance": 0.85,
-        "thesis": "The FAA lifted its ban over Havana and most of the island on Tuesday, but the airlines are slower to return than the airspace.",
-        "synthesis": "What remains closed to US carriers is eastern Cuba, including Santiago and the area around Guantánamo Bay, until 2 p.m. today. American has suspended its Cuba flights through January 1. MIA still had 79 cancellations by Tuesday morning, 18 of them Cuba flights. Meanwhile Bayfront Park is preparing its free New Year's Eve Countdown tomorrow, with Sean Paul, Afrojack, Mario, Oscar D'León and Wilfrido Vargas listed. Gates are at 5 p.m., fireworks at midnight.",
-        "new_today": "The narrower airspace order. The event lineup was announced earlier this month.",
-        "why_it_matters": "Check the airline, not the map, before driving to MIA. For tomorrow, listings disagree on whether the free entry needs an RSVP, so register anyway. Oscar D'León and Wilfrido Vargas on the bay, for nothing, is a good reason to take the Metromover.",
+        "title": "Havana concedes there is contact, and nothing more",
+        "importance": 0.93,
+        "thesis": "Cuba's deputy foreign minister said Wednesday there is no negotiation with Washington, but he did acknowledge communication.",
+        "synthesis": "Carlos Fernández de Cossío said there is \"no negotiation or structured dialogue process\" and added that communication between the two governments has always existed. He did not say who has been in touch, or when. That sits closer to the American account than Havana's flat denial earlier in the week. Cuba had still set no public deadline for American diplomats to leave, and the State Department says the embassy is open.",
+        "new_today": "The acknowledgment, and a longer closure in the east: the FAA extended its restriction over Santiago and Guantánamo to 2 p.m. Friday.",
+        "why_it_matters": "Havana's airspace is open to US carriers, but American does not plan to resume Cuba flights until Saturday, January 2. If family is traveling, call the airline. Reports still differ on some of the flight details.",
         "thread_id": "thread-us-cuba-strike",
-        "confidence": "high",
+        "confidence": "medium",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "Simple Flying",
-            "headline": "FAA Lifts Most Of Its Cuba Flight Ban, But Eastern Cuba Stays Off-Limits Until Wednesday",
-            "url": "https://simpleflying.com/faa-lifts-cuba-flight-ban-eastern-cuba-off-limits/"
+            "publisher": "CNN",
+            "headline": "Cuban diplomat says there is 'no negotiation' with the US after Havana strikes",
+            "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+          },
+          {
+            "role": "local_perspective",
+            "publisher": "CiberCuba",
+            "headline": "The Cuban regime denies negotiations with the U.S., but acknowledges communications",
+            "url": "https://en.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349714-regimen-cubano-niega-negociaciones-eeuu-reconoce"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "AVweb",
+            "headline": "Restrictions Over Eastern Cuban Airspace Extended",
+            "url": "https://avweb.com/aviation-news/restrictions-over-cuba-airspace-extended/"
           },
           {
             "role": "local_perspective",
             "publisher": "CBS News Miami",
-            "headline": "Flights from MIA to Cuba canceled as FAA extends airspace restrictions due to safety concerns",
-            "url": "https://www.cbsnews.com/miami/news/cuba-flights-airspace-restrictions-mia-december-2026/"
+            "headline": "FAA narrows Cuba flight restrictions, but Americans visiting the island say they can't get home",
+            "url": "https://www.cbsnews.com/miami/news/faa-narrows-cuba-flight-restrictions-americans-stranded-havana-strikes-branfman-oneal/"
+          }
+        ]
+      },
+      {
+        "id": "theme-miami-new-years-eve",
+        "affinity": "morning",
+        "topic": "miami",
+        "topic_label": "Miami Life & Culture",
+        "title": "Tonight on the bay: gates at 5, streets shut at 10",
+        "importance": 0.86,
+        "thesis": "The free Countdown at Bayfront Park runs from 5 p.m. to 1 a.m., and the weather is going to behave.",
+        "synthesis": "Expect a high near 72, partly cloudy skies, and low 60s at midnight, when the fireworks start. Miami Police will close Biscayne Boulevard between Southeast Second Street and Fifth Street from 10 p.m. One report also has the Brickell Avenue Bridge closed from 10:30 to 11:30. General admission is free, with an RSVP on the event's site.",
+        "new_today": "The police closure plan and a settled forecast.",
+        "why_it_matters": "If you are crossing the river by car, do it before 10. The Metromover is the easier way in. It has run until 2 a.m. in past years, but we could not confirm tonight's hours, so check with the county before you count on it for the ride home.",
+        "thread_id": null,
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "local_perspective",
+            "publisher": "NewsBreak",
+            "headline": "Downtown Miami to see traffic closures during New Year's Eve event at Bayfront Park",
+            "url": "https://www.newsbreak.com/news/5099219824978-downtown-miami-to-see-traffic-closures-during-new-year-s-eve-event-at-bayfront-park"
           },
           {
             "role": "local_perspective",
-            "publisher": "DancehallMag",
-            "headline": "Sean Paul, Afrojack and Mario Lead Miami's Free New Year's Eve Countdown at Bayfront Park",
-            "url": "https://www.dancehallmag.com/2026/12/10/news/sean-paul-afrojack-and-mario-lead-miamis-free-new-years-eve-countdown-at-bayfront-park.html"
+            "publisher": "Hyperlocal Loop",
+            "headline": "Downtown Miami to Close Streets for New Year's Eve Bayfront Park Event",
+            "url": "https://hyperlocalloop.com/downtown-miami-to-close-streets-for-new-years-eve-bayfront-park-event/"
+          },
+          {
+            "role": "local_perspective",
+            "publisher": "NBC 6 South Florida",
+            "headline": "Weather Today in Miami and South Florida",
+            "url": "https://www.nbcmiami.com/weather/nbc-6-todays-forecast-first-alert-weather-south-florida/1883450/"
           }
         ]
       },
@@ -282,252 +317,230 @@
         "affinity": "morning",
         "topic": "sports",
         "topic_label": "Miami Sports",
-        "title": "Tonight: Miami and unbeaten Utah, for a place in the final four",
-        "importance": 0.86,
-        "thesis": "The Canes are a point-and-a-half favorite over a 13-0 team, which tells you how healthy they suddenly are.",
-        "synthesis": "Kickoff is 7:30 p.m. Eastern in Glendale, on TNT. Javian Mallory has been upgraded to probable and is expected to share the running with Mark Fletcher Jr. Receiver Joshua Moore is probable too. Cornerback OJ Frederique Jr. is still doubtful, and CharMar Brown is out with a knee injury. Utah, the No. 2 seed, reported no injuries. The total sits at 59.5, so the bookmakers expect points.",
-        "new_today": "Mallory's upgrade.",
-        "why_it_matters": "The winner plays in the Sugar Bowl semifinal on Friday, January 15. The Panthers start half an hour earlier, so the second period and the first quarter will be competing for you.",
+        "title": "The Canes led at the half. Then Utah had the second one to itself",
+        "importance": 0.88,
+        "thesis": "Utah won the Fiesta Bowl 35-18, and Miami's season ends at 12-3 in the quarterfinals.",
+        "synthesis": "Miami was up 10-7 at halftime and was outscored 28-8 from there. Devon Dampier accounted for three touchdowns after the break, and Wayshawn Parker ran 85 yards for another, the longest run in Utah's bowl history. Miami had a single play longer than 20 yards. Malachi Toney caught seven passes and gained 58 yards. Utah is 14-0 and goes on to the Sugar Bowl semifinal.",
+        "new_today": "The result.",
+        "why_it_matters": "Some fans called for Mario Cristobal's job within hours, though he signed an extension in August and nothing suggests a change. He called it painful and said there are \"plenty of great days\" to come. Last January this team won a semifinal at the same bowl; the standard it failed to meet is one it set.",
         "thread_id": "thread-hurricanes-fall-camp",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "CBS Sports",
-            "headline": "Where to watch Miami vs. Utah: Live stream, TV channel and time for CFP Fiesta Bowl game",
-            "url": "https://www.cbssports.com/college-football/news/miami-utah-where-to-watch-time-date-channel-cfp-fiesta-bowl-2026/"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "Heavy",
-            "headline": "Miami's Mallory Injury: Upgraded to Probable for Fiesta Bowl",
-            "url": "https://heavy.com/sports/college-football/miami-hurricanes/miami-javian-mallory-injury-update-fiesta-bowl/"
+            "publisher": "ESPN",
+            "headline": "Utah overcomes slow start, tops Miami in CFP quarterfinals",
+            "url": "https://www.espn.com/college-football/story/_/id/50926819/utah-overcomes-slow-start-tops-miami-cfp-quarterfinals"
           },
           {
             "role": "local_perspective",
             "publisher": "State of the U",
-            "headline": "Canes poised to get one of two notable players back from extended injury against Utah",
-            "url": "https://www.stateoftheu.com/miami-hurricanes-football/91718/miami-hurricanes-injury-updates-fiesta-bowl-playoff-vs-utah-utes-javian-mallory-mark-fletcher-joshua-moore-oj-frederique"
+            "headline": "Recap: Miami ends year in embarrassing fashion in 35-18 playoff quarterfinal loss to Utah",
+            "url": "https://www.stateoftheu.com/miami-hurricanes-football/91788/recap-miami-hurricanes-end-year-in-embarrassing-fashion-in-35-18-playoff-quarterfinal-loss-to-utah-utes-fiesta-bowl"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "ESPN",
+            "headline": "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come",
+            "url": "https://www.espn.com/college-football/story/_/id/50927376/mario-cristobal-cfp-exit-hurts-miami-future-bright"
           }
         ]
       },
       {
-        "id": "theme-heat-at-dallas",
+        "id": "theme-panthers-heat-dec-31",
         "affinity": "morning",
         "topic": "sports",
         "topic_label": "Miami Sports",
-        "title": "The Heat erase 25 points, then score two in five minutes",
-        "importance": 0.72,
-        "thesis": "Dallas won 115-99, and the final margin hides a game Miami had nearly taken back.",
-        "synthesis": "The Heat trailed by 28 and got within three in the fourth quarter. They managed two points over the last five minutes. Cooper Flagg had 39 points, 11 rebounds and 10 assists before leaving late with a right-arm injury; his X-rays were negative. Bam Adebayo scored 17. Giannis Antetokounmpo had 12 in 35 minutes, matching his season low.",
-        "new_today": "The result: a fourth straight loss, and a 20-13 record.",
-        "why_it_matters": "On Sunday the Heat lost after leading by 22. On Tuesday they lost after trailing by 28. A healthy roster is playing both halves of a good game on different nights. Oklahoma City is next, tomorrow.",
-        "thread_id": "thread-heat-giannis-era",
+        "title": "The Panthers come back; the Heat get a thinned-out Thunder",
+        "importance": 0.74,
+        "thesis": "Florida erased a two-goal deficit to beat Buffalo 4-3 in a shootout, and the Heat have a fair chance tonight to end a four-game slide.",
+        "synthesis": "Uvis Balinskis scored on a penalty shot 23 seconds in, Buffalo answered with three, and Matthew Tkachuk tied it in the second period before winning it in the sixth round of the shootout. The Panthers are 24-11-5 with three straight wins. The Heat, 20-13, play in Oklahoma City at 8 p.m. The Thunder are 19-14 and missing Chet Holmgren, Jalen Williams, Cason Wallace and Ajay Mitchell, among others. Miami lists no injuries.",
+        "new_today": "The Panthers' win and tonight's injury report.",
+        "why_it_matters": "Shai Gilgeous-Alexander is off the injury report and just scored 40 against Milwaukee, so thinned-out is a relative term. The game should end in time to reach the bay by midnight, provided you watch it on the right side of the river.",
+        "thread_id": "thread-panthers-2026-27-season",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "KSAT (AP)",
-            "headline": "Cooper Flagg scores 39 in 2nd triple-double as Mavs beat Heat 115-99 after nearly losing big lead",
-            "url": "https://www.ksat.com/sports/2026/12/30/cooper-flagg-scores-39-in-2nd-triple-double-as-mavs-beat-heat-115-99-after-nearly-losing-big-lead/"
+            "publisher": "NHL.com",
+            "headline": "Panthers rally, top Sabres in shootout for third straight win",
+            "url": "https://www.nhl.com/news/buffalo-sabres-florida-panthers-game-recap-december-30-2026"
           },
           {
             "role": "local_perspective",
+            "publisher": "CBS News Miami",
+            "headline": "Panthers beat Sabres 4-3 in shootout; Balinskis scores on penalty shot 23 seconds in",
+            "url": "https://www.cbsnews.com/miami/news/matthew-tkachuk-gets-winner-panthers-rally-and-top-sabres-4-3-in-shootout/"
+          },
+          {
+            "role": "primary_reporting",
             "publisher": "Yahoo Sports",
-            "headline": "Heat rallies after embarrassing first half but loses 4th in row. Five takeaways",
-            "url": "https://sports.yahoo.com/nba/articles/heat-rallies-embarrassing-first-half-035230191.html"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "NBA.com / Heat",
-            "headline": "Heat Fall Short of Historic Comeback vs Mavericks",
-            "url": "https://www.nba.com/heat/news/coups-takeaways-miami-near-comeback-dallas-gardner-flagg"
+            "headline": "Miami Heat At Oklahoma City Thunder Injury Report",
+            "url": "https://sports.yahoo.com/nba/articles/miami-heat-oklahoma-city-thunder-010006124.html"
           }
         ]
       },
       {
-        "id": "theme-oil-hormuz-tankers",
+        "id": "theme-cmbs-2027-reset",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "More attacks at Hormuz, and oil fell anyway",
-        "importance": 0.68,
-        "thesis": "Brent touched $91 on Tuesday, then settled at $89.37, as traders weighed the possibility of talks above the ships on fire.",
-        "synthesis": "India confirmed that one of its sailors, Tudar Bellarmine Fernando, was killed in a drone attack on the bulk carrier MV Ocean Freedom on Monday. Iran's Revolutionary Guard said three more tankers caught fire after hitting mines early Tuesday, a claim we could not find independently confirmed. Tehran says it has received a US proposal for direct talks and will not negotiate until sanctions and the naval blockade are lifted.",
-        "new_today": "The sailor's death, Iran's acknowledgment of the proposal, and a lower settlement.",
-        "why_it_matters": "Brent is still up nearly 50% this year. One technical note: the front-month contract expires today, and the next one settled near $87, so a lower price on your screen tomorrow may only be the calendar turning.",
-        "thread_id": "thread-iran-hormuz-crisis",
+        "title": "What 2027 already owes",
+        "importance": 0.82,
+        "thesis": "About 42% of the fixed-rate CMBS balance CRED iQ tested for 2027 could not be refinanced in full without new equity.",
+        "synthesis": "The firm ran $40.1 billion of loans maturing next year through an ordinary lender's screen: 1.25 times debt service coverage and 65% loan-to-value. The shortfall came to $5.4 billion across 535 loans, and office accounted for 60% of it. One summary of the study puts the failing share for apartments, offices and hotels at about half of each balance.",
+        "new_today": "Nothing overnight. The study is dated December 17, and this morning's 10-year is higher than the rates of two weeks ago.",
+        "why_it_matters": "The gap is wide in number of loans and fairly modest in dollars, averaging about $10 million apiece. That is the size at which a sponsor writes a check, calls a preferred equity provider, or hands back the keys. If this morning's yields stick, some loans that passed in December may not pass in January.",
+        "thread_id": "thread-cre-capital-markets-2026",
         "confidence": "medium",
         "sources": [
           {
-            "role": "primary_reporting",
-            "publisher": "The Nation (Thailand)",
-            "headline": "Brent ends below US$90 on Dec 29 despite Gulf tanker attacks",
-            "url": "https://www.nationthailand.com/news/world/40075221"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "Pollar News",
-            "headline": "Indian seafarer killed in Hormuz ship attack; Qatari carrier hit",
-            "url": "https://pollar.news/en/event/hormuz-attacks-kill-indian-sailor"
-          },
-          {
-            "role": "background",
-            "publisher": "Invezz",
-            "headline": "Why oil prices are rising despite forecasts of cheaper crude in 2027",
-            "url": "https://invezz.com/news/2026/12/29/oil-price-today-brent-wti-hormuz-attacks-eia-preview/"
-          }
-        ]
-      },
-      {
-        "id": "theme-rizal-and-cuba",
-        "affinity": "evening",
-        "topic": "living",
-        "topic_label": "Art of Living",
-        "title": "The doctor who was on his way to Cuba",
-        "importance": 0.84,
-        "thesis": "José Rizal was shot in Manila 130 years ago today, after an attempt to reach Havana that might have saved him.",
-        "synthesis": "Rizal, the novelist and physician who gave the Philippines much of its idea of itself, had spent four years in internal exile. In 1896 he was allowed to volunteer as a doctor with Spanish forces in Cuba, where there was a revolt and a yellow fever epidemic. He sailed in September. Revolution had broken out at home, and he was arrested aboard ship and sent back from Barcelona to stand trial. Before his execution on December 30 he hid an untitled poem, fourteen stanzas long, in a small alcohol stove. By the usual account he told his sister Trinidad, in English so the guard would not follow, that there was something inside.",
-        "new_today": "The anniversary. Accounts differ on which night he finished the poem and which sister took the stove.",
-        "why_it_matters": "Within two years the United States had gone to war with Spain and taken charge of both islands, his and the one he never reached. A Wisconsin congressman, Henry Allen Cooper, later recited the poem in Congress while arguing for a Philippine government. A poem got through where a man had not.",
-        "thread_id": null,
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "philippinen.at",
-            "headline": "Rizal to Blumentritt, en route to Spain, 28 September 1896",
-            "url": "https://www.philippinen.at/aufi/rizal/rbcor210.htm"
-          },
-          {
-            "role": "background",
-            "publisher": "JoseRizal.com",
-            "headline": "Mi Último Adiós: Full Spanish Text, Translation and History",
-            "url": "https://www.joserizal.com/works/mi-ultimo-adios/"
+            "role": "analysis",
+            "publisher": "CRE Digest",
+            "headline": "42% of maturing 2027 fixed-rate CMBS debt falls short of refinancing",
+            "url": "https://credigest.substack.com/p/42-of-maturing-2027-fixed-rate-cmbs"
           },
           {
             "role": "analysis",
-            "publisher": "Marius Comper",
-            "headline": "José Rizal's last poem, Mi último adiós, and the stove it was hidden in",
-            "url": "https://mariuscomper.uk/the-poem-in-the-stove/"
-          }
-        ]
-      },
-      {
-        "id": "theme-counting-words",
-        "affinity": "evening",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "How many is \"several\"? A short guide to reading the Fed",
-        "importance": 0.74,
-        "thesis": "The minutes never name who said what in the policy debate, so the news is carried by small words of quantity.",
-        "synthesis": "In 2005 two Fed staff members, Deborah Danker and Matthew Luecke, listed the terms the minutes use, from largest to smallest: all and almost all at the top, then most, many, some, several, a few, a couple, one. Later Fed research counted them. They make up only about 0.7% of the words in the minutes, and roughly 30% of those used for participants' views mark near-agreement. There is no official number behind each word, and market guides disagree about whether \"some\" outranks \"several.\"",
-        "new_today": "The December minutes, released at 2 p.m. today, are fresh material to try it on.",
-        "why_it_matters": "Tonight, skip the headlines and find the sentence about 2027. If \"many\" want three more hikes, your refinancing math changes. If it is \"a few,\" it probably does not. It is also a decent habit elsewhere: when someone tells you that people are saying something, ask which counting word they mean.",
-        "thread_id": "thread-fed-rate-path",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "Federal Reserve (FEDS Notes, 2017)",
-            "headline": "The FOMC meeting minutes: An update of counting words",
-            "url": "https://www.federalreserve.gov/econres/notes/feds-notes/the-fomc-meeting-minutes-an-update-of-counting-words-20170803.html"
+            "publisher": "Janover",
+            "headline": "2027 CRE Maturity Wall: What to Do if Yours Is Due",
+            "url": "https://janover.co/2027-cre-maturity-wall/"
           },
           {
             "role": "background",
-            "publisher": "Federal Reserve (FEDS Notes, 2015)",
-            "headline": "The FOMC meeting minutes: An assessment of counting words and the diversity of views",
-            "url": "https://www.federalreserve.gov/econresdata/notes/feds-notes/2015/fomc-meeting-minutes-an-assessment-of-counting-words-and-the-diversity-of-views-20150526.html"
-          },
-          {
-            "role": "analysis",
-            "publisher": "Economic Forces",
-            "headline": "A few minutes on the Minutes",
-            "url": "https://rjtetlow.substack.com/p/a-few-minutes-on-the-minutes"
+            "publisher": "Yahoo Finance",
+            "headline": "The CMBS Maturity Wall Hides a Sharp Refinancing Reset",
+            "url": "https://finance.yahoo.com/real-estate/articles/cmbs-maturity-wall-hides-sharp-142029420.html"
           }
         ]
       },
       {
-        "id": "theme-moon-god-face-down",
+        "id": "theme-havana-new-years-1958",
         "affinity": "evening",
         "topic": "living",
         "topic_label": "Art of Living",
-        "title": "Exploration: a moon god, found face down",
-        "importance": 0.62,
-        "thesis": "A carved stone covering a Roman-era grave in southeastern Turkey turns out to show Sin, the old Mesopotamian god of the moon.",
-        "synthesis": "It was excavated at Gre Fılla, in Diyarbakır province, between 2018 and 2022, laid face down as one of three slabs over a burial. In a study in the journal Adalya, Ahmet Emirhan Bulut identifies the figure by two crescents, one beneath the bust and one rising from the shoulders. He dates it to the late second century and calls it the first known votive stele of the god. The face was deliberately damaged; the reports we found do not settle why.",
-        "new_today": "The study, reported over the past week.",
-        "why_it_matters": "Someone paid for this stone as a gift to a god. Someone later needed a lid. The carving survived because it had stopped being sacred and become useful.",
+        "title": "The party at Camp Columbia",
+        "importance": 0.87,
+        "thesis": "Sixty-eight years ago tonight, Fulgencio Batista saw in the new year with his officers and cabinet, told them he was leaving, and went to the airfield.",
+        "synthesis": "By most accounts his plane left Camp Columbia, the army headquarters outside Havana, at about 3 in the morning on January 1, 1959, with some 40 relatives and supporters, bound for the Dominican Republic. How much money went with him is disputed; the estimates run to hundreds of millions of dollars. In New York that night a young Magnum photographer named Burt Glinn heard about it at a black-tie party, borrowed cash, and was in Havana the next day. Castro arrived a week later.",
+        "new_today": "The anniversary, in a week when Havana's next chapter is again being argued over.",
+        "why_it_matters": "It was the second time Cuba changed hands on a New Year's Day. At noon on January 1, 1899, the Spanish flag came down over the Morro and the American flag went up, with Cuban troops kept from parading through their own capital. A good deal of Miami follows from the second date, and some of the second follows from the first.",
+        "thread_id": "thread-us-cuba-strike",
+        "confidence": "high",
+        "sources": [
+          {
+            "role": "background",
+            "publisher": "History This Week",
+            "headline": "Cuban Revolution: Batista Falls (1958), full transcript",
+            "url": "https://historythisweekpodcast.substack.com/p/a-new-year-a-new-cuba-transcript"
+          },
+          {
+            "role": "local_perspective",
+            "publisher": "Miami Herald via Yahoo News",
+            "headline": "Cuba's history is marked by major turning points at year's end",
+            "url": "https://www.yahoo.com/news/us/articles/cuba-history-marked-major-turning-130421107.html"
+          },
+          {
+            "role": "background",
+            "publisher": "Magnum Photos",
+            "headline": "Havana: The Revolutionary Moment, by Burt Glinn",
+            "url": "https://www.magnumphotos.com/newsroom/politics/burt-glinn-havana-the-revolutionary-moment/"
+          },
+          {
+            "role": "background",
+            "publisher": "History of Cuba",
+            "headline": "The Spanish-Cuban-American War",
+            "url": "http://www.historyofcuba.com/history/scaw/scaw3.htm"
+          }
+        ]
+      },
+      {
+        "id": "theme-twelve-grapes",
+        "affinity": "evening",
+        "topic": "living",
+        "topic_label": "Art of Living",
+        "title": "Exploration: the grapes began as a joke",
+        "importance": 0.7,
+        "thesis": "The twelve grapes you may be handed at midnight probably started as working-class Madrid making fun of the rich.",
+        "synthesis": "In the early 1880s fashionable Madrid families had taken up the French habit of champagne and grapes on New Year's Eve. In 1882 the mayor, José Abascal, cracked down on rowdy street festivities, by a tax in some accounts and a ban in others. People went to the Puerta del Sol anyway and ate their grapes to the strokes of the public clock. The better-known story, that growers in Alicante invented the custom in 1909 to unload a surplus, appears to be late: newspapers mention the grapes well before then.",
+        "new_today": "Only the date. Accounts of 1882 differ, and nobody has a birth certificate for the custom.",
+        "why_it_matters": "A joke repeated for long enough becomes a tradition, and then someone worries about doing it correctly. Peel them if you like. The bell does not wait.",
         "thread_id": null,
         "confidence": "medium",
         "sources": [
           {
-            "role": "primary_reporting",
-            "publisher": "HeritageDaily",
-            "headline": "1,800-year-old votive stele depicting Mesopotamian moon god identified in Türkiye",
-            "url": "https://www.heritagedaily.com/2026/12/1800-year-old-votive-stele-depicting-mesopotamian-moon-god-identified-in-turkiye/160497"
+            "role": "background",
+            "publisher": "The Olive Press",
+            "headline": "How government scrooges in 1882 accidentally created Spain's obsession with gobbling 12 grapes on New Year's Eve",
+            "url": "https://www.theolivepress.es/spain-news/2022/12/31/how-government-scrooges-in-1882-accidentally-created-spains-obsession-with-gobbling-12-grapes-on-new-years-eve/"
           },
           {
             "role": "background",
-            "publisher": "Greek Reporter",
-            "headline": "First Known Stele of Ancient Mesopotamian Moon God Identified in Turkey",
-            "url": "https://greekreporter.com/2026/12/25/first-known-stele-ancient-mesopotamian-moon-god-turkey/"
+            "publisher": "The Local Spain",
+            "headline": "Why the Spanish see in the New Year by gobbling up 12 grapes",
+            "url": "https://www.thelocal.es/20201230/navidad-why-the-spanish-see-in-the-new-year-with-12-grapes"
+          },
+          {
+            "role": "background",
+            "publisher": "NPR",
+            "headline": "Green Grapes and Red Underwear: A Spanish New Year's Eve",
+            "url": "https://npr.org/sections/thesalt/2012/12/26/168092673/green-grapes-and-red-underwear-a-spanish-new-years-eve"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-12-30",
-      "title": "The Philippines a Century Hence",
-      "creator": "José Rizal (1889-90), translated by Charles Derbyshire; Project Gutenberg",
+      "id": "rh-2026-12-31",
+      "title": "New Year's Eve",
+      "creator": "Charles Lamb, writing as Elia; The London Magazine, January 1821",
       "format": "essay",
-      "minutes": 60,
-      "why": "Rizal asks what becomes of a colony when its rulers refuse to reform, and which outside power might step in, including a passage on whether the United States could one day want possessions in the Pacific. He died 130 years ago today, two years before it did, and the question of what a large neighbor owes an island is on this morning's front page.",
-      "url": "https://www.gutenberg.org/files/35899/35899-h/35899-h.htm",
+      "minutes": 20,
+      "why": "Lamb hears the bells ring out the old year and declines to celebrate: he likes the earth, his friends, his books and his own past, and is in no hurry to be moved along. It is short, best read slowly or aloud, and this is the one night of the year it was written for.",
+      "url": "https://essays.quotidiana.org/lamb/new_years_eve/",
       "related_interest": "living"
     },
     "beautiful_thing": {
-      "id": "bt-2026-12-30",
-      "title": "El año viejo",
-      "creator": "Written by Crescencio Salcedo; recorded by Tony Camargo with Rafael de Paz's orchestra",
-      "era": "Recorded 1953; Colombia and Mexico",
-      "body": "You will hear this tomorrow night whether you plan to or not. A Colombian flute player who could not read or write composed it, and a Mexican singer who picked it up on tour made it famous across Latin America. Listen for its manners. Most New Year's songs look ahead; this one turns around to thank the old year for what it left behind, and what it left is mostly livestock, plus a good mother-in-law. The gratitude is specific, which is why it is funny and why it lasts. Salcedo saw little of the money and died in 1976. The song never mentions a resolution.",
-      "url": "https://ticotimes.net/2024/12/30/lost-legacy-behind-latin-americas-favorite-new-year-song",
+      "id": "bt-2026-12-31",
+      "title": "The Darkling Thrush",
+      "creator": "Thomas Hardy",
+      "era": "December 1900; England",
+      "body": "Hardy dated this poem December 31, 1900, though a newspaper had printed it two days earlier as \"By the Century's Deathbed.\" For two stanzas everything is dead: frost, tangled bine stems, the land itself laid out like a corpse. Then a bird starts to sing. Notice which bird he chose. It is \"aged,\" \"frail, gaunt, and small,\" its feathers roughed up by the wind, with no better prospects than the man listening. Notice, too, that Hardy never says he feels better. He allows only that the thrush may know of \"some blessed Hope\" of which he himself \"was unaware.\" Thirty-two lines, and it takes about two minutes.",
+      "url": "https://rpo.library.utoronto.ca/poems/darkling-thrush",
       "image": null,
-      "alt": "El año viejo, a New Year's song by the Colombian composer Crescencio Salcedo"
+      "alt": "The Darkling Thrush, a poem by Thomas Hardy dated December 31, 1900"
     },
     "noticing_prompt": {
-      "id": "np-2026-12-30",
-      "text": "Listen today for the words \"people are saying,\" \"everyone,\" or \"a lot of folks.\" Each time, try to count the actual people."
+      "id": "np-2026-12-31",
+      "text": "Sometime today you will do an ordinary thing for the last time this year: lock a door, pour a coffee, cross a bridge. Catch one of them while it is happening."
     },
     "daily_puzzle": {
-      "id": "dp-2026-12-30",
-      "type": "logic",
-      "prompt": "One of three friends, and only one, brought the fireworks to the beach. Ana says, \"It was Beto.\" Beto says, \"It wasn't me.\" Carla says, \"It wasn't me.\" Exactly one of the three statements is true. Who brought the fireworks?",
-      "hint": "Ana and Beto flatly contradict each other. What does that tell you about Carla?",
-      "solution": "Carla.",
-      "explanation": "Ana and Beto say opposite things, so exactly one of them is telling the truth. That uses up the only true statement, so Carla's denial must be false."
+      "id": "dp-2026-12-31",
+      "type": "wordplay",
+      "prompt": "Rearrange all thirteen letters of ELEVEN PLUS TWO to make another three-word phrase, also a sum, that has exactly the same value.",
+      "hint": "The first word of the answer is where the clock is headed tonight.",
+      "solution": "TWELVE PLUS ONE.",
+      "explanation": "Both phrases use the same thirteen letters, and both add up to thirteen."
     },
     "evening_unwind": {
-      "id": "eu-2026-12-30",
+      "id": "eu-2026-12-31",
       "evening_quote": {
-        "text": "Time is like a river made up of the events which happen, and a violent stream; for as soon as a thing has been seen, it is carried away, and another comes in its place, and this will be carried away too.",
+        "text": "Consider thyself to be dead, and to have completed thy life up to the present time; and live according to nature the remainder which is allowed thee.",
         "attribution": "Marcus Aurelius",
-        "source": "Meditations, 4.43 (George Long translation)"
+        "source": "Meditations, 7.56 (George Long translation)"
       },
-      "evening_prompt": "Of everything you were told today, which one thing do you actually know, and how do you know it?"
+      "evening_prompt": "Which disappointment of this year, looked at from tonight, would you no longer undo?"
     },
     "reading_queue": [
       {
         "title": "The Radical Reasons Why You Dream of Making Things by Hand",
         "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
         "verdict": "weekend",
-        "reason": "Saved September 3. Friday is a holiday with nothing due, and it is about making things slowly."
+        "reason": "Saved September 3. Tomorrow is a holiday with the markets closed; this is the day for it."
       }
     ],
     "quote": {
-      "text": "Adiós, Patria adorada, región del sol querida, / Perla del mar de oriente, nuestro perdido Edén!",
-      "attribution": "José Rizal, untitled last poem, known as \"Mi último adiós\" (December 1896)"
+      "text": "Of all sound of all bells (bells, the music nighest bordering upon heaven), most solemn and touching is the peal which rings out the Old Year.",
+      "attribution": "Charles Lamb, \"New Year's Eve\" (1821)"
     }
   },
   "threads": [
@@ -536,9 +549,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-30",
-      "updates": 150,
-      "current_state": "Iran confirms receiving a US proposal for direct talks but will not negotiate unless sanctions and the naval blockade are lifted. An Indian sailor was killed on the MV Ocean Freedom December 28. Brent settled at $89.37 on December 29 (February contract, expiring December 30; March $87.18).",
+      "last_updated": "2026-12-31",
+      "updates": 151,
+      "current_state": "The New York Times reported late December 30 that Trump is seriously weighing major new strikes on Iran; no decision, advisers divided. Brent (March contract) rose 5.9% to $89.31 early December 31; the February contract expired December 30 at $87.03.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1289,6 +1302,11 @@
           "date": "2026-12-30",
           "summary": "India confirmed an Indian sailor was killed in a December 28 drone attack on the MV Ocean Freedom. Iran claimed three tankers hit mines December 29 (unconfirmed) and acknowledged a US proposal for direct talks. Brent settled at $89.37.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "NYT: Trump seriously weighing major new strikes, no final decision; options discussed at Mar-a-Lago December 30. Brent up nearly 6% early December 31 after settling lower the day before.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -1297,9 +1315,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-30",
-      "updates": 139,
-      "current_state": "Range 4.00%-4.25%; next decision January 27, 2027 (28 days), with a hike priced near 85%. All three auctions of December 28-29 were weak. The 10-year touched 5.1% December 29, closed near 5.07% and was about 5.08% early December 30. December 8-9 minutes due December 30 at 2 p.m.; the vote was 12-0 and the median projection has two more hikes in 2027.",
+      "last_updated": "2026-12-31",
+      "updates": 140,
+      "current_state": "Range 4.00%-4.25%; next decision January 27, 2027 (27 days), hike priced near 85%. December minutes: almost all participants expect further increases; a couple open to larger moves. The 10-year closed near 5.09% December 30 and traded around 5.14% early December 31; a finish above 5.1% would be the first year-end there since 2000.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -1990,6 +2008,11 @@
           "date": "2026-12-30",
           "summary": "Seven-year auction ($44B) cleared at 4.985% with a 2.30 bid-to-cover, reported as the weakest in about five years. The 10-year touched 5.1% and closed near 5.07%.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "December 8-9 minutes: \"almost all\" participants see further increases as likely appropriate; a couple open to moves above 25 bp; a majority call inflation broad based. The 10-year rose to about 5.14% early December 31 on the Iran report.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -2331,7 +2354,7 @@
       "status": "active",
       "last_updated": "2026-12-30",
       "updates": 55,
-      "current_state": "20-13 after four straight losses. At Oklahoma City December 31.",
+      "current_state": "20-13 after four straight losses. At Oklahoma City (19-14) tonight, December 31, 8 p.m.; no Heat injuries listed, several Thunder regulars out.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2605,9 +2628,9 @@
       "title": "Dolphins rebuild under Hafley",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-30",
-      "updates": 102,
-      "current_state": "1-14; a loss to Buffalo on January 3 (1 p.m.) would clinch the first pick. Malik Willis is reported out for the season with core surgery, per sources; no team announcement found. Kyle McCord is expected to start.",
+      "last_updated": "2026-12-31",
+      "updates": 103,
+      "current_state": "1-14; a loss to Buffalo on January 3 (1 p.m.) would clinch the first pick. Malik Willis is on injured reserve and will have core muscle surgery. Kyle McCord starts the final two games.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -3118,6 +3141,11 @@
           "date": "2026-12-30",
           "summary": "Reports citing sources say Malik Willis will have core surgery and miss the rest of the season; Kyle McCord expected to start.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "Malik Willis placed on injured reserve December 29; Kyle McCord to start against Buffalo.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -3125,10 +3153,10 @@
       "id": "thread-hurricanes-fall-camp",
       "title": "Miami Hurricanes: the Mensah era and a second playoff run",
       "topic": "sports",
-      "status": "active",
-      "last_updated": "2026-12-30",
-      "updates": 60,
-      "current_state": "12-2, facing No. 2 Utah (13-0) in the Fiesta Bowl quarterfinal tonight, December 30, at 7:30 p.m. on TNT, favored by 1.5. Winner plays the Sugar Bowl semifinal January 15.",
+      "status": "resolved",
+      "last_updated": "2026-12-31",
+      "updates": 61,
+      "current_state": "Season over at 12-3 after a 35-18 loss to Utah in the Fiesta Bowl quarterfinal on December 30. Mario Cristobal remains coach on an extension signed in August.",
       "timeline": [
         {
           "date": "2026-08-14",
@@ -3429,6 +3457,11 @@
           "date": "2026-12-30",
           "summary": "Mallory upgraded to probable for the Fiesta Bowl; Moore probable, Frederique doubtful, CharMar Brown out. Miami favored by 1.5.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "Lost the Fiesta Bowl quarterfinal 35-18 to Utah after leading 10-7 at halftime. Season ends 12-3.",
+          "change_type": "resolved"
         }
       ]
     },
@@ -3594,9 +3627,9 @@
       "title": "2026 CRE capital markets under pressure",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-27",
-      "updates": 75,
-      "current_state": "Trepp's November multifamily CMBS delinquency rate rose to 8.25% from 8.09% even as the overall rate fell to 7.73%. Marcus & Millichap puts 2027 CRE maturities above $640B, with apartments about $224B (35%). Large trophy loans remain financeable: four of Commercial Observer's 10 largest CMBS financings of 2026 are Manhattan offices. CBRE (October 28) puts the average cap-rate spread to the 10-year at a record-low ~160 bps versus ~325 long run, and expects cap rates to rise at least 40-60 bps. Year-end reporting has debt funds cutting spreads to compete for 2027 refinancings. In Miami-Dade, November asking rents were up 2.5% (Miami Realtors) against effective rents up 0.7% in Q3 (Cushman & Wakefield), with 9,608 units due in 2027. Downtown Miami lending is open for leased towers and sponsored sites: $101M on 100 Biscayne, $100M on 800 Brickell and $77.5M predevelopment on 146 Biscayne.",
+      "last_updated": "2026-12-31",
+      "updates": 76,
+      "current_state": "CRED iQ (December 17): about 42% of $40.1B in fixed-rate CMBS maturing in 2027 could not refinance in full at 1.25x DSCR and 65% LTV without $5.4B of new equity; office is 60% of the gap. Trepp's November multifamily CMBS delinquency rate was 8.25%, against 7.73% overall.",
       "timeline": [
         {
           "date": "2026-07-24",
@@ -3972,6 +4005,11 @@
           "date": "2026-12-27",
           "summary": "Northwind lent RFR $77.5M on the 146 Biscayne site (reported December 21-23), refinancing existing debt and funding predevelopment of a 75-story Foster + Partners tower. BHI lent $100M on 800 Brickell (announced December 1).",
           "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "CRED iQ study: 42% of $40.1B of tested 2027 fixed-rate CMBS fails to refinance in full, a $5.4B equity gap across 535 loans, 60% of it office.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -4089,7 +4127,7 @@
       "status": "watch",
       "last_updated": "2026-12-22",
       "updates": 18,
-      "current_state": "Lease signed by Mayor Levine Cava on December 19; it takes effect only when Terra's affiliate, Resilient Aquarium LLC, closes its bankruptcy-court purchase, due December 30. Suit still open with a Third DCA appeal expected (none confirmed as of December 22); state permits also needed.",
+      "current_state": "Lease signed December 19; it takes effect only when Terra's affiliate, Resilient Aquarium LLC, closes its bankruptcy-court purchase. That was due December 30; no report of a closing, or of a delay, found as of December 31. Suit still open; permits also needed.",
       "timeline": [
         {
           "date": "2026-08-02",
@@ -4254,9 +4292,9 @@
       "title": "Panthers' 2026-27 season takes shape",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-29",
-      "updates": 57,
-      "current_state": "23-11-5 after a 3-2 overtime win over Nashville on December 28, tied with Ottawa for first in the Atlantic. Hosts Buffalo December 30 at 7 p.m.",
+      "last_updated": "2026-12-31",
+      "updates": 58,
+      "current_state": "24-11-5 after a 4-3 shootout win over Buffalo on December 30, a third straight win. At Nashville on Friday, January 1.",
       "timeline": [
         {
           "date": "2026-08-22",
@@ -4542,6 +4580,11 @@
           "date": "2026-12-29",
           "summary": "Beat Nashville 3-2 in overtime on an Anton Lundell goal; tied with Ottawa for first in the Atlantic at 23-11-5.",
           "change_type": "improved"
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "Beat Buffalo 4-3 in a shootout after trailing 3-1; Tkachuk tied it and won it in the sixth round.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -4813,9 +4856,9 @@
       "title": "Houthi capture of Yemen's Red Sea coast and the Bab el-Mandeb strait",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-22",
-      "updates": 18,
-      "current_state": "The Saudi-led coalition blames the Houthis for a December 20 attack on a pier at Jazan's industrial port; Saudi state media says one worker was killed and two wounded, with operations continuing. It followed the December 19 warning naming Saudi Red Sea ports and a reported drone strike on a Jeddah gas facility.",
+      "last_updated": "2026-12-31",
+      "updates": 19,
+      "current_state": "The Houthis claimed four attacks on December 29: energy facilities in Najran and Jazan, an Aramco pumping station east of Yanbu, and Abha airport. Saudi Arabia had not confirmed them. They also told seven Saudi Red Sea ports to evacuate.",
       "timeline": [
         {
           "date": "2026-09-14",
@@ -4905,6 +4948,11 @@
         {
           "date": "2026-12-22",
           "summary": "Attack on a pier at Jazan's industrial port on December 20 killed one worker and wounded two, per Saudi state media; the coalition blamed the Houthis. Port operations continued.",
+          "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "Claimed four attacks on Saudi energy sites and Abha airport (unconfirmed by Riyadh) and warned seven Red Sea ports to evacuate.",
           "change_type": "worsened"
         }
       ]
@@ -5039,9 +5087,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-30",
-      "updates": 41,
-      "current_state": "S&P 500 closed at 7,393.40 (-0.3%) and the Nasdaq at 24,936.33 (-0.6%) on December 29, a second straight decline. Micron -4.5%; Nvidia $140.11 (-1.2%). Futures slightly higher early December 30.",
+      "last_updated": "2026-12-31",
+      "updates": 42,
+      "current_state": "S&P 500 closed at 7,331.44 (-0.84%) and the Nasdaq at 24,729.82 (-0.83%) on December 30, a third straight decline. Nvidia -2.5%, Micron -2%. The S&P is up 7.1% for 2026 with one session left.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -5246,6 +5294,11 @@
         {
           "date": "2026-12-30",
           "summary": "S&P 500 fell 0.3% to 7,393.40 and the Nasdaq 0.6% to 24,936.33 on December 29. Micron lost 4.5% after the Pentagon removed CXMT from its Chinese military-company list; Nvidia fell 1.2%.",
+          "change_type": "worsened"
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "Third straight decline: S&P 500 -0.84% to 7,331.44, all 11 sectors lower; Nvidia -2.5%.",
           "change_type": "worsened"
         }
       ]
@@ -5786,9 +5839,9 @@
       "title": "The US strike on Cuba",
       "topic": "miami",
       "status": "active",
-      "last_updated": "2026-12-30",
-      "updates": 3,
-      "current_state": "Washington says talks are going well and that Rubio has delivered undisclosed terms; Havana denies any talks. The New York Times reported a brief December 28 Rubio call to Raúl Castro's grandson. The Security Council met December 29 and took no action. No departure deadline for US diplomats; both embassies still staffed December 29. FAA ban narrowed to eastern Cuba until 2 p.m. December 30; American out through January 1. Manuel Cuesta Morúa detained December 28. Mexico and CARICOM offer mediation; Senate Democrats plan a war powers resolution.",
+      "last_updated": "2026-12-31",
+      "updates": 4,
+      "current_state": "Cuba's deputy foreign minister says there is no negotiation or structured dialogue but acknowledges communication with Washington. No departure deadline for US diplomats; embassy open. Havana airspace open; eastern Cuba restricted until 2 p.m. January 1. American plans to resume January 2.",
       "timeline": [
         {
           "date": "2026-12-28",
@@ -5803,6 +5856,11 @@
         {
           "date": "2026-12-30",
           "summary": "Trump says talks are \"extremely good\" and terms delivered; Cuba denies talks. NYT reports a December 28 Rubio call to Raúl Guillermo Rodríguez Castro. Security Council met December 29 without action. FAA reopened most Cuban airspace. Opposition leader Manuel Cuesta Morúa detained December 28.",
+          "change_type": "advanced"
+        },
+        {
+          "date": "2026-12-31",
+          "summary": "Deputy Foreign Minister Fernández de Cossío denied negotiations but acknowledged communication. The FAA extended the eastern Cuba restriction to 2 p.m. January 1 (NOTAM A0064/26); one outlet had reported it expired.",
           "change_type": "advanced"
         }
       ]
@@ -5827,7 +5885,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-12-30T09:30:00-05:00",
+    "content_freshness": "2026-12-31T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
