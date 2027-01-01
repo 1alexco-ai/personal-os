@@ -1,240 +1,220 @@
 {
   "schema_version": 2,
   "edition": {
-    "id": "2026-12-31",
-    "date": "2026-12-31",
+    "id": "2027-01-01",
+    "date": "2027-01-01",
     "type": "weekday",
-    "generated_at": "2026-12-31T09:30:00-05:00",
+    "generated_at": "2027-01-01T09:30:00-05:00",
     "timezone": "America/New_York",
     "title": "Personal OS",
     "front_page_letter": {
       "greeting": "Good morning, Alex",
       "body_paragraphs": [
-        "The year is not going quietly. Last night The New York Times reported that the president is seriously weighing major new strikes on Iran. By dawn Brent was up nearly 6% and the 10-year was above 5.1%, a level at which no year has closed since 2000. No decision has been made, and he has stepped back from this one before.",
-        "The Fed supplied the other half. Its minutes say \"almost all\" officials expect to keep raising rates. Put the two together and the cost of money in 2027 looks much like the cost of money this morning, which matters most to anyone with a loan coming due.",
-        "Havana, meanwhile, moved an inch. It still denies negotiating, but now concedes there is communication.",
-        "The Canes led at the half and lost by 17. The Panthers trailed by two and won. Draw no lesson from this.",
-        "Tonight is for the bay: gates at 5, Biscayne closed from 10, low 60s at midnight. Before you go, there is the story of another New Year's Eve, in Havana in 1958, and an essay by Charles Lamb, who loved the old year too much to cheer for the new one.",
-        "What deserves attention is what you would keep. The markets will do their own accounting by 4."
+        "Happy New Year. The old one left a bill on the table: the 10-year Treasury closed 2026 at about 5.21%, higher than any year-end since 1999. Oil jumped 7% on the same day, and the S&P slipped to a 6.1% gain for the year.",
+        "Both moves trace largely to one unanswered question. The president says he has not decided on Iran and that nothing is imminent. Markets are shut until Monday, so nobody can act on that, which may be the kindest thing about a holiday.",
+        "Some things do begin today. Copper imports carry a 15% tariff, and your contractor will mention it. Florida's larger homestead exemption takes effect, and if you already have one, you need to do nothing at all.",
+        "The Heat lost again, by five, with two regulars on the bench. The Panthers play at 2.",
+        "Then there is the soup. Haiti declared independence on this date in 1804, and across Miami people are eating squash soup because of it. This evening's reading follows from there: Frederick Douglass on Haiti, in a speech he gave 134 years ago tomorrow.",
+        "It will be sunny and 73. That deserves your attention more than the yield curve does, at least until Monday."
       ],
       "read_only_three": [
         {
           "target_type": "theme",
-          "target_id": "theme-iran-strikes-weighed",
-          "label": "Iran, oil, and a 5.1% year-end"
+          "target_id": "theme-year-end-markets-5-2",
+          "label": "The year closed at 5.2%"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-miami-new-years-eve",
-          "label": "Tonight on the bay"
+          "target_id": "theme-amendment-3-takes-effect",
+          "label": "Your homestead exemption, as of today"
         },
         {
           "target_type": "theme",
-          "target_id": "theme-havana-new-years-1958",
-          "label": "This evening: Havana, New Year's Eve 1958"
+          "target_id": "theme-soup-joumou",
+          "label": "This evening: the soup"
         }
       ]
     },
     "market_context": [
       {
         "label": "S&P 500",
-        "value": "7,331.44",
-        "change": "-0.84% Wednesday; futures down 0.3% to 0.5% early today",
-        "observed": "Close, Wednesday, December 30, 2026",
-        "note": "Third straight loss. Up 7.1% for 2026 with one session left."
+        "value": "7,265.61",
+        "change": "-0.9% Thursday",
+        "observed": "Close, Thursday, December 31, 2026",
+        "note": "Fourth straight loss. Up 6.1% for 2026, the smallest annual gain since 2022's decline."
       },
       {
         "label": "Nasdaq Composite",
-        "value": "24,729.82",
-        "change": "-0.83% Wednesday",
-        "observed": "Close, Wednesday, December 30, 2026",
-        "note": "Nvidia fell 2.5% and Micron 2%."
+        "value": "24,493.17",
+        "change": "-1.0% Thursday",
+        "observed": "Close, Thursday, December 31, 2026",
+        "note": "Up about 5.4% for 2026."
       },
       {
         "label": "10-year Treasury",
-        "value": "about 5.14%",
-        "change": "Up from Wednesday's close near 5.09%",
-        "observed": "Early trading, Thursday, December 31, 2026",
-        "note": "Early readings ranged from 5.13% to 5.15%. Bonds close early, at 2 p.m."
+        "value": "about 5.21%",
+        "change": "Up about 15 basis points Thursday",
+        "observed": "Year-end, Thursday, December 31, 2026 (Treasury daily measure)",
+        "note": "Market quotes at the close ranged from 5.20% to 5.22%. Highest year-end since 1999."
       },
       {
         "label": "FOMC",
         "value": "4.00%-4.25%",
-        "change": "Next decision Wednesday, January 27, 2027 (27 days); 25 bp hike priced at roughly 85%",
-        "observed": "CME FedWatch as cited in reports after the minutes, December 30-31, 2026",
-        "note": "Almost all officials expect further increases, per the December minutes."
+        "change": "Next decision Wednesday, January 27, 2027 (26 days); 25 bp hike priced at roughly 85%",
+        "observed": "CME FedWatch as cited in late-December reports",
+        "note": "We found no reading taken after Thursday's jump in yields."
       },
       {
         "label": "Brent crude",
-        "value": "$89.31",
-        "change": "+5.9% early today",
-        "observed": "About 5:30 a.m. ET, Thursday, December 31, 2026 (March contract)",
-        "note": "The expired February contract last settled at $87.03 on Wednesday, so the two prices are not directly comparable."
+        "value": "$90.33",
+        "change": "+7.1% Thursday",
+        "observed": "Settlement, Thursday, December 31, 2026",
+        "note": "Rose on the report of possible new US strikes on Iran."
       }
     ],
     "public_day_context": {
-      "date_label": "Thursday, December 31, 2026",
-      "weather": "Partly cloudy, with a high near 72 and low 60s at midnight. A stray shower is possible, mostly offshore (NBC 6, WSVN).",
-      "public_event": "Stocks trade until 4 p.m.; bonds close at 2. Heat at Oklahoma City, 8 p.m. The Bayfront Park Countdown opens at 5, with fireworks at midnight. Markets are closed tomorrow and reopen Monday, January 4."
+      "date_label": "Friday, January 1, 2027",
+      "weather": "Sunny, with a high near 73 and a light north wind. Clear tonight, with lows from 56 to 60 (National Weather Service).",
+      "public_event": "New Year's Day: US markets are closed and reopen Monday, January 4. Panthers at Nashville, 2 p.m. College football quarterfinals at noon, 4 and 8."
     },
     "what_changed": [
       {
-        "id": "wc-2026-12-31-iran",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "change_type": "worsened",
-        "title": "Strikes on Iran are back under discussion",
-        "previous_state": "Washington had proposed direct talks and the president had no immediate plans to strike.",
-        "current_state": "The New York Times reports he is seriously weighing a major new round, with no decision made.",
-        "why_it_matters": "Oil and Treasury yields both jumped on it this morning.",
-        "confidence": "medium",
-        "source": {
-          "publisher": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
-        }
-      },
-      {
-        "id": "wc-2026-12-31-minutes",
+        "id": "wc-2027-01-01-ten-year",
         "thread_id": "thread-fed-rate-path",
-        "change_type": "advanced",
-        "title": "The minutes had a number, more or less",
-        "previous_state": "The open question was how many officials wanted to keep hiking in 2027.",
-        "current_state": "Almost all expect further increases, and a couple could support a larger step.",
-        "why_it_matters": "January was already priced at 85%, and it stayed there.",
+        "change_type": "worsened",
+        "title": "The 10-year finished even higher",
+        "previous_state": "It was trading near 5.14% on Thursday morning.",
+        "current_state": "It ended the year at about 5.21%, the highest year-end since 1999.",
+        "why_it_matters": "Every 2027 refinancing starts from this number.",
         "confidence": "high",
         "source": {
-          "publisher": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+          "publisher": "Pomegra",
+          "url": "https://pomegra.io/news/10-year-treasury-yield-ends-2026-at-52-fed-hike-odds-85"
         }
       },
       {
-        "id": "wc-2026-12-31-cuba",
+        "id": "wc-2027-01-01-iran",
+        "thread_id": "thread-iran-hormuz-crisis",
+        "change_type": "advanced",
+        "title": "The president answers the Iran report",
+        "previous_state": "The New York Times said he was seriously weighing strikes; he had not been quoted on it.",
+        "current_state": "He says he has not decided and that nothing is imminent.",
+        "why_it_matters": "It lowers the odds of a weekend surprise without removing them.",
+        "confidence": "medium",
+        "source": {
+          "publisher": "Axios",
+          "url": "https://axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+        }
+      },
+      {
+        "id": "wc-2027-01-01-copper",
+        "thread_id": "thread-tariffs-section-301",
+        "change_type": "new",
+        "title": "Refined copper gets a tariff",
+        "previous_state": "Refined copper was exempt from the 2025 copper duties.",
+        "current_state": "Imports pay 15% from today and 30% from January 1, 2028.",
+        "why_it_matters": "It raises the cost of wiring and plumbing a building.",
+        "confidence": "high",
+        "source": {
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+        }
+      },
+      {
+        "id": "wc-2027-01-01-cuba",
         "thread_id": "thread-us-cuba-strike",
         "change_type": "advanced",
-        "title": "From \"no talks\" to \"communication\"",
-        "previous_state": "Havana denied any talks before, during or since the strike.",
-        "current_state": "Its deputy foreign minister still denies negotiations but acknowledges that the two sides communicate.",
-        "why_it_matters": "It is the first point on which the two accounts overlap.",
+        "title": "Charters to Cuba resume, in part",
+        "previous_state": "Havana's airspace was open, but the larger carriers were not flying to the island.",
+        "current_state": "Two charter airlines have restarted some Miami flights, and the embassy suggests that Americans consider leaving.",
+        "why_it_matters": "There is now a way out for some of the people who were stuck.",
         "confidence": "medium",
         "source": {
-          "publisher": "CiberCuba",
-          "url": "https://en.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349714-regimen-cubano-niega-negociaciones-eeuu-reconoce"
+          "publisher": "Islander News",
+          "url": "https://www.islandernews.com/news/miami/some-miami-cuba-flights-resume-american-hopes-to-return-saturday-as-embassy-urges-caution/article_2c8bdf16-7163-43f8-a23c-a68dd4f98481.html"
         }
       },
       {
-        "id": "wc-2026-12-31-canes",
-        "thread_id": "thread-hurricanes-fall-camp",
-        "change_type": "resolved",
-        "title": "The Canes' season is over",
-        "previous_state": "12-2, and a slight favorite over unbeaten Utah.",
-        "current_state": "12-3, after a 35-18 loss in the Fiesta Bowl.",
-        "why_it_matters": "The Sugar Bowl semifinal will be played without them.",
-        "confidence": "high",
-        "source": {
-          "publisher": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50926819/utah-overcomes-slow-start-tops-miami-cfp-quarterfinals"
-        }
-      },
-      {
-        "id": "wc-2026-12-31-dolphins",
-        "thread_id": "thread-dolphins-hafley-rebuild",
-        "change_type": "advanced",
-        "title": "Willis to injured reserve",
-        "previous_state": "Reports citing sources said he was done for the season.",
-        "current_state": "The Dolphins have placed him on injured reserve, and Kyle McCord starts Sunday against Buffalo.",
-        "why_it_matters": "McCord gets two games to make a case. In Week 11 the Bills held him to 12 of 33.",
+        "id": "wc-2027-01-01-heat",
+        "thread_id": "thread-heat-giannis-era",
+        "change_type": "worsened",
+        "title": "The Heat skid reaches five",
+        "previous_state": "20-13, facing a short-handed Thunder team.",
+        "current_state": "20-14 after a 114-109 loss in which Wiggins and Portis sat throughout.",
+        "why_it_matters": "Spoelstra is now changing the rotation as well as the message.",
         "confidence": "high",
         "source": {
           "publisher": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/dolphins-qb-malik-willis-added-to-ir-will-miss-remainder-of-season-and-have-surgery-202733467.html"
-        }
-      },
-      {
-        "id": "wc-2026-12-31-seaquarium",
-        "thread_id": "thread-seaquarium-marina-redevelopment",
-        "change_type": "watch",
-        "title": "No word on the Seaquarium closing",
-        "previous_state": "Terra's purchase was due to close on December 30.",
-        "current_state": "The date has passed, and we found no report either way.",
-        "why_it_matters": "The 99-year lease takes effect only when the sale closes. Silence over a holiday week may mean nothing.",
-        "confidence": "low",
-        "source": {
-          "publisher": "Haute Residence",
-          "url": "https://www.hauteresidence.com/news/miami-dade-mayor-signs-99-year-seaquarium-lease/"
+          "url": "https://sports.yahoo.com/nba/articles/heat-shake-lineup-fight-finish-034000417.html"
         }
       }
     ],
     "themes": [
       {
-        "id": "theme-iran-strikes-weighed",
+        "id": "theme-year-end-markets-5-2",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "A report on Iran moves oil and bonds before breakfast",
-        "importance": 0.97,
-        "thesis": "The New York Times says the president is seriously weighing a new round of major strikes on Iran, and the last trading day of the year opened around that sentence.",
-        "synthesis": "The report, published late Wednesday, says no final decision has been made and that advisers are divided, some of them worried about retaliation and energy prices. Officials met at Mar-a-Lago on Wednesday to go over options. By 5:30 this morning Brent was up 5.9% at $89.31, and the 10-year Treasury yield had reached roughly 5.14%. S&P 500 futures were lower.",
-        "new_today": "The report itself. As recently as last week the president said there were \"no immediate plans\" to resume strikes. Yemen's Houthis also claimed four attacks on Saudi targets, three of them energy sites, which Riyadh had not confirmed.",
-        "why_it_matters": "If the 10-year holds above 5.1% through the bond market's early close at 2 p.m., it will be the first year to end above that level since 2000, according to CNBC. It ended 2025 at 4.18%. Trading is thin and the president has pulled back from this decision before, so treat today's levels as provisional.",
-        "thread_id": "thread-iran-hormuz-crisis",
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "CNBC",
-            "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-            "url": "https://cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "The Hill",
-            "headline": "Donald Trump weighs renewed Iran strikes as advisers clash over military action",
-            "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "CNBC",
-            "headline": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-            "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html"
-          },
-          {
-            "role": "background",
-            "publisher": "Al Jazeera",
-            "headline": "Yemen's Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-            "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
-          }
-        ]
-      },
-      {
-        "id": "theme-fed-minutes-almost-all",
-        "affinity": "morning",
-        "topic": "markets",
-        "topic_label": "Markets & Macro",
-        "title": "The counting word was \"almost all\"",
-        "importance": 0.92,
-        "thesis": "The December minutes say almost all Fed officials expect to raise rates further, and a couple could see a move larger than a quarter point.",
-        "synthesis": "The key line: \"Almost all participants judged that further increases in the target range for the federal funds rate would likely be appropriate under their baseline outlooks.\" A majority called inflation broad based. Many observed that financial conditions, though tighter, were not restraining demand. The odds of a January hike stayed at 85%. Stocks fell for a third day, the S&P 500 by 0.84% to 7,331.44, with all 11 sectors down and most of the loss in place before the minutes appeared.",
-        "new_today": "The text of the minutes, and a third straight decline.",
-        "why_it_matters": "Last night's guide to the Fed's vocabulary put \"almost all\" one step below unanimity, so the direction is settled and only the count is open. The median projection has two more hikes in 2027. For anything you need to finance next year, waiting for the Fed to change its mind is not a plan these minutes support.",
+        "title": "The year closed at 5.2%",
+        "importance": 0.96,
+        "thesis": "The 10-year Treasury finished 2026 near 5.21%, its highest year-end level since 1999, and stocks fell for a fourth straight day on the way out.",
+        "synthesis": "The S&P 500 lost 0.9% to 7,265.61, the Nasdaq 1% to 24,493.17. Brent crude rose 7.1% to settle at $90.33 after the report that the president is weighing new strikes on Iran. For the year the S&P gained 6.1%, its weakest showing since it fell in 2022. About 88% of its stocks were down on Thursday.",
+        "new_today": "The final numbers. Thursday morning's 5.14% kept climbing, and ended about 15 basis points above Wednesday on the Treasury's own daily measure.",
+        "why_it_matters": "The 10-year began 2026 at 4.18%. An apartment building bought then at a 5% cap rate had some room above the benchmark; the same price today has less than none. Markets are closed until Monday, so the number will sit there all weekend.",
         "thread_id": "thread-fed-rate-path",
         "confidence": "high",
         "sources": [
           {
             "role": "primary_reporting",
-            "publisher": "CNBC",
-            "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-            "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "Federal Reserve",
-            "headline": "FOMC Minutes, December 8-9, 2026",
-            "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm"
+            "publisher": "Springfield News-Sun (AP)",
+            "headline": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+            "url": "https://www.springfieldnewssun.com/nation-world/markets-dip-oil-prices-soar-and-treasury-yields-rise-to-close-out-a-turbulent-2026/article_91a964c4-4304-5ef0-9556-efb8e339c110.html"
           },
           {
             "role": "analysis",
-            "publisher": "Finance in Time",
-            "headline": "Wall Street's third straight loss was mostly in place before the Fed minutes arrived",
-            "url": "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived"
+            "publisher": "Pomegra",
+            "headline": "10-Year Treasury Yield Ends 2026 at 5.2%: Fed Hike Odds 85%",
+            "url": "https://pomegra.io/news/10-year-treasury-yield-ends-2026-at-52-fed-hike-odds-85"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "Yahoo Finance",
+            "headline": "Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html"
+          }
+        ]
+      },
+      {
+        "id": "theme-iran-strikes-weighed",
+        "affinity": "morning",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "On Iran: \"nothing imminent,\" and nothing decided",
+        "importance": 0.93,
+        "thesis": "The president told Axios on Thursday that he has not decided whether to resume major strikes on Iran, and separately said nothing is imminent.",
+        "synthesis": "Wednesday's meeting of his national security team ended without a decision, according to two US officials. Officials say the purpose of any new strikes would be to push Tehran back to talks. Iranian officials answered that their retaliation would be broader than before, and the foreign minister said the reports were meant to undermine diplomacy.",
+        "new_today": "The president's own words. On Thursday morning there was only the report.",
+        "why_it_matters": "Oil settled 7% higher on a possibility. \"Nothing imminent\" is milder than the market feared, but it came with a complaint that Iran is \"misbehaving,\" and trading does not resume until Monday. Three days is a long time to hold a position on an open question.",
+        "thread_id": "thread-iran-hormuz-crisis",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Axios",
+            "headline": "Trump to Axios: \"We haven't made a decision\" on new Iran strikes",
+            "url": "https://axios.com/2026/12/31/trump-iran-war-major-combat-decision"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "GMA News",
+            "headline": "Trump: 'Nothing imminent' on Iran strikes as Tehran seeks regional talks",
+            "url": "https://www.gmanetwork.com/news/topstories/world/1014282/trump-nothing-imminent-on-iran-strikes-as-tehran-seeks-regional-talks/story/"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "Axios",
+            "headline": "Trump meets with national security team to weigh fresh strikes on Iran",
+            "url": "https://axios.com/2026/12/30/trump-iran-meeting-national-security-team"
           }
         ]
       },
@@ -243,304 +223,298 @@
         "affinity": "morning",
         "topic": "miami",
         "topic_label": "Miami Life & Culture",
-        "title": "Havana concedes there is contact, and nothing more",
-        "importance": 0.93,
-        "thesis": "Cuba's deputy foreign minister said Wednesday there is no negotiation with Washington, but he did acknowledge communication.",
-        "synthesis": "Carlos Fernández de Cossío said there is \"no negotiation or structured dialogue process\" and added that communication between the two governments has always existed. He did not say who has been in touch, or when. That sits closer to the American account than Havana's flat denial earlier in the week. Cuba had still set no public deadline for American diplomats to leave, and the State Department says the embassy is open.",
-        "new_today": "The acknowledgment, and a longer closure in the east: the FAA extended its restriction over Santiago and Guantánamo to 2 p.m. Friday.",
-        "why_it_matters": "Havana's airspace is open to US carriers, but American does not plan to resume Cuba flights until Saturday, January 2. If family is traveling, call the airline. Reports still differ on some of the flight details.",
+        "title": "Cuba: some flights back, and advice to leave",
+        "importance": 0.92,
+        "thesis": "Two charter carriers are flying from Miami again, while the US Embassy in Havana tells Americans to keep a low profile and consider going home.",
+        "synthesis": "Eastern Air Express and World Atlantic have resumed some service to Havana, Camagüey and Santa Clara. Miami International counted 104 canceled Cuba flights since Monday. The last federal airspace restriction, over part of eastern Cuba, was due to run until 2 p.m. today. In Havana, Miguel Díaz-Canel used the revolution's 68th anniversary to warn of possible further US action, though he cited no specific intelligence. In Washington, the case for the strike is under question: three sources told CNN that a CIA assessment found Cuba's homemade drones could not reach the continental US. The White House stands by its account.",
+        "new_today": "The embassy has dropped its shelter-in-place advice, CiberCuba reports, but still suggests leaving.",
+        "why_it_matters": "American has said it hopes to resume Saturday, January 2, conditions permitting; at least one local report says January 3 at the earliest. If someone you know is traveling, trust the airline's app over any newspaper, this one included.",
         "thread_id": "thread-us-cuba-strike",
         "confidence": "medium",
         "sources": [
           {
-            "role": "primary_reporting",
-            "publisher": "CNN",
-            "headline": "Cuban diplomat says there is 'no negotiation' with the US after Havana strikes",
-            "url": "https://www.cnn.com/2026/12/30/politics/live-news/us-cuba-strikes-fallout"
+            "role": "local_perspective",
+            "publisher": "Islander News",
+            "headline": "Some Miami-Cuba flights resume; American hopes to return Saturday as embassy urges caution",
+            "url": "https://www.islandernews.com/news/miami/some-miami-cuba-flights-resume-american-hopes-to-return-saturday-as-embassy-urges-caution/article_2c8bdf16-7163-43f8-a23c-a68dd4f98481.html"
           },
           {
             "role": "local_perspective",
             "publisher": "CiberCuba",
-            "headline": "The Cuban regime denies negotiations with the U.S., but acknowledges communications",
-            "url": "https://en.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349714-regimen-cubano-niega-negociaciones-eeuu-reconoce"
+            "headline": "The U.S. urges its citizens in Cuba to maintain a low profile and consider leaving the country",
+            "url": "https://en.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349860-embajada-eeuu-pide-estadounidenses-cuba-mantener"
           },
           {
             "role": "primary_reporting",
-            "publisher": "AVweb",
-            "headline": "Restrictions Over Eastern Cuban Airspace Extended",
-            "url": "https://avweb.com/aviation-news/restrictions-over-cuba-airspace-extended/"
+            "publisher": "Yahoo News",
+            "headline": "CIA contradicts Trump's claims over Cuba drone threat",
+            "url": "https://www.yahoo.com/news/us/articles/cia-rejects-trump-claims-over-095250820.html"
           },
           {
             "role": "local_perspective",
-            "publisher": "CBS News Miami",
-            "headline": "FAA narrows Cuba flight restrictions, but Americans visiting the island say they can't get home",
-            "url": "https://www.cbsnews.com/miami/news/faa-narrows-cuba-flight-restrictions-americans-stranded-havana-strikes-branfman-oneal/"
+            "publisher": "CiberCuba",
+            "headline": "Díaz-Canel warns of possible new attacks from the U.S. during the anniversary of the Revolution",
+            "url": "https://en.cibercuba.com/noticias/2026-12-31-u1-e129488-s27061-nid349787-diaz-canel-alerta-posibles-nuevas-acciones-eeuu"
           }
         ]
       },
       {
-        "id": "theme-miami-new-years-eve",
-        "affinity": "morning",
-        "topic": "miami",
-        "topic_label": "Miami Life & Culture",
-        "title": "Tonight on the bay: gates at 5, streets shut at 10",
-        "importance": 0.86,
-        "thesis": "The free Countdown at Bayfront Park runs from 5 p.m. to 1 a.m., and the weather is going to behave.",
-        "synthesis": "Expect a high near 72, partly cloudy skies, and low 60s at midnight, when the fireworks start. Miami Police will close Biscayne Boulevard between Southeast Second Street and Fifth Street from 10 p.m. One report also has the Brickell Avenue Bridge closed from 10:30 to 11:30. General admission is free, with an RSVP on the event's site.",
-        "new_today": "The police closure plan and a settled forecast.",
-        "why_it_matters": "If you are crossing the river by car, do it before 10. The Metromover is the easier way in. It has run until 2 a.m. in past years, but we could not confirm tonight's hours, so check with the county before you count on it for the ride home.",
-        "thread_id": null,
-        "confidence": "medium",
-        "sources": [
-          {
-            "role": "local_perspective",
-            "publisher": "NewsBreak",
-            "headline": "Downtown Miami to see traffic closures during New Year's Eve event at Bayfront Park",
-            "url": "https://www.newsbreak.com/news/5099219824978-downtown-miami-to-see-traffic-closures-during-new-year-s-eve-event-at-bayfront-park"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "Hyperlocal Loop",
-            "headline": "Downtown Miami to Close Streets for New Year's Eve Bayfront Park Event",
-            "url": "https://hyperlocalloop.com/downtown-miami-to-close-streets-for-new-years-eve-bayfront-park-event/"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "NBC 6 South Florida",
-            "headline": "Weather Today in Miami and South Florida",
-            "url": "https://www.nbcmiami.com/weather/nbc-6-todays-forecast-first-alert-weather-south-florida/1883450/"
-          }
-        ]
-      },
-      {
-        "id": "theme-canes-fiesta-bowl",
-        "affinity": "morning",
-        "topic": "sports",
-        "topic_label": "Miami Sports",
-        "title": "The Canes led at the half. Then Utah had the second one to itself",
-        "importance": 0.88,
-        "thesis": "Utah won the Fiesta Bowl 35-18, and Miami's season ends at 12-3 in the quarterfinals.",
-        "synthesis": "Miami was up 10-7 at halftime and was outscored 28-8 from there. Devon Dampier accounted for three touchdowns after the break, and Wayshawn Parker ran 85 yards for another, the longest run in Utah's bowl history. Miami had a single play longer than 20 yards. Malachi Toney caught seven passes and gained 58 yards. Utah is 14-0 and goes on to the Sugar Bowl semifinal.",
-        "new_today": "The result.",
-        "why_it_matters": "Some fans called for Mario Cristobal's job within hours, though he signed an extension in August and nothing suggests a change. He called it painful and said there are \"plenty of great days\" to come. Last January this team won a semifinal at the same bowl; the standard it failed to meet is one it set.",
-        "thread_id": "thread-hurricanes-fall-camp",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "ESPN",
-            "headline": "Utah overcomes slow start, tops Miami in CFP quarterfinals",
-            "url": "https://www.espn.com/college-football/story/_/id/50926819/utah-overcomes-slow-start-tops-miami-cfp-quarterfinals"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "State of the U",
-            "headline": "Recap: Miami ends year in embarrassing fashion in 35-18 playoff quarterfinal loss to Utah",
-            "url": "https://www.stateoftheu.com/miami-hurricanes-football/91788/recap-miami-hurricanes-end-year-in-embarrassing-fashion-in-35-18-playoff-quarterfinal-loss-to-utah-utes-fiesta-bowl"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "ESPN",
-            "headline": "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come",
-            "url": "https://www.espn.com/college-football/story/_/id/50927376/mario-cristobal-cfp-exit-hurts-miami-future-bright"
-          }
-        ]
-      },
-      {
-        "id": "theme-panthers-heat-dec-31",
-        "affinity": "morning",
-        "topic": "sports",
-        "topic_label": "Miami Sports",
-        "title": "The Panthers come back; the Heat get a thinned-out Thunder",
-        "importance": 0.74,
-        "thesis": "Florida erased a two-goal deficit to beat Buffalo 4-3 in a shootout, and the Heat have a fair chance tonight to end a four-game slide.",
-        "synthesis": "Uvis Balinskis scored on a penalty shot 23 seconds in, Buffalo answered with three, and Matthew Tkachuk tied it in the second period before winning it in the sixth round of the shootout. The Panthers are 24-11-5 with three straight wins. The Heat, 20-13, play in Oklahoma City at 8 p.m. The Thunder are 19-14 and missing Chet Holmgren, Jalen Williams, Cason Wallace and Ajay Mitchell, among others. Miami lists no injuries.",
-        "new_today": "The Panthers' win and tonight's injury report.",
-        "why_it_matters": "Shai Gilgeous-Alexander is off the injury report and just scored 40 against Milwaukee, so thinned-out is a relative term. The game should end in time to reach the bay by midnight, provided you watch it on the right side of the river.",
-        "thread_id": "thread-panthers-2026-27-season",
-        "confidence": "high",
-        "sources": [
-          {
-            "role": "primary_reporting",
-            "publisher": "NHL.com",
-            "headline": "Panthers rally, top Sabres in shootout for third straight win",
-            "url": "https://www.nhl.com/news/buffalo-sabres-florida-panthers-game-recap-december-30-2026"
-          },
-          {
-            "role": "local_perspective",
-            "publisher": "CBS News Miami",
-            "headline": "Panthers beat Sabres 4-3 in shootout; Balinskis scores on penalty shot 23 seconds in",
-            "url": "https://www.cbsnews.com/miami/news/matthew-tkachuk-gets-winner-panthers-rally-and-top-sabres-4-3-in-shootout/"
-          },
-          {
-            "role": "primary_reporting",
-            "publisher": "Yahoo Sports",
-            "headline": "Miami Heat At Oklahoma City Thunder Injury Report",
-            "url": "https://sports.yahoo.com/nba/articles/miami-heat-oklahoma-city-thunder-010006124.html"
-          }
-        ]
-      },
-      {
-        "id": "theme-cmbs-2027-reset",
+        "id": "theme-copper-and-chips-january-1",
         "affinity": "morning",
         "topic": "markets",
         "topic_label": "Markets & Macro",
-        "title": "What 2027 already owes",
-        "importance": 0.82,
-        "thesis": "About 42% of the fixed-rate CMBS balance CRED iQ tested for 2027 could not be refinanced in full without new equity.",
-        "synthesis": "The firm ran $40.1 billion of loans maturing next year through an ordinary lender's screen: 1.25 times debt service coverage and 65% loan-to-value. The shortfall came to $5.4 billion across 535 loans, and office accounted for 60% of it. One summary of the study puts the failing share for apartments, offices and hotels at about half of each balance.",
-        "new_today": "Nothing overnight. The study is dated December 17, and this morning's 10-year is higher than the rates of two weeks ago.",
-        "why_it_matters": "The gap is wide in number of loans and fairly modest in dollars, averaging about $10 million apiece. That is the size at which a sponsor writes a check, calls a preferred equity provider, or hands back the keys. If this morning's yields stick, some loans that passed in December may not pass in January.",
+        "title": "Two trade rules that start with the year",
+        "importance": 0.84,
+        "thesis": "A 15% tariff on refined copper takes effect today, and the chip export-control bill is due to become law without the president's signature.",
+        "synthesis": "The copper duty rises to 30% on January 1, 2028. Refined copper had been spared in 2025, when certain semi-finished copper products were hit with a 50% tariff. The Export Controls Modernization Act passed the House 331-0 and the Senate without objection. Beijing has promised countermeasures, and limits on rare earths are the one most often mentioned. None had been announced in the reports we found.",
+        "new_today": "The copper tariff, made public Wednesday night and Thursday. Copper prices jumped.",
+        "why_it_matters": "Copper is wiring, plumbing and air conditioning, so this lands in construction budgets. Anyone pricing a building this quarter should ask how long the electrical and mechanical bids are good for.",
+        "thread_id": "thread-tariffs-section-301",
+        "confidence": "medium",
+        "sources": [
+          {
+            "role": "primary_reporting",
+            "publisher": "Yahoo Finance",
+            "headline": "Trump hits refined copper imports with 15% tariff",
+            "url": "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "UPI",
+            "headline": "Trump adds 15% tariff on refined copper",
+            "url": "https://www.upi.com/Top_News/US/2026/12/31/latam-us-trump-refined-copper-tariff/6031798731674"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "Quartz",
+            "headline": "Copper jumps after U.S. sets 15% tariff on refined copper imports",
+            "url": "https://qz.com/copper-jumps-us-tariff-refined-copper-imports-123126"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "Yahoo Finance",
+            "headline": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
+            "url": "https://finance.yahoo.com/technology/articles/asian-chip-stocks-slide-trump-094832999.html"
+          }
+        ]
+      },
+      {
+        "id": "theme-origin-2027-multifamily",
+        "affinity": "morning",
+        "topic": "markets",
+        "topic_label": "Markets & Macro",
+        "title": "\"A strong year to own, and a selective year to invest\"",
+        "importance": 0.81,
+        "thesis": "Origin Investments expects apartment rents to rise about 3.9% in 2027 and the number of deals to fall.",
+        "synthesis": "That is the average across its 17 metros, and the line above is how co-CEO David Scherer sums it up. The reasoning is supply: starts have bottomed, deliveries are thinning, and the firm expects 2027 groundbreakings to come in below the long-run average. It also expects $2 billion to $5 billion in recognized multifamily losses, mostly on 2021 and 2022 vintages, and a 10-year between 4.8% and 5.3%.",
+        "new_today": "Nothing overnight; the outlook came out in December. What is new is that the 10-year ended the year near the top of Origin's range for the next one.",
+        "why_it_matters": "Origin owns and builds apartments, so read the rent forecast as you would any seller's. The loss estimate is the more interesting number, because it cuts against interest. Good buildings with bad loans are where the two halves of the forecast meet.",
         "thread_id": "thread-cre-capital-markets-2026",
         "confidence": "medium",
         "sources": [
           {
             "role": "analysis",
-            "publisher": "CRE Digest",
-            "headline": "42% of maturing 2027 fixed-rate CMBS debt falls short of refinancing",
-            "url": "https://credigest.substack.com/p/42-of-maturing-2027-fixed-rate-cmbs"
+            "publisher": "Multifamily Executive",
+            "headline": "Origin Investments' 2027 Multifamily Outlook: Stronger Rents, Tougher Deals",
+            "url": "https://www.multifamilyexecutive.com/business-finance/origin-investments-2027-multifamily-outlook-stronger-rents-tougher-deals"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "Origin Investments",
+            "headline": "Origin's Top 10 Multifamily Predictions for 2027",
+            "url": "https://origininvestments.com/origins-top-10-multifamily-predictions-for-2027/"
           },
           {
             "role": "analysis",
-            "publisher": "Janover",
-            "headline": "2027 CRE Maturity Wall: What to Do if Yours Is Due",
-            "url": "https://janover.co/2027-cre-maturity-wall/"
-          },
-          {
-            "role": "background",
             "publisher": "Yahoo Finance",
-            "headline": "The CMBS Maturity Wall Hides a Sharp Refinancing Reset",
-            "url": "https://finance.yahoo.com/real-estate/articles/cmbs-maturity-wall-hides-sharp-142029420.html"
+            "headline": "Origin Sees 3.9% Multifamily Rent Growth as Supply Dries Up",
+            "url": "https://finance.yahoo.com/real-estate/articles/origin-sees-3-9-multifamily-171311262.html"
           }
         ]
       },
       {
-        "id": "theme-havana-new-years-1958",
+        "id": "theme-amendment-3-takes-effect",
+        "affinity": "morning",
+        "topic": "miami",
+        "topic_label": "Miami Life & Culture",
+        "title": "The bigger homestead exemption starts today",
+        "importance": 0.8,
+        "thesis": "Amendment 3 raises Florida's homestead exemption from non-school property taxes to $150,000 for 2027, and to $250,000 for 2028.",
+        "synthesis": "If you already have a homestead exemption, there is nothing to file; the property appraiser adjusts it. If you bought during 2026 and have not applied, the deadline is March 1. Appraisers are warning about callers who offer to \"sign you up.\" Several other state laws begin today too, among them proof of citizenship for voter registration, daily limits at crypto kiosks, and a ban on local government DEI offices.",
+        "new_today": "The effective date.",
+        "why_it_matters": "Exemptions favor owner-occupants, and cities still have to pay for things. Miami has put its own loss at about $65 million and is studying annexation to make it up. Owners of rental and commercial property should watch the millage debates this summer.",
+        "thread_id": "thread-amendment-3-city-budgets",
+        "confidence": "high",
+        "sources": [
+          {
+            "role": "local_perspective",
+            "publisher": "CBS News Miami",
+            "headline": "Amendment 3: What Florida homeowners need to do to get property tax reductions by next year",
+            "url": "https://www.cbsnews.com/miami/news/amendment-3-homestead-exemption-no-action-needed-deadlines-broward-miami-dade/"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "WFLX",
+            "headline": "New Florida laws taking effect Jan. 1, 2027: Amendment 3, voting, cryptocurrency and more",
+            "url": "https://www.wflx.com/2026/12/21/new-florida-laws-taking-effect-jan-1-2027-amendment-3-voting-cryptocurrency-more/"
+          }
+        ]
+      },
+      {
+        "id": "theme-heat-panthers-jan-1",
+        "affinity": "morning",
+        "topic": "sports",
+        "topic_label": "Miami Sports",
+        "title": "Spoelstra benches two regulars, and the Heat lose by five",
+        "importance": 0.82,
+        "thesis": "Miami fell 114-109 in Oklahoma City for a fifth straight loss, and the Panthers play in Nashville at 2 p.m.",
+        "synthesis": "Andrew Wiggins and Bobby Portis did not play a minute. It was tied at 96 with 6:31 left before Jared McCain's back-to-back threes opened a six-point lead. Shai Gilgeous-Alexander scored 40; Giannis Antetokounmpo had 27 points, 13 rebounds and 8 assists. The Heat are 20-14. The Panthers, 24-11-5, beat these Predators 3-2 in overtime in Sunrise on Monday.",
+        "new_today": "The result, the benchings, and the longest Heat skid of the season.",
+        "why_it_matters": "Eleven days ago they won their 13th straight at home. The next game is Saturday in New Orleans. Also of local interest today: Georgia-BYU at 4 and Texas-Wake Forest at 8 should supply the two teams for the Orange Bowl semifinal at Hard Rock Stadium on January 14.",
+        "thread_id": "thread-heat-giannis-era",
+        "confidence": "high",
+        "sources": [
+          {
+            "role": "local_perspective",
+            "publisher": "Yahoo Sports",
+            "headline": "Heat shake up lineup, fight to finish, but fall to Thunder for fifth consecutive loss",
+            "url": "https://sports.yahoo.com/nba/articles/heat-shake-lineup-fight-finish-034000417.html"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "ESPN",
+            "headline": "Thunder 114-109 Heat: Game Recap",
+            "url": "https://www.espn.com/nba/recap?gameId=401910233"
+          },
+          {
+            "role": "primary_reporting",
+            "publisher": "NHL.com",
+            "headline": "Panthers at Predators projected lineups",
+            "url": "https://www.nhl.com/news/florida-panthers-nashville-predators-game-preview-january-1-2027"
+          },
+          {
+            "role": "background",
+            "publisher": "Orange Bowl",
+            "headline": "Capital One Orange Bowl CFP Semifinal set for primetime on January 14, 2027",
+            "url": "https://www.orangebowl.org/capital-one-orange-bowl-cfp-semifinal-set-for-primetime-on-january-14-2027/"
+          }
+        ]
+      },
+      {
+        "id": "theme-soup-joumou",
         "affinity": "evening",
-        "topic": "living",
-        "topic_label": "Art of Living",
-        "title": "The party at Camp Columbia",
-        "importance": 0.87,
-        "thesis": "Sixty-eight years ago tonight, Fulgencio Batista saw in the new year with his officers and cabinet, told them he was leaving, and went to the airfield.",
-        "synthesis": "By most accounts his plane left Camp Columbia, the army headquarters outside Havana, at about 3 in the morning on January 1, 1959, with some 40 relatives and supporters, bound for the Dominican Republic. How much money went with him is disputed; the estimates run to hundreds of millions of dollars. In New York that night a young Magnum photographer named Burt Glinn heard about it at a black-tie party, borrowed cash, and was in Havana the next day. Castro arrived a week later.",
-        "new_today": "The anniversary, in a week when Havana's next chapter is again being argued over.",
-        "why_it_matters": "It was the second time Cuba changed hands on a New Year's Day. At noon on January 1, 1899, the Spanish flag came down over the Morro and the American flag went up, with Cuban troops kept from parading through their own capital. A good deal of Miami follows from the second date, and some of the second follows from the first.",
-        "thread_id": "thread-us-cuba-strike",
+        "topic": "miami",
+        "topic_label": "Miami Life & Culture",
+        "title": "Today's soup is a declaration",
+        "importance": 0.9,
+        "thesis": "On January 1, 1804, Haiti declared independence, and Haitian kitchens, many of them in Miami, mark the day with a pot of squash soup.",
+        "synthesis": "Soup joumou is beef, vegetables and a good deal of winter squash. The tradition holds that enslaved people grew the squash and cooked the soup but were forbidden to eat it, so on the first day of freedom everyone did. At least one account notes that historians have not confirmed the ban. What nobody disputes is the practice, which UNESCO added to its list of intangible heritage in December 2021.",
+        "new_today": "The 223rd anniversary. The Joumou 5K runs through Little Haiti tomorrow, Saturday, at 8 a.m. from Lakou Miami, with soup afterward.",
+        "why_it_matters": "Most holidays ask you to remember something. This one asks you to eat what someone else was denied, and to make enough to send next door. If a neighbor hands you a bowl today, the correct answer is yes.",
+        "thread_id": null,
         "confidence": "high",
         "sources": [
           {
             "role": "background",
-            "publisher": "History This Week",
-            "headline": "Cuban Revolution: Batista Falls (1958), full transcript",
-            "url": "https://historythisweekpodcast.substack.com/p/a-new-year-a-new-cuba-transcript"
+            "publisher": "Yahoo",
+            "headline": "Why Haitian Families Eat Pumpkin Soup on New Year's Day, and the Powerful History Behind It",
+            "url": "https://www.yahoo.com/lifestyle/food-drink/articles/why-haitian-families-eat-pumpkin-231500285.html"
           },
           {
             "role": "local_perspective",
-            "publisher": "Miami Herald via Yahoo News",
-            "headline": "Cuba's history is marked by major turning points at year's end",
-            "url": "https://www.yahoo.com/news/us/articles/cuba-history-marked-major-turning-130421107.html"
+            "publisher": "Greater Miami & Miami Beach",
+            "headline": "Running Edge Joumou 5K Fitness Fete & Sneaker Drive",
+            "url": "https://www.miamiandbeaches.com/event/running-edge-joumou-5k-fitness-fete-and-sneaker-drive/44735"
           },
           {
             "role": "background",
-            "publisher": "Magnum Photos",
-            "headline": "Havana: The Revolutionary Moment, by Burt Glinn",
-            "url": "https://www.magnumphotos.com/newsroom/politics/burt-glinn-havana-the-revolutionary-moment/"
-          },
-          {
-            "role": "background",
-            "publisher": "History of Cuba",
-            "headline": "The Spanish-Cuban-American War",
-            "url": "http://www.historyofcuba.com/history/scaw/scaw3.htm"
+            "publisher": "Richès Karayib",
+            "headline": "Soup joumou, the only Caribbean dish recognized by UNESCO",
+            "url": "https://richeskarayib.com/soup-joumou-caribbean-dish-unesco/"
           }
         ]
       },
       {
-        "id": "theme-twelve-grapes",
+        "id": "theme-public-domain-day-2027",
         "affinity": "evening",
         "topic": "living",
         "topic_label": "Art of Living",
-        "title": "Exploration: the grapes began as a joke",
-        "importance": 0.7,
-        "thesis": "The twelve grapes you may be handed at midnight probably started as working-class Madrid making fun of the rich.",
-        "synthesis": "In the early 1880s fashionable Madrid families had taken up the French habit of champagne and grapes on New Year's Eve. In 1882 the mayor, José Abascal, cracked down on rowdy street festivities, by a tax in some accounts and a ban in others. People went to the Puerta del Sol anyway and ate their grapes to the strokes of the public clock. The better-known story, that growers in Alicante invented the custom in 1909 to unload a surplus, appears to be late: newspapers mention the grapes well before then.",
-        "new_today": "Only the date. Accounts of 1882 differ, and nobody has a birth certificate for the custom.",
-        "why_it_matters": "A joke repeated for long enough becomes a tradition, and then someone worries about doing it correctly. Peel them if you like. The bell does not wait.",
+        "title": "Exploration: 1931 belongs to everyone now",
+        "importance": 0.76,
+        "thesis": "US copyright expired this morning on works first published in 1931, along with sound recordings from 1926.",
+        "synthesis": "The list includes Virginia Woolf's The Waves, Pearl Buck's The Good Earth, Chaplin's City Lights, the Karloff Frankenstein, the Lugosi Dracula, the first Joy of Cooking, and \"As Time Goes By,\" eleven years before Casablanca borrowed it. Only the 1931 versions are free, and other countries count differently.",
+        "new_today": "The date. At midnight the whole year 1931 changed hands.",
+        "why_it_matters": "Ninety-five years is a long wait, and hardly anyone who made these things lived to see the end of it. A work is private for a while, then it is simply part of the furniture of the world. City Lights runs under an hour and a half, and a holiday night is a good time for it.",
         "thread_id": null,
-        "confidence": "medium",
+        "confidence": "high",
         "sources": [
           {
-            "role": "background",
-            "publisher": "The Olive Press",
-            "headline": "How government scrooges in 1882 accidentally created Spain's obsession with gobbling 12 grapes on New Year's Eve",
-            "url": "https://www.theolivepress.es/spain-news/2022/12/31/how-government-scrooges-in-1882-accidentally-created-spains-obsession-with-gobbling-12-grapes-on-new-years-eve/"
+            "role": "primary_reporting",
+            "publisher": "CBS News",
+            "headline": "These notable works officially enter the public domain in 2027",
+            "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/"
           },
           {
             "role": "background",
-            "publisher": "The Local Spain",
-            "headline": "Why the Spanish see in the New Year by gobbling up 12 grapes",
-            "url": "https://www.thelocal.es/20201230/navidad-why-the-spanish-see-in-the-new-year-with-12-grapes"
-          },
-          {
-            "role": "background",
-            "publisher": "NPR",
-            "headline": "Green Grapes and Red Underwear: A Spanish New Year's Eve",
-            "url": "https://npr.org/sections/thesalt/2012/12/26/168092673/green-grapes-and-red-underwear-a-spanish-new-years-eve"
+            "publisher": "Smithsonian Magazine",
+            "headline": "Happy Public Domain Day! Starting in 2027, You Will Be Free to Summon Boris Karloff's 'Frankenstein' and Béla Lugosi's 'Dracula' From the Grave",
+            "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/"
           }
         ]
       }
     ],
     "rabbit_hole": {
-      "id": "rh-2026-12-31",
-      "title": "New Year's Eve",
-      "creator": "Charles Lamb, writing as Elia; The London Magazine, January 1821",
-      "format": "essay",
-      "minutes": 20,
-      "why": "Lamb hears the bells ring out the old year and declines to celebrate: he likes the earth, his friends, his books and his own past, and is in no hurry to be moved along. It is short, best read slowly or aloud, and this is the one night of the year it was written for.",
-      "url": "https://essays.quotidiana.org/lamb/new_years_eve/",
+      "id": "rh-2027-01-01",
+      "title": "Lecture on Haiti",
+      "creator": "Frederick Douglass; Chicago, January 2, 1893",
+      "format": "lecture",
+      "minutes": 40,
+      "why": "Douglass had been the US minister to Haiti, and he spoke in Chicago at the time of the World's Fair, asking why his own country could not forgive a neighbor for freeing itself. The anniversary of the speech is tomorrow, Haiti's independence day is today, and the question of how Washington treats a Caribbean island is once again in the news.",
+      "url": "https://thelouvertureproject.org/index.php?title=Frederick_Douglass_lecture_on_Haiti_%281893%29",
       "related_interest": "living"
     },
     "beautiful_thing": {
-      "id": "bt-2026-12-31",
-      "title": "The Darkling Thrush",
-      "creator": "Thomas Hardy",
-      "era": "December 1900; England",
-      "body": "Hardy dated this poem December 31, 1900, though a newspaper had printed it two days earlier as \"By the Century's Deathbed.\" For two stanzas everything is dead: frost, tangled bine stems, the land itself laid out like a corpse. Then a bird starts to sing. Notice which bird he chose. It is \"aged,\" \"frail, gaunt, and small,\" its feathers roughed up by the wind, with no better prospects than the man listening. Notice, too, that Hardy never says he feels better. He allows only that the thrush may know of \"some blessed Hope\" of which he himself \"was unaware.\" Thirty-two lines, and it takes about two minutes.",
-      "url": "https://rpo.library.utoronto.ca/poems/darkling-thrush",
+      "id": "bt-2027-01-01",
+      "title": "Citadelle Laferrière",
+      "creator": "Built under Henri Christophe",
+      "era": "Begun about 1805, finished 1820; northern Haiti",
+      "body": "Haiti had been independent for about a year when work began on this fortress, roughly 3,000 feet up a mountain south of Cap-Haïtien, in case the French came back. They never did. Notice how the walls seem to grow straight out of the rock, and how sharply they are angled; the corners were meant to turn cannonballs aside. UNESCO calls the Citadelle and the nearby palace of Sans-Souci universal symbols of liberty, among the first monuments built by Black people who had won their freedom from slavery. Notice also the harder fact inside that sentence: it was raised by forced labor, and accounts put the dead as high as 20,000. It is a monument to freedom with a complicated payroll, and the attack it was built for never came.",
+      "url": "https://whc.unesco.org/en/list/180/",
       "image": null,
-      "alt": "The Darkling Thrush, a poem by Thomas Hardy dated December 31, 1900"
+      "alt": "The Citadelle Laferrière, a stone mountaintop fortress in northern Haiti"
     },
     "noticing_prompt": {
-      "id": "np-2026-12-31",
-      "text": "Sometime today you will do an ordinary thing for the last time this year: lock a door, pour a coffee, cross a bridge. Catch one of them while it is happening."
+      "id": "np-2027-01-01",
+      "text": "Listen for the first person today who says \"this year\" and means 2026. It may be you. Notice how long the old year goes on living in the mouth."
     },
     "daily_puzzle": {
-      "id": "dp-2026-12-31",
-      "type": "wordplay",
-      "prompt": "Rearrange all thirteen letters of ELEVEN PLUS TWO to make another three-word phrase, also a sum, that has exactly the same value.",
-      "hint": "The first word of the answer is where the clock is headed tonight.",
-      "solution": "TWELVE PLUS ONE.",
-      "explanation": "Both phrases use the same thirteen letters, and both add up to thirteen."
+      "id": "dp-2027-01-01",
+      "type": "riddle",
+      "prompt": "I am always on my way and I never arrive. People make promises in my name, and today they have made more than usual. Whenever you finally catch up with me, I have already changed my name. What am I?",
+      "hint": "Your gym is counting on me.",
+      "solution": "Tomorrow.",
+      "explanation": "By the time you reach it, it is called today."
     },
     "evening_unwind": {
-      "id": "eu-2026-12-31",
+      "id": "eu-2027-01-01",
       "evening_quote": {
-        "text": "Consider thyself to be dead, and to have completed thy life up to the present time; and live according to nature the remainder which is allowed thee.",
+        "text": "Is any man afraid of change? Why, what can take place without change?",
         "attribution": "Marcus Aurelius",
-        "source": "Meditations, 7.56 (George Long translation)"
+        "source": "Meditations, 7.18 (George Long translation)"
       },
-      "evening_prompt": "Which disappointment of this year, looked at from tonight, would you no longer undo?"
+      "evening_prompt": "What did you do today that you would be content to find yourself still doing a year from tonight?"
     },
     "reading_queue": [
       {
         "title": "The Radical Reasons Why You Dream of Making Things by Hand",
         "url": "https://aeon.co/essays/the-radical-reasons-why-you-dream-of-making-things-by-hand",
         "verdict": "weekend",
-        "reason": "Saved September 3. Tomorrow is a holiday with the markets closed; this is the day for it."
+        "reason": "Saved September 3. Three days off in a row, and it is about using your hands."
       }
     ],
     "quote": {
-      "text": "Of all sound of all bells (bells, the music nighest bordering upon heaven), most solemn and touching is the peal which rings out the Old Year.",
-      "attribution": "Charles Lamb, \"New Year's Eve\" (1821)"
+      "text": "Until Haiti struck for freedom, the conscience of the Christian world slept profoundly over slavery.",
+      "attribution": "Frederick Douglass, Lecture on Haiti (1893)"
     }
   },
   "threads": [
@@ -549,9 +523,9 @@
       "title": "US-Iran conflict and the Strait of Hormuz",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-31",
-      "updates": 151,
-      "current_state": "The New York Times reported late December 30 that Trump is seriously weighing major new strikes on Iran; no decision, advisers divided. Brent (March contract) rose 5.9% to $89.31 early December 31; the February contract expired December 30 at $87.03.",
+      "last_updated": "2027-01-01",
+      "updates": 152,
+      "current_state": "No decision on renewed strikes as of December 31; Trump says nothing is imminent. Iran threatens broader retaliation. Brent settled at $90.33 on December 31, up 7.1%. Markets reopen January 4.",
       "timeline": [
         {
           "date": "2026-07-21",
@@ -1307,6 +1281,11 @@
           "date": "2026-12-31",
           "summary": "NYT: Trump seriously weighing major new strikes, no final decision; options discussed at Mar-a-Lago December 30. Brent up nearly 6% early December 31 after settling lower the day before.",
           "change_type": "worsened"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "Trump told Axios December 31 he has not decided on major strikes and said nothing is imminent; the December 30 security meeting ended without a decision. Iran warned of broader retaliation. Brent settled up 7.1% at $90.33.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -1315,9 +1294,9 @@
       "title": "Federal Reserve rate path",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-31",
-      "updates": 140,
-      "current_state": "Range 4.00%-4.25%; next decision January 27, 2027 (27 days), hike priced near 85%. December minutes: almost all participants expect further increases; a couple open to larger moves. The 10-year closed near 5.09% December 30 and traded around 5.14% early December 31; a finish above 5.1% would be the first year-end there since 2000.",
+      "last_updated": "2027-01-01",
+      "updates": 141,
+      "current_state": "Range 4.00%-4.25%; next decision January 27, 2027 (26 days), hike last priced near 85%. The 10-year ended 2026 at about 5.21%, the highest year-end since 1999.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2013,6 +1992,11 @@
           "date": "2026-12-31",
           "summary": "December 8-9 minutes: \"almost all\" participants see further increases as likely appropriate; a couple open to moves above 25 bp; a majority call inflation broad based. The 10-year rose to about 5.14% early December 31 on the Iran report.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "The 10-year ended 2026 at about 5.21% (Treasury daily measure), up about 15 bp on December 31 and the highest year-end since 1999.",
+          "change_type": "worsened"
         }
       ]
     },
@@ -2352,9 +2336,9 @@
       "title": "Heat: the Giannis era begins",
       "topic": "sports",
       "status": "active",
-      "last_updated": "2026-12-30",
-      "updates": 55,
-      "current_state": "20-13 after four straight losses. At Oklahoma City (19-14) tonight, December 31, 8 p.m.; no Heat injuries listed, several Thunder regulars out.",
+      "last_updated": "2027-01-01",
+      "updates": 56,
+      "current_state": "20-14 after five straight losses. Spoelstra benched Wiggins and Portis at Oklahoma City. Next: at New Orleans, Saturday, January 2.",
       "timeline": [
         {
           "date": "2026-07-18",
@@ -2619,6 +2603,11 @@
         {
           "date": "2026-12-30",
           "summary": "Lost 115-99 at Dallas after trailing by 28 and closing within three; two points in the final five minutes. Flagg 39-11-10; Adebayo 17, Giannis 12. Fourth straight loss.",
+          "change_type": "worsened"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "Lost 114-109 at Oklahoma City on December 31; Gilgeous-Alexander 40, Antetokounmpo 27-13-8. Wiggins and Portis did not play. Fifth straight loss, the season's longest skid. 20-14.",
           "change_type": "worsened"
         }
       ]
@@ -3627,9 +3616,9 @@
       "title": "2026 CRE capital markets under pressure",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-31",
-      "updates": 76,
-      "current_state": "CRED iQ (December 17): about 42% of $40.1B in fixed-rate CMBS maturing in 2027 could not refinance in full at 1.25x DSCR and 65% LTV without $5.4B of new equity; office is 60% of the gap. Trepp's November multifamily CMBS delinquency rate was 8.25%, against 7.73% overall.",
+      "last_updated": "2027-01-01",
+      "updates": 77,
+      "current_state": "The 10-year ended 2026 near 5.21%, near the top of Origin's 4.8%-5.3% range for 2027. CRED iQ: about 42% of $40.1B in 2027 fixed-rate CMBS maturities could not refinance in full without $5.4B of new equity. Trepp's November multifamily CMBS delinquency rate was 8.25%.",
       "timeline": [
         {
           "date": "2026-07-24",
@@ -4009,6 +3998,11 @@
         {
           "date": "2026-12-31",
           "summary": "CRED iQ study: 42% of $40.1B of tested 2027 fixed-rate CMBS fails to refinance in full, a $5.4B equity gap across 535 loans, 60% of it office.",
+          "change_type": "advanced"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "Origin's 2027 outlook: rents +3.9% across 17 metros, lower deal volume, $2B-$5B of recognized multifamily losses, 10-year at 4.8%-5.3%.",
           "change_type": "advanced"
         }
       ]
@@ -5087,9 +5081,9 @@
       "title": "AI-regulation selloff",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-31",
-      "updates": 42,
-      "current_state": "S&P 500 closed at 7,331.44 (-0.84%) and the Nasdaq at 24,729.82 (-0.83%) on December 30, a third straight decline. Nvidia -2.5%, Micron -2%. The S&P is up 7.1% for 2026 with one session left.",
+      "last_updated": "2027-01-01",
+      "updates": 43,
+      "current_state": "S&P 500 ended 2026 at 7,265.61, up 6.1% for the year, after four straight losses; Nasdaq 24,493.17, up about 5.4%. Markets reopen January 4.",
       "timeline": [
         {
           "date": "2026-11-06",
@@ -5299,6 +5293,11 @@
         {
           "date": "2026-12-31",
           "summary": "Third straight decline: S&P 500 -0.84% to 7,331.44, all 11 sectors lower; Nvidia -2.5%.",
+          "change_type": "worsened"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "Fourth straight decline on December 31: S&P 500 7,265.61 (-0.9%), Nasdaq 24,493.17 (-1.0%). The S&P gained 6.1% in 2026, its weakest gain since the 2022 decline.",
           "change_type": "worsened"
         }
       ]
@@ -5631,9 +5630,9 @@
       "title": "Section 301 overcapacity tariffs",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-25",
-      "updates": 5,
-      "current_state": "US-China truce extended to July 10, 2027, announced by Washington December 23 and confirmed by China's commerce ministry December 24. A US official says it does not cover export controls. Section 301 overcapacity tariffs proposed November 25 remain pending, with hearings in January 2027.",
+      "last_updated": "2027-01-01",
+      "updates": 6,
+      "current_state": "Refined copper imports pay 15% from January 1, 2027, rising to 30% in 2028. US-China truce runs to July 10, 2027. Section 301 overcapacity tariffs proposed November 25 remain pending, with hearings in January 2027.",
       "timeline": [
         {
           "date": "2026-11-27",
@@ -5659,6 +5658,11 @@
           "date": "2026-12-25",
           "summary": "China's commerce ministry confirmed the truce extension on December 24.",
           "change_type": "advanced"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "Trump proclaimed a 15% tariff on refined copper from January 1, 2027, rising to 30% on January 1, 2028 (Section 232, separate from the 301 cases).",
+          "change_type": "new"
         }
       ]
     },
@@ -5770,15 +5774,20 @@
       "id": "thread-amendment-3-city-budgets",
       "title": "Amendment 3 and Miami-Dade's city budgets",
       "topic": "miami",
-      "status": "emerging",
-      "last_updated": "2026-12-17",
-      "updates": 1,
-      "current_state": "Amendment 3 (approved November 2026) raises the non-school homestead exemption to $150,000 in 2027 and $250,000 in 2028 and, as reported, lowers the non-homestead assessment cap from 10% to 5%, effective with the 2027 roll. The City of Miami (resolution by Commissioner Rolando Escalona, December 10) is studying annexation to offset losses it puts at $65M; the state Revenue Estimating Conference projects about $39M in FY2027-28. North Miami estimates ~$5M then ~$7M.",
+      "status": "active",
+      "last_updated": "2027-01-01",
+      "updates": 2,
+      "current_state": "In effect from January 1, 2027: $150,000 non-school homestead exemption this year, $250,000 in 2028. City of Miami puts its loss at about $65M and is studying annexation. March 1 filing deadline for 2026 buyers.",
       "timeline": [
         {
           "date": "2026-12-17",
           "summary": "Opened: Miami Today (December 16) reports the City of Miami commission directed the manager to study annexing incorporated and unincorporated areas to offset Amendment 3 revenue losses; any boundary change needs county approval by ordinance.",
           "change_type": "new"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "Amendment 3 took effect January 1, 2027. Existing homesteads are adjusted automatically; 2026 buyers must apply by March 1.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -5787,9 +5796,9 @@
       "title": "Chip export control bill and US-China technology limits",
       "topic": "markets",
       "status": "active",
-      "last_updated": "2026-12-28",
-      "updates": 5,
-      "current_state": "Trump said December 27 he will not sign the Export Controls Modernization Act but will let it become law without his signature, expected around January 1-2. Beijing has threatened countermeasures, with rare earth curbs reported as an option.",
+      "last_updated": "2027-01-01",
+      "updates": 6,
+      "current_state": "Due to become law January 1, 2027 without the president's signature; official confirmation not yet found. Beijing promises countermeasures, with rare earth limits most often mentioned.",
       "timeline": [
         {
           "date": "2026-12-23",
@@ -5815,6 +5824,11 @@
           "date": "2026-12-28",
           "summary": "Trump reversed again: on December 27 he called the bill 'bad and dangerous', said he will not sign it, and will let it become law without his signature in early January.",
           "change_type": "reversed"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "The Export Controls Modernization Act was due to become law on January 1 without Trump's signature. No Chinese countermeasure had been announced in reports found.",
+          "change_type": "advanced"
         }
       ]
     },
@@ -5839,9 +5853,9 @@
       "title": "The US strike on Cuba",
       "topic": "miami",
       "status": "active",
-      "last_updated": "2026-12-31",
-      "updates": 4,
-      "current_state": "Cuba's deputy foreign minister says there is no negotiation or structured dialogue but acknowledges communication with Washington. No departure deadline for US diplomats; embassy open. Havana airspace open; eastern Cuba restricted until 2 p.m. January 1. American plans to resume January 2.",
+      "last_updated": "2027-01-01",
+      "updates": 5,
+      "current_state": "Some Miami charters are flying; American hopes to resume January 2, with one report saying January 3 at the earliest. Embassy open but advising Americans to consider leaving; no public deadline for US diplomats. Eastern Cuba airspace restriction due to end 2 p.m. January 1.",
       "timeline": [
         {
           "date": "2026-12-28",
@@ -5861,6 +5875,11 @@
         {
           "date": "2026-12-31",
           "summary": "Deputy Foreign Minister Fernández de Cossío denied negotiations but acknowledged communication. The FAA extended the eastern Cuba restriction to 2 p.m. January 1 (NOTAM A0064/26); one outlet had reported it expired.",
+          "change_type": "advanced"
+        },
+        {
+          "date": "2027-01-01",
+          "summary": "Eastern Air Express and World Atlantic resumed some Miami charters; 104 Cuba flights canceled at MIA since December 28. The US Embassy advises Americans to consider leaving. Díaz-Canel warned of possible further US action. CNN-sourced reports say a CIA assessment found Cuba's drones could not reach the continental US.",
           "change_type": "advanced"
         }
       ]
@@ -5885,7 +5904,7 @@
     }
   ],
   "meta": {
-    "content_freshness": "2026-12-31T09:30:00-05:00",
+    "content_freshness": "2027-01-01T09:30:00-05:00",
     "feedback_endpoint_mode": "github_contents",
     "minimum_client_schema_version": 1,
     "mode": "brain"
